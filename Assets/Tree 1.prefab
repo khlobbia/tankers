@@ -1,0 +1,2864 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1365109354911980080
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7957272076725597825}
+  - component: {fileID: 5047812168556378695}
+  - component: {fileID: 4510608784447649446}
+  - component: {fileID: 2346753071131746667}
+  m_Layer: 0
+  m_Name: Tree 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7957272076725597825
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1365109354911980080}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!193 &5047812168556378695
+Tree:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1365109354911980080}
+  m_SpeedTreeWindAsset: {fileID: 0}
+  m_TreeData: {fileID: 8701182536527720935}
+--- !u!33 &4510608784447649446
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1365109354911980080}
+  m_Mesh: {fileID: 4661925904814132638}
+--- !u!23 &2346753071131746667
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1365109354911980080}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: -8381689880883631273}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!21 &-8381689880883631273
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Optimized Bark Material
+  m_Shader: {fileID: 10604, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpSpecMap:
+        m_Texture: {fileID: 2800000, guid: da0a1e8501762fe0189e0adaff667a11, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 00826b6d829cc0031b6f4448b69707f3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TranslucencyMap:
+        m_Texture: {fileID: 2800000, guid: 3bf1c1fae3091ed76b38275152f21a78, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cutoff: 0.3
+    - _SquashAmount: 1
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - _TreeInstanceColor: {r: 1, g: 1, b: 1, a: 1}
+    - _TreeInstanceScale: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+--- !u!21 &-5104100813160913747
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Optimized Leaf Material
+  m_Shader: {fileID: 10607, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpSpecMap:
+        m_Texture: {fileID: 2800000, guid: da0a1e8501762fe0189e0adaff667a11, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 00826b6d829cc0031b6f4448b69707f3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShadowTex:
+        m_Texture: {fileID: 2800000, guid: ea846144bdd6149d39f7303721f79b95, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TranslucencyMap:
+        m_Texture: {fileID: 2800000, guid: 3bf1c1fae3091ed76b38275152f21a78, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cutoff: 0.3
+    - _ShadowOffsetScale: 1
+    - _ShadowStrength: 0.8
+    - _SquashAmount: 1
+    - _TranslucencyViewDependency: 0.7
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _TranslucencyColor: {r: 0.73, g: 0.85, b: 0.40999997, a: 1}
+    - _TreeInstanceColor: {r: 1, g: 1, b: 1, a: 1}
+    - _TreeInstanceScale: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+--- !u!43 &4661925904814132638
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mesh
+  serializedVersion: 11
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 72
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 25
+    localAABB:
+      m_Center: {x: 0, y: 4.9285054, z: 0}
+      m_Extent: {x: 0.43225387, y: 4.9285054, z: 0.43225387}
+  - serializedVersion: 2
+    firstByte: 144
+    indexCount: 126
+    topology: 0
+    baseVertex: 0
+    firstVertex: 25
+    vertexCount: 84
+    localAABB:
+      m_Center: {x: -0.08632508, y: 7.1153946, z: 0.24026209}
+      m_Extent: {x: 0.79618096, y: 2.6129363, z: 0.8625608}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 0500000006000000010006000600010007000100020007000700020008000200030008000800030009000300040009000a0005000b00050006000b000b0006000c00060007000c000c0007000d00070008000d000d0008000e00080009000e0014000f0015000f001000150015001000160010001100160016001100170011001200170017001200180012001300180019001b001a0019001c001b001d001f001e001d0020001f0021002300220021002400230025002700260025002800270029002b002a0029002c002b002d002f002e002d0030002f0031003300320031003400330035003700360035003800370039003b003a0039003c003b003d003f003e003d0040003f0041004300420041004400430045004700460045004800470049004b004a0049004c004b004d004f004e004d0050004f0051005300520051005400530055005700560055005800570059005b005a0059005c005b005d005f005e005d0060005f0061006300620061006400630065006700660065006800670069006b006a0069006c006b00
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 109
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    - stream: 0
+      offset: 40
+      format: 0
+      dimension: 4
+    - stream: 0
+      offset: 56
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 64
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 7848
+    _typelessdata: 00000000000000006150dd3e2044ee3289819b3dce427f3f000080bf00000000b9f4ee32000080bf0000000000000000000000000000803f0000f83e0000000000000000000000006150dd3e00000000434da2b2ce427f3f89819b3d6f323bb32ebd3b33000000000000803f000080bf0000000000000000000000000000803f0000bc3e000000000000000000000000434d22b3000000006150ddbe2044eeb289819b3dce427fbf0000803f00000000b9f4eeb2000080bf0000000000000000000000000000803f0000803e0000000000000000000000006150ddbe00000000211cb131ce427fbf89819b3dd2650c34e2cd0cb400000000000080bf000080bf0000000000000000000000000000803f0000083e000000000000000000000000434da233000000006150dd3e2044ee3289819b3dce427f3f000080bf00000000b9f4ee32000080bf0000000000000000000000000000803f0000803c000000000000000000000000000000000000a040070e543ecab6ee326145383da5bd7f3f000080bf00000000baf4ee32000080bf0000000000000000000000000000803f0000f83ed1511f400000000000000000070e543e0000a040f4821bb2a5bd7f3f6145383d858c3bb32fbd3b33000000000000803f000080bf0000000000000000000000000000803f0000bc3ed1511f400000000000000000f4829bb20000a040070e54becab6eeb26145383da5bd7fbf0000803f00000000baf4eeb2000080bf0000000000000000000000000000803f0000803ed1511f400000000000000000070e54be0000a04038b32931a5bd7fbf6145383d64a90c34e3cd0cb400000000000080bf000080bf0000000000000000000000000000803f0000083ed1511f400000000000000000f4821b330000a040070e543ecab6ee326145383da5bd7f3f000080bf00000000baf4ee32000080bf0000000000000000000000000000803f0000803cd1511f400000000000000000000000002993194100000000000000003fb0983d9b497f3f000080bf000000002ebd3bb3000080bf0000000000000000000000000000803f0000f83ef8eb184100000000000000000000000029931941000000009b497f3f3fb0983d6b373bb300000000000000000000803f000080bf0000000000000000000000000000803f0000bc3ef8eb184100000000000000000000000029931941000000006b37bbb33fb0983d9b497fbf0000803f000000002ebd3bb3000080bf0000000000000000000000000000803f0000803ef8eb184100000000000000000000000029931941000000009b497fbf3fb0983d374c4c326921223400000000000080bf000080bf0000000000000000000000000000803f0000083ef8eb184100000000000000000000000029931941000000006b373b343fb0983d9b497f3f000080bf000000002ede4c32000080bf0000000000000000000000000000803f0000803cf8eb1841000000000000000010c5febd74f48540f267f43d52fc55bfaf57593d1f85263e0e3931bf00000000e0bc38bf000080bf65d4283f00000000000000000000803f0000f83e000000000000000000000000ef7c43bd0e9d8b4076e7943e6783253f4acf3233514c433fa8f63433000080bffeb80734000080bf65d4283f00000000000000000000803f0000bc3e0000000000000000000000004a1feebda8459140826fe43dd50568bf7014673d9953bc3d0e39313f00000000e0bc383f000080bf65d4283f00000000000000000000803f0000803e00000000000000000000000042ca95be0e9d8b4070e0113d96423cbf93befab3047a2dbfa8f6b4b30000803f513462b4000080bf65d4283f00000000000000000000803f0000083e0000000000000000000000000ec5febd74f48540f667f43d52fc55bfae57593d1f85263e0e3931bf00000000e0bc38bf000080bf65d4283f00000000000000000000803f0000803c000000000000000000000000dff8803e51b61d4127c1fe3c2edc36bf5fdcef3d11a2303f621330bf276c843dc21739bf000080bf65d4283f00000000000000000000803f0000f83ec9d61e410000000000000000dff8803e51b61d4127c1fe3c2115313f916e51bbdbde383f0c8d38bf1fe7643df5d6303f000080bf65d4283f00000000000000000000803f0000bc3ec9d61e410000000000000000dff8803e51b61d4127c1fe3caa8a393fa746b63b186030bf6413303f276c84bdc017393f000080bf65d4283f00000000000000000000803f0000803ec9d61e410000000000000000dff8803e51b61d4127c1fe3ca3662ebf1ee6003ee19c38bf0e8d383f22e764bdf3d630bf000080bf65d4283f00000000000000000000803f0000083ec9d61e410000000000000000dff8803e51b61d4127c1fe3c2cdc36bf5edcef3d13a2303f631330bf276c843dc11739bf000080bf65d4283f00000000000000000000803f0000803cc9d61e4100000000000000006a9b42bf887ec040554a0dbf3e0535bf3ff365bf51aba13f1e9bdbbee4934d3f5fd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000006a9b42bf887ec040554a0dbf3ff3653f3e0535bf51aba13f3edd693e939c613f61d2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000006a9b42bf887ec040554a0dbf3e05353f3ff3653f51aba13f1e9bdbbee4934d3f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000006a9b42bf887ec040554a0dbf3ff365bf3e05353f51aba13f3edd693e939c613f61d2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000008a83d7bd01621441f84e1fbfb675733ec0fc77bf8f0f8d3f5d9965bf5928203e5ed2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000008a83d7bd01621441f84e1fbfc0fc773fb675733e8f0f8d3f36ca0dbfbef8383f5ed2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000008a83d7bd01621441f84e1fbfb67573bec0fc773f8f0f8d3f5d9965bf5928203e5ed2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000008a83d7bd01621441f84e1fbfc0fc77bfb67573be8f0f8d3f36ca0dbfbef8383f5ed2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000001db9353fefffe740f2c054bd2ae23d3f926d343f37b3903f72519e3e96355bbf5ed2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000001db9353fefffe740f2c054bd926d34bf2ae23d3f37b3903f787cb4be44e256bf5ed2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000001db9353fefffe740f2c054bd2ae23dbf926d34bf37b3903f72519e3e96355bbf5ed2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000001db9353fefffe740f2c054bd926d343f2ae23dbf37b3903f787cb4be44e256bf5ed2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f000000000000000039f1843e01970e41690abdbed6e46d3fbb49c1bd5818843f6266e5bedce24abf61d2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f000000000000000039f1843e01970e41690abdbebb49c13dd6e46d3f5818843fcccd5dbf98228fbe62d2d33e0000000065d4283f00000000000000000000803f0000043f0000803c000000000000000039f1843e01970e41690abdbed6e46dbfbb49c13d5818843f6266e5bedce24abf61d2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c000000000000000039f1843e01970e41690abdbebb49c1bdd6e46dbf5818843fcccd5dbf98228fbe62d2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f0000000000000000c6f9923e74060b4155b1c53e4eb8683f3012b5bddb2a813f25abe3be885f4bbf5fd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f0000000000000000c6f9923e74060b4155b1c53e3012b53d4eb8683fdb2a813f327f5dbf440691be5ed2d33e0000000065d4283f00000000000000000000803f0000043f0000803c0000000000000000c6f9923e74060b4155b1c53e4eb868bf3012b53ddb2a813f25abe3be885f4bbf5fd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c0000000000000000c6f9923e74060b4155b1c53e3012b5bd4eb868bfdb2a813f327f5dbf440691be5ed2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000000a6ffa3ea03899405b42613da456d4be4bc243bfeb0b763fa5fd0ebf7d0b383f5dd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000000a6ffa3ea03899405b42613d4bc2433fa456d4beeb0b763f9ab99b3df33f683f5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000000a6ffa3ea03899405b42613da456d43e4bc2433feb0b763fa5fd0ebf7d0b383f5dd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000000a6ffa3ea03899405b42613d4bc243bfa456d43eeb0b763f9ab99b3df33f683f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f000000000000000075bd50bf9dcfd140bda085bd58bbc7be6e3665bfa01e8a3fcf471ebfd5122b3f60d2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f000000000000000075bd50bf9dcfd140bda085bd6e36653f58bbc7bea01e8a3f2c8811bb3d10693f60d2d33e0000000065d4283f00000000000000000000803f0000043f0000803c000000000000000075bd50bf9dcfd140bda085bd58bbc73e6e36653fa01e8a3fcf471ebfd5122b3f60d2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c000000000000000075bd50bf9dcfd140bda085bd6e3665bf58bbc73ea01e8a3f2c8811bb3d10693f60d2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f0000000000000000975c98bd4182d74035be8bbe39a08c3f97b74a3d56879b3f60d3a7be176f59bf62d2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f0000000000000000975c98bd4182d74035be8bbe97b74abd39a08c3f56879b3f230251bf143fcebe61d2d33e0000000065d4283f00000000000000000000803f0000043f0000803c0000000000000000975c98bd4182d74035be8bbe39a08cbf97b74abd56879b3f60d3a7be176f59bf62d2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c0000000000000000975c98bd4182d74035be8bbe97b74a3d39a08cbf56879b3f230251bf143fcebe61d2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000002b0a9e3ee9a1f2409d3bb9bebfaa833f1f90133eb4e4923f5f627cbe5e5c60bf5ed2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000002b0a9e3ee9a1f2409d3bb9be1f9013bebfaa833fb4e4923fc36246bf62a3f4be5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000002b0a9e3ee9a1f2409d3bb9bebfaa83bf1f9013beb4e4923f5f627cbe5e5c60bf5ed2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000002b0a9e3ee9a1f2409d3bb9be1f90133ebfaa83bfb4e4923fc36246bf62a3f4be5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f0000000000000000cdc98d3ea2c90241ebbd0abf86573dbf420a7abd12e8513f6b7a973e116a5c3f60d2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f0000000000000000cdc98d3ea2c90241ebbd0abf420a7a3d86573dbf12e8513f8a034d3f54b4dd3e5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c0000000000000000cdc98d3ea2c90241ebbd0abf86573d3f420a7a3d12e8513f6b7a973e116a5c3f60d2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c0000000000000000cdc98d3ea2c90241ebbd0abf420a7abd86573d3f12e8513f8a034d3f54b4dd3e5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000009e6960bde231a94005079fbd10c9edbe0f9b433fd7e77c3fee02673fd7e9f63d62d2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000009e6960bde231a94005079fbd0f9b43bf10c9edbed7e77c3fbdda3e3f36c405bf62d2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000009e6960bde231a94005079fbd10c9ed3e0f9b43bfd7e77c3fee02673fd7e9f63d62d2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000009e6960bde231a94005079fbd0f9b433f10c9ed3ed7e77c3fbdda3e3f36c405bf62d2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f0000000000000000eaeb61bf7b7e90407643223fa66a293f39ab373f4b098a3f44d5ba3efc8555bf5dd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f0000000000000000eaeb61bf7b7e90407643223f39ab37bfa66a293f4b098a3f54ce97bea25b5cbf5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c0000000000000000eaeb61bf7b7e90407643223fa66a29bf39ab37bf4b098a3f44d5ba3efc8555bf5dd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c0000000000000000eaeb61bf7b7e90407643223f39ab373fa66a29bf4b098a3f54ce97bea25b5cbf5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000001ed1893d5e08f940a26507bf1de9be3eeec5323f3de95f3fc52f103f0c1c37bf5ed2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000001ed1893d5e08f940a26507bfeec532bf1de9be3e3de95f3f859e8fbd265f68bf5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000001ed1893d5e08f940a26507bf1de9bebeeec532bf3de95f3fc52f103f0c1c37bf5ed2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000001ed1893d5e08f940a26507bfeec5323f1de9bebe3de95f3f859e8fbd265f68bf5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000008cc090be8afd9f404d298d3fc46f9abfcf438bbe85e9ae3fd586313ea4cc643f60d2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000008cc090be8afd9f404d298d3fcf438b3ec46f9abf85e9ae3fdf9f3b3fa8420a3f60d2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000008cc090be8afd9f404d298d3fc46f9a3fcf438b3e85e9ae3fd586313ea4cc643f60d2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000008cc090be8afd9f404d298d3fcf438bbec46f9a3f85e9ae3fdf9f3b3fa8420a3f60d2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f000000000000000020e3c63e3ea71b411b2b9e3e752b1c3d9e88ee3e8736043f30174d3f986bddbe5ed2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f000000000000000020e3c63e3ea71b411b2b9e3e9e88eebe752b1c3d8736043f98c8973e9f5c5cbf5ed2d33e0000000065d4283f00000000000000000000803f0000043f0000803c000000000000000020e3c63e3ea71b411b2b9e3e752b1cbd9e88eebe8736043f30174d3f986bddbe5ed2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c000000000000000020e3c63e3ea71b411b2b9e3e9e88ee3e752b1cbd8736043f98c8973e9f5c5cbf5ed2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f000000000000000075c158bf0321c040953bad3ed7e5753fff24aebe011b903fc37c1fbff3f229bf5fd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f000000000000000075c158bf0321c040953bad3eff24ae3ed7e5753f011b903f797168bf030188bd60d2d33e0000000065d4283f00000000000000000000803f0000043f0000803c000000000000000075c158bf0321c040953bad3ed7e575bfff24ae3e011b903fc37c1fbff3f229bf5fd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c000000000000000075c158bf0321c040953bad3eff24aebed7e575bf011b903f797168bf030188bd60d2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f000000000000000047dcda3eddfc17419a3e003f2cb38e3e876d28bfd5184a3fa90b69bff9543c3c5fd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f000000000000000047dcda3eddfc17419a3e003f876d283f2cb38e3ed5184a3fc87329bfd903203f5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c000000000000000047dcda3eddfc17419a3e003f2cb38ebe876d283fd5184a3fa90b69bff9543c3c5fd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c000000000000000047dcda3eddfc17419a3e003f876d28bf2cb38ebed5184a3fc87329bfd903203f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000007e0d303f231490407247393f2dca5dbe1d6399bf6437ac3f556241bf2315023f5fd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000007e0d303f231490407247393f1d63993f2dca5dbe6437ac3fc2a158be32af623f5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000007e0d303f231490407247393f2dca5d3e1d63993f6437ac3f556241bf2315023f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000007e0d303f231490407247393f1d6399bf2dca5d3e6437ac3fc2a158be32af623f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f000000000000000041e9113fcc69bc400ead153fc197313fe9d14cbf13c2953f1f965ebfd8308abe5fd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f000000000000000041e9113fcc69bc400ead153fe9d14c3fc197313f13c2953f428d52bf47dec73e5ed2d33e0000000065d4283f00000000000000000000803f0000043f0000803c000000000000000041e9113fcc69bc400ead153fc19731bfe9d14c3f13c2953f1f965ebfd8308abe5fd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c000000000000000041e9113fcc69bc400ead153fe9d14cbfc19731bf13c2953f428d52bf47dec73e5ed2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000003aa8c1be9835e040f869ff3e681ff2bea1dc14bf35fe533fd20dd5be504b4f3f5fd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000003aa8c1be9835e040f869ff3ea1dc143f681ff2be35fe533fa527783ecda7603f5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000003aa8c1be9835e040f869ff3e681ff23ea1dc143f35fe533fd20dd5be504b4f3f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000003aa8c1be9835e040f869ff3ea1dc14bf681ff23e35fe533fa527783ecda7603f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f00000000000000000d74253f669fc4403c080bbfa5e275be5af58fbf46a3a23fd22f3dbf651d083f5fd2d33e0000000065d4283f00000000000000000000803f0000043f00007c3f00000000000000000d74253f669fc4403c080bbf5af58f3fa5e275be46a3a23fe0ef3bbe7647643f5fd2d33e0000000065d4283f00000000000000000000803f0000043f0000803c00000000000000000d74253f669fc4403c080bbfa5e2753e5af58f3f46a3a23fd22f3dbf651d083f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f0000803c00000000000000000d74253f669fc4403c080bbf5af58fbfa5e2753e46a3a23fe0ef3bbe7647643f5fd2d3be0000000065d4283f00000000000000000000803f00007c3f00007c3f0000000000000000
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: -0.08632508, y: 4.9285054, z: 0.24026209}
+    m_Extent: {x: 0.79618096, y: 4.9285054, z: 0.8625608}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!114 &8701182536527720935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 12106, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Tree Data
+  m_EditorClassIdentifier: 
+  _uniqueID: 243
+  materialHash: 8041ea2f6f20cab74c2b27513d496ca7215482368
+  root:
+    _uniqueID: 1
+    seed: 0
+    _internalSeed: 0
+    m_Hash: 
+    distributionFrequency: 1
+    distributionMode: 0
+    distributionCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionNodes: 5
+    distributionTwirl: 0
+    distributionPitch: 0
+    distributionPitchCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionScale: 1
+    distributionScaleCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0.3
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    showAnimationProps: 1
+    animationPrimary: 0.5
+    animationSecondary: 0.5
+    animationEdge: 1
+    visible: 1
+    lockFlags: 0
+    nodeIDs: 02000000
+    parentGroupID: -1
+    childGroupIDs: 03000000
+    adaptiveLODQuality: 0
+    shadowTextureQuality: 4
+    enableWelding: 1
+    enableAmbientOcclusion: 0
+    enableMaterialOptimize: 1
+    aoDensity: 0
+    rootSpread: 3.38
+    groundOffset: 0
+    rootMatrix:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  branchGroups:
+  - _uniqueID: 3
+    seed: 0
+    _internalSeed: 0
+    m_Hash: 
+    distributionFrequency: 1
+    distributionMode: 0
+    distributionCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionNodes: 5
+    distributionTwirl: 0
+    distributionPitch: 0
+    distributionPitchCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionScale: 1
+    distributionScaleCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0.3
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    showAnimationProps: 1
+    animationPrimary: 0
+    animationSecondary: 0
+    animationEdge: 1
+    visible: 1
+    lockFlags: 0
+    nodeIDs: 04000000
+    parentGroupID: 1
+    childGroupIDs: 7f000000
+    lodQualityMultiplier: 1
+    geometryMode: 0
+    materialBranch: {fileID: 2100000, guid: 09dbac788adca36379a83a96f8d5b642, type: 2}
+    materialBreak: {fileID: 0}
+    materialFrond: {fileID: 0}
+    height: {x: 0.1, y: 13.76743}
+    radius: 0.62
+    radiusCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: -1
+        outSlope: -1
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: -1
+        outSlope: -1
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    radiusMode: 1
+    capSmoothing: 0
+    crinklyness: 0
+    crinkCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    seekBlend: 0
+    seekCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    noise: 0
+    noiseCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    noiseScaleU: 0
+    noiseScaleV: 0
+    flareSize: 0
+    flareHeight: 0
+    flareNoise: 0
+    weldHeight: 0.1
+    weldSpreadTop: 0
+    weldSpreadBottom: 0
+    breakingChance: 0
+    breakingSpot: {x: 0.4295444, y: 0.62954444}
+    frondCount: 4
+    frondWidth: 1.65
+    frondCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    frondRange: {x: 0.100000024, y: 1}
+    frondRotation: 0
+    frondCrease: 0
+  - _uniqueID: 127
+    seed: 1234
+    _internalSeed: 1493
+    m_Hash: 
+    distributionFrequency: 1
+    distributionMode: 0
+    distributionCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionNodes: 5
+    distributionTwirl: 0
+    distributionPitch: 0
+    distributionPitchCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionScale: 1
+    distributionScaleCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0.3
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    showAnimationProps: 1
+    animationPrimary: 0
+    animationSecondary: 0
+    animationEdge: 1
+    visible: 1
+    lockFlags: 7
+    nodeIDs: 80000000
+    parentGroupID: 3
+    childGroupIDs: d1000000
+    lodQualityMultiplier: 0
+    geometryMode: 0
+    materialBranch: {fileID: 2100000, guid: 09dbac788adca36379a83a96f8d5b642, type: 2}
+    materialBreak: {fileID: 0}
+    materialFrond: {fileID: 0}
+    height: {x: 0.1, y: 5.1}
+    radius: 0.51
+    radiusCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: -1
+        outSlope: -1
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: -1
+        outSlope: -1
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    radiusMode: 1
+    capSmoothing: 0
+    crinklyness: 0
+    crinkCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    seekBlend: 0
+    seekCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    noise: 0
+    noiseCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    noiseScaleU: 0
+    noiseScaleV: 0
+    flareSize: 0
+    flareHeight: 0.1
+    flareNoise: 0.3
+    weldHeight: 0.01
+    weldSpreadTop: 0
+    weldSpreadBottom: 0
+    breakingChance: 0
+    breakingSpot: {x: 0.4, y: 0.6}
+    frondCount: 1
+    frondWidth: 1
+    frondCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    frondRange: {x: 0.1, y: 1}
+    frondRotation: 0
+    frondCrease: 0
+  leafGroups:
+  - _uniqueID: 209
+    seed: 0
+    _internalSeed: 0
+    m_Hash: 
+    distributionFrequency: 37
+    distributionMode: 0
+    distributionCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionNodes: 5
+    distributionTwirl: 0
+    distributionPitch: 0.725
+    distributionPitchCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionScale: 0.371
+    distributionScaleCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0.3
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    showAnimationProps: 1
+    animationPrimary: 0
+    animationSecondary: 0
+    animationEdge: 0
+    visible: 1
+    lockFlags: 0
+    nodeIDs: d2000000d3000000d4000000d5000000d6000000d7000000d8000000d9000000da000000db000000dc000000dd000000de000000df000000e0000000e1000000e2000000e3000000e8000000e9000000f2000000
+    parentGroupID: 127
+    childGroupIDs: 
+    geometryMode: 3
+    materialLeaf: {fileID: 2100000, guid: d5bc801239ebdbf61b4730e95dc9597d, type: 2}
+    instanceMesh: {fileID: 0}
+    size: {x: 0.81324273, y: 1.0832868}
+    perpendicularAlign: 0
+    horizontalAlign: 0.543
+  nodes:
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 0
+    animSeed: 0
+    visible: 1
+    triStart: 0
+    triEnd: 0
+    vertStart: 0
+    vertEnd: 0
+    capRange: 0
+    breakOffset: 1
+    size: 3.38
+    scale: 1
+    offset: 0
+    baseAngle: 0
+    angle: 0
+    pitch: -0
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    matrix:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 0
+    groupID: 1
+    _uniqueID: 2
+  - spline:
+      nodes:
+      - point: {x: 0, y: 0, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0
+      - point: {x: 0, y: 1, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.104183726
+      - point: {x: 0, y: 2, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.20836745
+      - point: {x: 0, y: 3, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.3125512
+      - point: {x: 0, y: 4, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.4167349
+      - point: {x: 0, y: 5, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.52091867
+      - point: {x: 0, y: 6, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.6251024
+      - point: {x: 0, y: 7, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.72928613
+      - point: {x: 0, y: 8, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.8334698
+      - point: {x: 0, y: 9, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0.93765354
+      - point: {x: 0, y: 9.598428, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 1
+      tension: 0.5
+    seed: 0
+    animSeed: 0
+    visible: 1
+    triStart: 0
+    triEnd: 16
+    vertStart: 0
+    vertEnd: 15
+    capRange: 0
+    breakOffset: 1
+    size: 0.43225387
+    scale: 0.69718367
+    offset: 0
+    baseAngle: 0
+    angle: 0
+    pitch: -0
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    matrix:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: -0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 3
+    _uniqueID: 4
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 0
+    animSeed: 0.001
+    visible: 1
+    triStart: 16
+    triEnd: 18
+    vertStart: 15
+    vertEnd: 19
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.9139111
+    offset: 0.3030303
+    baseAngle: 233.9556
+    angle: 233.9556
+    pitch: -21.074999
+    rotation: {x: 0.3890819, y: 0.28687632, z: -0.12891167, w: 0.86585164}
+    matrix:
+      e00: -0.26255316
+      e01: -0.9568381
+      e02: 0.12460564
+      e03: -1.2054529
+      e10: 0.53798145
+      e11: -0.25236064
+      e12: -0.80429465
+      e13: 1.5366856
+      e20: 0.80102533
+      e21: -0.14413463
+      e22: 0.58101946
+      e23: -0.18158507
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 21
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 3
+    animSeed: 0.30774847
+    visible: 1
+    triStart: 18
+    triEnd: 20
+    vertStart: 19
+    vertEnd: 23
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.39014423
+    offset: 0.8787879
+    baseAngle: 229.80705
+    angle: 229.80705
+    pitch: -21.074999
+    rotation: {x: 0.6030092, y: -0.05708505, z: 0.043325912, w: 0.79450864}
+    matrix:
+      e00: -0.6849971
+      e01: -0.40574673
+      e02: 0.60510206
+      e03: -0.18270937
+      e10: -0.12949912
+      e11: -0.7495248
+      e12: -0.6491859
+      e13: 5.07429
+      e20: 0.7169442
+      e21: -0.52305067
+      e22: 0.46087843
+      e23: -0.23553179
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 22
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7
+    animSeed: 0.71674645
+    visible: 1
+    triStart: 20
+    triEnd: 22
+    vertStart: 23
+    vertEnd: 27
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7147311
+    offset: 0.45454547
+    baseAngle: 100.05684
+    angle: 100.05684
+    pitch: -21.074999
+    rotation: {x: -0.33435848, y: -0.46944705, z: -0.19797069, w: 0.79286283}
+    matrix:
+      e00: 0.29057357
+      e01: 0.3625253
+      e02: 0.88551813
+      e03: 0.35725054
+      e10: -0.78999025
+      e11: 0.61306393
+      e12: 0.008242729
+      e13: 3.3860695
+      e20: -0.539891
+      e21: -0.70194584
+      e22: 0.4645317
+      e23: -0.69173247
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 23
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 11
+    animSeed: 0.1257444
+    visible: 1
+    triStart: 22
+    triEnd: 24
+    vertStart: 27
+    vertEnd: 31
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.47272438
+    offset: 0.6969697
+    baseAngle: 180.46136
+    angle: 180.46136
+    pitch: -21.074999
+    rotation: {x: -0.55873644, y: 0.20090243, z: 0.14172003, w: 0.7920652}
+    matrix:
+      e00: -0.8774086
+      e01: 0.44946152
+      e02: -0.16774514
+      e03: 0.28007016
+      e10: 0.4291245
+      e11: 0.89161974
+      e12: 0.14445266
+      e13: 4.818094
+      e20: 0.21449076
+      e21: 0.05476049
+      e22: -0.97518975
+      e23: 0.034122564
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 24
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 14
+    animSeed: 0.43249288
+    visible: 1
+    triStart: 24
+    triEnd: 26
+    vertStart: 31
+    vertEnd: 35
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.48352835
+    offset: 0.6666667
+    baseAngle: 13.663045
+    angle: 13.663045
+    pitch: -21.074999
+    rotation: {x: -0.57315546, y: -0.07464771, z: -0.05253875, w: 0.8143465}
+    matrix:
+      e00: 0.9741559
+      e01: 0.14315666
+      e02: 0.17471825
+      e03: 0.09290404
+      e10: -0.163769
+      e11: 0.9803648
+      e12: 0.109838575
+      e13: 4.7160273
+      e20: -0.15556352
+      e21: -0.1356133
+      e22: 0.9784727
+      e23: -0.08800864
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 25
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 18
+    animSeed: 0.84149086
+    visible: 1
+    triStart: 26
+    triEnd: 28
+    vertStart: 35
+    vertEnd: 39
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7629669
+    offset: 0
+    baseAngle: 128.00494
+    angle: 128.00494
+    pitch: -21.074999
+    rotation: {x: 0.4480842, y: -0.024626298, z: 0.012348999, w: 0.8935668}
+    matrix:
+      e00: -0.5935399
+      e01: 0.74688417
+      e02: -0.29978994
+      e03: 0.94053984
+      e10: -0.048019636
+      e11: -0.40470222
+      e12: -0.9131867
+      e13: -0.5096353
+      e20: -0.8033704
+      e21: -0.52761704
+      e22: 0.2760723
+      e23: -0.66442007
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 26
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 22
+    animSeed: 0.25048882
+    visible: 1
+    triStart: 28
+    triEnd: 30
+    vertStart: 39
+    vertEnd: 43
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7146751
+    offset: 0.4040404
+    baseAngle: 273.9986
+    angle: 273.9986
+    pitch: -21.074999
+    rotation: {x: 0.45394015, y: 0.21048726, z: -0.111279964, w: 0.85863274}
+    matrix:
+      e00: 0.2619824
+      e01: -0.7965644
+      e02: 0.5448396
+      e03: -0.80489683
+      e10: 0.41670123
+      e11: -0.415851
+      e12: -0.80834895
+      e13: 2.0526211
+      e20: 0.8704741
+      e21: 0.43880853
+      e22: 0.2229837
+      e23: 0.44339868
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 27
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 26
+    animSeed: 0.6594868
+    visible: 1
+    triStart: 30
+    triEnd: 32
+    vertStart: 43
+    vertEnd: 47
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.87739235
+    offset: 0.3030303
+    baseAngle: 189.41402
+    angle: 189.41402
+    pitch: -21.074999
+    rotation: {x: -0.48223248, y: 0.3933012, z: 0.2564403, w: 0.73959744}
+    matrix:
+      e00: -0.4927413
+      e01: 0.72528934
+      e02: -0.48079208
+      e03: 0.8872543
+      e10: 0.7470095
+      e11: 0.6359476
+      e12: 0.193771
+      e13: 2.6325786
+      e20: 0.44629854
+      e21: -0.26367745
+      e22: -0.85515594
+      e23: -0.32255948
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 28
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 29
+    animSeed: 0.9662353
+    visible: 1
+    triStart: 32
+    triEnd: 34
+    vertStart: 47
+    vertEnd: 51
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.71784574
+    offset: 0.46464646
+    baseAngle: 150.46143
+    angle: 150.46143
+    pitch: -21.074999
+    rotation: {x: -0.5227277, y: 0.099004924, z: 0.061281193, w: 0.84451073}
+    matrix:
+      e00: -0.89590234
+      e01: 0.19197343
+      e02: 0.40063047
+      e03: 0.18881571
+      e10: 0.2083889
+      e11: 0.9780424
+      e12: -0.0026508775
+      e13: 3.8057005
+      e20: -0.39234257
+      e21: 0.08111193
+      e22: -0.9162357
+      e23: 0.07977774
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 29
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 33
+    animSeed: 0.37523323
+    visible: 1
+    triStart: 34
+    triEnd: 36
+    vertStart: 51
+    vertEnd: 55
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3952564
+    offset: 0.65656567
+    baseAngle: 179.67819
+    angle: 179.67819
+    pitch: -21.074999
+    rotation: {x: 0.21390688, y: 0.10849157, z: -0.023912113, w: 0.9705162}
+    matrix:
+      e00: -0.97583807
+      e01: -0.087236255
+      e02: -0.20032343
+      e03: -0.049350336
+      e10: 0.1989506
+      e11: 0.024246462
+      e12: -0.9797094
+      e13: 4.0320334
+      e20: 0.09032329
+      e21: -0.99589247
+      e22: -0.0063046818
+      e23: -0.5633853
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 33
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 37
+    animSeed: 0.7842312
+    visible: 1
+    triStart: 36
+    triEnd: 38
+    vertStart: 55
+    vertEnd: 59
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7828557
+    offset: 0.05050505
+    baseAngle: 135.24344
+    angle: 135.24344
+    pitch: -21.074999
+    rotation: {x: -0.043214545, y: 0.6896835, z: 0.041300908, w: 0.72163934}
+    matrix:
+      e00: -0.3369927
+      e01: 0.71300155
+      e02: -0.61486924
+      e03: 0.89418024
+      e10: 0.90027124
+      e11: 0.43518427
+      e12: 0.01122531
+      e13: 0.78109705
+      e20: 0.27558497
+      e21: -0.5497666
+      e22: -0.7885488
+      e23: -0.6894661
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 34
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 41
+    animSeed: 0.19322915
+    visible: 1
+    triStart: 38
+    triEnd: 40
+    vertStart: 59
+    vertEnd: 63
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.8609251
+    offset: 0.01010101
+    baseAngle: 332.67313
+    angle: 332.67313
+    pitch: -21.074999
+    rotation: {x: -0.29086867, y: 0.5815863, z: 0.23405719, w: 0.72275174}
+    matrix:
+      e00: 0.40032727
+      e01: -0.8616907
+      e02: 0.31181285
+      e03: -1.1652037
+      e10: 0.86281955
+      e11: 0.46905777
+      e12: 0.18848653
+      e13: 0.66888773
+      e20: -0.3086753
+      e21: 0.19358177
+      e22: 0.9312602
+      e23: 0.261767
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 35
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 44
+    animSeed: 0.49997762
+    visible: 1
+    triStart: 40
+    triEnd: 42
+    vertStart: 63
+    vertEnd: 67
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.4858222
+    offset: 0.5555556
+    baseAngle: 189.9674
+    angle: 189.9674
+    pitch: -21.074999
+    rotation: {x: -0.30276695, y: -0.24718075, z: -0.0816274, w: 0.91682655}
+    matrix:
+      e00: -0.8891755
+      e01: -0.38145718
+      e02: 0.25269938
+      e03: -0.26946437
+      e10: -0.45290342
+      e11: 0.8123619
+      e12: -0.36735097
+      e13: 3.9739904
+      e20: -0.065154634
+      e21: -0.441088
+      e22: -0.8950955
+      e23: -0.31158805
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 36
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 48
+    animSeed: 0.9089756
+    visible: 1
+    triStart: 42
+    triEnd: 44
+    vertStart: 67
+    vertEnd: 71
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 1.0597713
+    offset: 0.18181819
+    baseAngle: 6.5399985
+    angle: 6.5399985
+    pitch: -21.074999
+    rotation: {x: 0.24028517, y: 0.2557803, z: -0.06579741, w: 0.93408257}
+    matrix:
+      e00: 0.829721
+      e01: 0.3546404
+      e02: 0.43103746
+      e03: 0.5198495
+      e10: 0.4590197
+      e11: 0.0058604414
+      e12: -0.8884069
+      e13: 1.1213607
+      e20: -0.317591
+      e21: 0.9349845
+      e22: -0.15792438
+      e23: 1.3705466
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 37
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 52
+    animSeed: 0.31797355
+    visible: 1
+    triStart: 44
+    triEnd: 46
+    vertStart: 71
+    vertEnd: 75
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.16837281
+    offset: 0.9292929
+    baseAngle: 45.109055
+    angle: 45.109055
+    pitch: -21.074999
+    rotation: {x: -0.15470389, y: -0.6784248, z: -0.14940536, w: 0.70248455}
+    matrix:
+      e00: 0.3276263
+      e01: 0.87290174
+      e02: -0.3615295
+      e03: 0.17760582
+      e10: -0.90322506
+      e11: 0.4016406
+      e12: 0.15122542
+      e13: 5.8451996
+      e20: 0.27720988
+      e21: 0.2769971
+      e22: 0.92001486
+      e23: 0.05635949
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 38
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 56
+    animSeed: 0.7269715
+    visible: 1
+    triStart: 46
+    triEnd: 48
+    vertStart: 75
+    vertEnd: 79
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.82113934
+    offset: 0.28282827
+    baseAngle: 260.714
+    angle: 260.714
+    pitch: -21.074999
+    rotation: {x: -0.5194385, y: -0.43325022, z: -0.34616566, w: 0.6501132}
+    matrix:
+      e00: -0.4572728
+      e01: -0.18076286
+      e02: -0.8707619
+      e03: -0.21277314
+      e10: -0.83156794
+      e11: 0.43401402
+      e12: 0.34659278
+      e13: 2.2418468
+      e20: 0.31527176
+      e21: 0.88258517
+      e22: -0.3487794
+      e23: 1.0388772
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 39
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 59
+    animSeed: 0.03372
+    visible: 1
+    triStart: 48
+    triEnd: 50
+    vertStart: 79
+    vertEnd: 83
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.26442683
+    offset: 0.9191919
+    baseAngle: 28.827526
+    angle: 28.827526
+    pitch: -21.074999
+    rotation: {x: 0.6062609, y: 0.23300618, z: -0.19200477, w: 0.7357241}
+    matrix:
+      e00: 0.5981369
+      e01: 0.7432425
+      e02: -0.29970452
+      e03: 0.22634211
+      e10: 0.5208474
+      e11: -0.64475954
+      e12: -0.55946666
+      e13: 5.499914
+      e20: -0.60905683
+      e21: 0.17853726
+      e22: -0.77277035
+      e23: 0.05437055
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 40
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 63
+    animSeed: 0.44271797
+    visible: 1
+    triStart: 50
+    triEnd: 52
+    vertStart: 83
+    vertEnd: 87
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 1.0782281
+    offset: 0.07070707
+    baseAngle: 70.65712
+    angle: 70.65712
+    pitch: -21.074999
+    rotation: {x: 0.5176714, y: -0.02297372, z: 0.013907184, w: 0.855158}
+    matrix:
+      e00: 0.35237342
+      e01: 0.73627174
+      e02: -0.57769966
+      e03: 1.1334556
+      e10: -0.048550956
+      e11: -0.60207987
+      e12: -0.7969583
+      e13: -0.5637536
+      e20: -0.9345992
+      e21: 0.3088748
+      e22: -0.17641018
+      e23: 0.47549814
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 41
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 67
+    animSeed: 0.8517159
+    visible: 1
+    triStart: 52
+    triEnd: 54
+    vertStart: 87
+    vertEnd: 91
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.8191474
+    offset: 0.34343433
+    baseAngle: 74.18026
+    angle: 74.18026
+    pitch: -21.074999
+    rotation: {x: 0.6845326, y: -0.12105764, z: 0.11683001, w: 0.70930314}
+    matrix:
+      e00: 0.39562455
+      e01: 0.3339645
+      e02: -0.85554004
+      e03: 0.38239357
+      e10: -0.29884192
+      e11: -0.8340365
+      e12: -0.46376315
+      e13: 1.1469167
+      e20: -0.86843216
+      e21: 0.4391474
+      e22: -0.2301626
+      e23: 0.5028293
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 42
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 71
+    animSeed: 0.2607139
+    visible: 1
+    triStart: 54
+    triEnd: 56
+    vertStart: 91
+    vertEnd: 95
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.5103881
+    offset: 0.46464646
+    baseAngle: 324.55334
+    angle: 324.55334
+    pitch: -21.074999
+    rotation: {x: 0.3657014, y: 0.39798373, z: -0.17694494, w: 0.82253385}
+    matrix:
+      e00: 0.7028614
+      e01: 0.008299838
+      e02: 0.7112785
+      e03: 0.006441451
+      e10: 0.70649356
+      e11: -0.12451371
+      e12: -0.6966802
+      e13: 2.7471113
+      e20: 0.0827816
+      e21: 0.9921832
+      e22: -0.0933797
+      e23: 0.77002704
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 20
+    _uniqueID: 43
+  - spline:
+      nodes:
+      - point: {x: 0, y: 0, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0
+      - point: {x: 0.015458551, y: -0.24002662, z: -2.705153}
+        rot: {x: -0.7320546, y: -0.012911064, z: -0.012010906, w: 0.6810177}
+        normal: {x: 0, y: 0.99739444, z: -0.07214122}
+        tangent: {x: 0.03526257, y: -0.072096355, z: -0.99677414}
+        time: 0.49244305
+      - point: {x: 0.1968254, y: -0.39602417, z: -5.4940896}
+        rot: {x: -0.7262081, y: -0.023748834, z: -0.02206136, w: 0.68671036}
+        normal: {x: -0.00057477417, y: 0.9984371, z: -0.055884372}
+        tangent: {x: 0.064792894, y: -0.055729765, z: -0.9963413}
+        time: 1
+      tension: 0.5
+    seed: 1493
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 16
+    triEnd: 24
+    vertStart: 15
+    vertEnd: 25
+    capRange: 0
+    breakOffset: 1
+    size: 0.17683111
+    scale: 0.69759583
+    offset: 0.45454547
+    baseAngle: 313.8106
+    angle: 313.8106
+    pitch: -0
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    matrix:
+      e00: 0.69227684
+      e01: -0.721632
+      e02: 0
+      e03: -0.17014265
+      e10: 0
+      e11: 0.00000011920929
+      e12: -0.9999999
+      e13: 4.3629217
+      e20: 0.721632
+      e21: 0.6922767
+      e22: 0.00000011920929
+      e23: 0.16322142
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 127
+    _uniqueID: 128
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 0
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 24
+    triEnd: 26
+    vertStart: 25
+    vertEnd: 29
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.80834603
+    offset: 0.3030303
+    baseAngle: 233.9556
+    angle: 233.9556
+    pitch: -54.375
+    rotation: {x: 0.3890819, y: 0.28687632, z: -0.12891167, w: 0.86585164}
+    matrix:
+      e00: -0.6696329
+      e01: -0.741627
+      e02: -0.039765507
+      e03: -0.76018393
+      e10: -0.08051744
+      e11: 0.12571949
+      e12: -0.988793
+      e13: 6.0154457
+      e20: 0.73831487
+      e21: -0.6589265
+      e22: -0.1438998
+      e23: -0.55191547
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 210
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 3
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 26
+    triEnd: 28
+    vertStart: 29
+    vertEnd: 33
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7053039
+    offset: 0.8787879
+    baseAngle: 229.80705
+    angle: 229.80705
+    pitch: -54.375
+    rotation: {x: 0.6030092, y: -0.05708505, z: 0.043325912, w: 0.79450864}
+    matrix:
+      e00: -0.9006151
+      e01: -0.43421355
+      e02: 0.018739909
+      e03: -0.10523136
+      e10: 0.05121872
+      e11: -0.1488545
+      e12: -0.9875318
+      e13: 9.273927
+      e20: 0.4315892
+      e21: -0.8884262
+      e22: 0.15630043
+      e23: -0.6222987
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 211
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 28
+    triEnd: 30
+    vertStart: 33
+    vertEnd: 37
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7235003
+    offset: 0.45454547
+    baseAngle: 100.05684
+    angle: 100.05684
+    pitch: -54.375
+    rotation: {x: -0.33435848, y: -0.46944705, z: -0.19797069, w: 0.79286283}
+    matrix:
+      e00: 0.2840606
+      e01: 0.8689757
+      e02: 0.4052047
+      e03: 0.70985585
+      e10: -0.62658733
+      e11: 0.48812824
+      e12: -0.60755175
+      e13: 7.249992
+      e20: -0.72573954
+      e21: -0.08131462
+      e22: 0.6831472
+      e23: -0.05194182
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 212
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 11
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 30
+    triEnd: 32
+    vertStart: 37
+    vertEnd: 41
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.6604755
+    offset: 0.6969697
+    baseAngle: 180.46136
+    angle: 180.46136
+    pitch: -54.375
+    rotation: {x: -0.55873644, y: 0.20090243, z: 0.14172003, w: 0.7920652}
+    matrix:
+      e00: -0.95583034
+      e01: 0.19925036
+      e02: 0.21607345
+      e03: 0.25965288
+      e10: 0.045922473
+      e11: 0.82735693
+      e12: -0.5597961
+      e13: 8.911866
+      e20: -0.29030943
+      e21: -0.52514744
+      e22: -0.7999629
+      e23: -0.36922005
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 213
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 14
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 32
+    triEnd: 34
+    vertStart: 41
+    vertEnd: 45
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.64583707
+    offset: 0.6666667
+    baseAngle: 13.663045
+    angle: 13.663045
+    pitch: -54.375
+    rotation: {x: -0.57315546, y: -0.07464771, z: -0.05253875, w: 0.8143465}
+    matrix:
+      e00: 0.9135931
+      e01: 0.2644114
+      e02: -0.3089244
+      e03: 0.28706187
+      e10: -0.38727897
+      e11: 0.79736733
+      e12: -0.46283942
+      e13: 8.689075
+      e20: 0.12394622
+      e21: 0.54248685
+      e22: 0.8308703
+      e23: 0.38611856
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 214
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 18
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 34
+    triEnd: 36
+    vertStart: 45
+    vertEnd: 49
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.6151164
+    offset: 0
+    baseAngle: 128.00494
+    angle: 128.00494
+    pitch: -54.375
+    rotation: {x: 0.4480842, y: -0.024626298, z: 0.012348999, w: 0.8935668}
+    matrix:
+      e00: -0.4023521
+      e01: 0.8324681
+      e02: 0.380933
+      e03: 0.4891284
+      e10: 0.4162677
+      e11: 0.53695565
+      e12: -0.73375744
+      e13: 4.788162
+      e20: -0.8153737
+      e21: -0.13665867
+      e22: -0.56257486
+      e23: 0.054994922
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 215
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 22
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 36
+    triEnd: 38
+    vertStart: 49
+    vertEnd: 53
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.6905982
+    offset: 0.4040404
+    baseAngle: 273.9986
+    angle: 273.9986
+    pitch: -54.375
+    rotation: {x: 0.45394015, y: 0.21048726, z: -0.111279964, w: 0.85863274}
+    matrix:
+      e00: -0.115015745
+      e01: -0.99303395
+      e02: -0.025590897
+      e03: -0.8153909
+      e10: 0.05967158
+      e11: 0.018808603
+      e12: -0.99804085
+      e13: 6.5565934
+      e20: 0.99156976
+      e21: -0.11631757
+      e22: 0.057092667
+      e23: -0.06524799
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 216
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 26
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 38
+    triEnd: 40
+    vertStart: 53
+    vertEnd: 57
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7776433
+    offset: 0.3030303
+    baseAngle: 189.41402
+    angle: 189.41402
+    pitch: -54.375
+    rotation: {x: -0.48223248, y: 0.3933012, z: 0.2564403, w: 0.73959744}
+    matrix:
+      e00: -0.9744444
+      e01: -0.005666837
+      e02: -0.22455798
+      e03: -0.07439535
+      e10: 0.07834698
+      e11: 0.9283311
+      e12: -0.3634049
+      e13: 6.73465
+      e20: 0.2105235
+      e21: -0.37171128
+      e22: -0.9041631
+      e23: -0.27293554
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 217
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 29
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 40
+    triEnd: 42
+    vertStart: 57
+    vertEnd: 61
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.73446685
+    offset: 0.46464646
+    baseAngle: 150.46143
+    angle: 150.46143
+    pitch: -54.375
+    rotation: {x: -0.5227277, y: 0.099004924, z: 0.061281193, w: 0.84451073}
+    matrix:
+      e00: -0.66678846
+      e01: 0.37017107
+      e02: 0.64681274
+      e03: 0.30867133
+      e10: -0.106367454
+      e11: 0.8117599
+      e12: -0.5742228
+      e13: 7.5822644
+      e20: -0.7376173
+      e21: -0.45168492
+      e22: -0.50189793
+      e23: -0.36178294
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 218
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 33
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 42
+    triEnd: 44
+    vertStart: 61
+    vertEnd: 65
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.5247663
+    offset: 0.65656567
+    baseAngle: 179.67819
+    angle: 179.67819
+    pitch: -54.375
+    rotation: {x: 0.21390688, y: 0.10849157, z: -0.023912113, w: 0.9705162}
+    matrix:
+      e00: -0.95059204
+      e01: 0.31041878
+      e02: 0.0038160086
+      e03: 0.27693024
+      e10: 0.058461383
+      e11: 0.19107091
+      e12: -0.9798337
+      e13: 8.174227
+      e20: -0.30488795
+      e21: -0.9311992
+      e22: -0.19977796
+      e23: -0.5419604
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 219
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 37
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 44
+    triEnd: 46
+    vertStart: 65
+    vertEnd: 69
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.6322641
+    offset: 0.05050505
+    baseAngle: 135.24344
+    angle: 135.24344
+    pitch: -54.375
+    rotation: {x: -0.043214545, y: 0.6896835, z: 0.041300908, w: 0.72163934}
+    matrix:
+      e00: -0.9680555
+      e01: 0.13040318
+      e02: 0.21415702
+      e03: -0.054788224
+      e10: 0.059061956
+      e11: 0.9486765
+      e12: -0.31068403
+      e13: 5.287339
+      e20: -0.24367991
+      e21: -0.2881109
+      e22: -0.92607343
+      e23: -0.07765011
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 220
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 41
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 46
+    triEnd: 48
+    vertStart: 69
+    vertEnd: 73
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.6901815
+    offset: 0.01010101
+    baseAngle: 332.67313
+    angle: 332.67313
+    pitch: -54.375
+    rotation: {x: -0.29086867, y: 0.5815863, z: 0.23405719, w: 0.72275174}
+    matrix:
+      e00: 0.5618891
+      e01: -0.82558155
+      e02: 0.05192119
+      e03: -0.882506
+      e10: 0.2972369
+      e11: 0.14292729
+      e12: -0.94404566
+      e13: 4.5154395
+      e20: 0.7719656
+      e21: 0.54588187
+      e22: 0.3257025
+      e23: 0.6338419
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 221
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 44
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 48
+    triEnd: 50
+    vertStart: 73
+    vertEnd: 77
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.55977774
+    offset: 0.5555556
+    baseAngle: 189.9674
+    angle: 189.9674
+    pitch: -54.375
+    rotation: {x: -0.30276695, y: -0.24718075, z: -0.0816274, w: 0.91682655}
+    matrix:
+      e00: -0.89074516
+      e01: 0.03898342
+      e02: 0.45282865
+      e03: 0.06729339
+      e10: -0.35847956
+      e11: 0.5522181
+      e12: -0.75269365
+      e13: 7.7822714
+      e20: -0.27940273
+      e21: -0.8327879
+      e22: -0.47791088
+      e23: -0.52889454
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 222
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 48
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 50
+    triEnd: 52
+    vertStart: 77
+    vertEnd: 81
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.87456095
+    offset: 0.18181819
+    baseAngle: 6.5399985
+    angle: 6.5399985
+    pitch: -54.375
+    rotation: {x: 0.24028517, y: 0.2557803, z: -0.06579741, w: 0.93408257}
+    matrix:
+      e00: 0.9203664
+      e01: -0.1615319
+      e02: 0.3561364
+      e03: -0.28271902
+      e10: 0.33237883
+      e11: -0.15668988
+      e12: -0.9300389
+      e13: 4.9996996
+      e20: 0.20603397
+      e21: 0.9743488
+      e22: -0.09052241
+      e23: 1.1028229
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 223
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 52
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 52
+    triEnd: 54
+    vertStart: 81
+    vertEnd: 85
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.33053252
+    offset: 0.9292929
+    baseAngle: 45.109055
+    angle: 45.109055
+    pitch: -54.375
+    rotation: {x: -0.15470389, y: -0.6784248, z: -0.14940536, w: 0.70248455}
+    matrix:
+      e00: 0.6607769
+      e01: 0.46027803
+      e02: -0.59288955
+      e03: 0.38845158
+      e10: -0.74812484
+      e11: 0.340012
+      e12: -0.5698254
+      e13: 9.728331
+      e20: -0.060688555
+      e21: 0.8200829
+      e22: 0.5690175
+      e23: 0.30892262
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 224
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 56
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 54
+    triEnd: 56
+    vertStart: 85
+    vertEnd: 89
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.72052747
+    offset: 0.28282827
+    baseAngle: 260.714
+    angle: 260.714
+    pitch: -54.375
+    rotation: {x: -0.5194385, y: -0.43325022, z: -0.34616566, w: 0.6501132}
+    matrix:
+      e00: -0.11653924
+      e01: -0.90731734
+      e02: -0.4039727
+      e03: -0.8467019
+      e10: -0.8895648
+      e11: 0.27624458
+      e12: -0.36381775
+      e13: 6.0040298
+      e20: 0.44169343
+      e21: 0.31696087
+      e22: -0.839311
+      e23: 0.3383452
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 225
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 59
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 56
+    triEnd: 58
+    vertStart: 89
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.5052425
+    offset: 0.9191919
+    baseAngle: 28.827526
+    angle: 28.827526
+    pitch: -54.375
+    rotation: {x: 0.6062609, y: 0.23300618, z: -0.19200477, w: 0.7357241}
+    matrix:
+      e00: 0.9208057
+      e01: 0.386218
+      e02: 0.054337382
+      e03: 0.42746183
+      e10: 0.114440486
+      e11: -0.1343621
+      e12: -0.9843018
+      e13: 9.499234
+      e20: -0.37285423
+      e21: 0.91256905
+      e22: -0.16792035
+      e23: 0.5009552
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 226
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 63
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 58
+    triEnd: 60
+    vertStart: 93
+    vertEnd: 97
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.86108184
+    offset: 0.07070707
+    baseAngle: 70.65712
+    angle: 70.65712
+    pitch: -54.375
+    rotation: {x: 0.5176714, y: -0.02297372, z: 0.013907184, w: 0.855158}
+    matrix:
+      e00: 0.49894643
+      e01: 0.8207493
+      e02: 0.27825037
+      e03: 0.6877059
+      e10: 0.6084018
+      e11: -0.10308027
+      e12: -0.7869066
+      e13: 4.502458
+      e20: -0.6171708
+      e21: 0.5619123
+      e22: -0.55077696
+      e23: 0.7237464
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 227
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 67
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 60
+    triEnd: 62
+    vertStart: 97
+    vertEnd: 101
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.74879056
+    offset: 0.34343433
+    baseAngle: 74.18026
+    angle: 74.18026
+    pitch: -54.375
+    rotation: {x: 0.6845326, y: -0.12105764, z: 0.11683001, w: 0.70930314}
+    matrix:
+      e00: 0.6817266
+      e01: 0.7188268
+      e02: -0.13615015
+      e03: 0.5699654
+      e10: 0.14031076
+      e11: -0.31110334
+      e12: -0.9399613
+      e13: 5.8879147
+      e20: -0.7180263
+      e21: 0.62169325
+      e22: -0.31294656
+      e23: 0.58467185
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 232
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 71
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 62
+    triEnd: 64
+    vertStart: 101
+    vertEnd: 105
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.5299825
+    offset: 0.46464646
+    baseAngle: 324.55334
+    angle: 324.55334
+    pitch: -54.375
+    rotation: {x: 0.3657014, y: 0.39798373, z: -0.17694494, w: 0.82253385}
+    matrix:
+      e00: 0.7916987
+      e01: -0.6083194
+      e02: 0.05622059
+      e03: -0.3782366
+      e10: 0.18858549
+      e11: 0.15582365
+      e12: -0.9696157
+      e13: 7.006542
+      e20: 0.5810755
+      e21: 0.7782458
+      e22: 0.23808557
+      e23: 0.49885535
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 233
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 74
+    animSeed: 0.6594909
+    visible: 1
+    triStart: 64
+    triEnd: 66
+    vertStart: 105
+    vertEnd: 109
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.81318897
+    offset: 0.32323232
+    baseAngle: 173.61392
+    angle: 173.61392
+    pitch: -54.375
+    rotation: {x: 0.45695183, y: -0.38502324, z: 0.22894667, w: 0.76846313}
+    matrix:
+      e00: -0.62891996
+      e01: 0.7577398
+      e02: 0.17404133
+      e03: 0.64630204
+      e10: -0.12144917
+      e11: 0.12535691
+      e12: -0.98465014
+      e13: 6.144458
+      e20: -0.7679258
+      e21: -0.64040315
+      e22: 0.013187289
+      e23: -0.5430944
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 128
+    groupID: 209
+    _uniqueID: 242
+  mesh: {fileID: 4661925904814132638}
+  optimizedSolidMaterial: {fileID: -8381689880883631273}
+  optimizedCutoutMaterial: {fileID: -5104100813160913747}
+  isInPreviewMode: 0
