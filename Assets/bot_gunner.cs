@@ -12,6 +12,7 @@ public class bot_gunner : MonoBehaviour
 
     public float offset_right;
     public float offset_up;
+    public bool long_range;
 
     void Start()
     {
@@ -33,11 +34,12 @@ public class bot_gunner : MonoBehaviour
     }
     public void find_new_target(){
 
-        if(!isNotMine() || !PhotonNetwork.IsConnected){
+        if (!isNotMine() || !PhotonNetwork.IsConnected)
+        {
             targeting = null;
 
-            GameObject closest_target=null;
-            float closest_dist=max_range;
+            GameObject closest_target = null;
+            float closest_dist = max_range;
             if (enemy)
             {
                 for (int i = 0; i < enable_controls.FRIENDLY_TANKS.Count; i++)
@@ -75,8 +77,10 @@ public class bot_gunner : MonoBehaviour
                 }
             }
 
-            if(closest_target)targeting = closest_target.gameObject;
-            if(targeting) check_partial_cover();
+            if (closest_target) targeting = closest_target.gameObject;
+            if (targeting) check_partial_cover();
+            long_range = false;
+            if (targeting && closest_dist * closest_dist / max_range * max_range > 0.25f) long_range = true;//"long range" if target distance is at least half of the bot's max range
         }
 
         Invoke("find_new_target", Random.Range(5, 10));
@@ -88,6 +92,11 @@ public class bot_gunner : MonoBehaviour
         if(offset_up==100)return;
 
         //Vector3 vertical_diff = Vector3.up * (targeting.transform.position.y - gun.transform.position.y)/20; //vertical diff because when the target is higher than the shooter, the shooter ends up shooting terrain (because the shot is a straight line to the target's center), so a slight offset when shooting up/down
+        if (long_range)
+        {
+            offset_right += Random.Range(-3, 3f);
+            offset_up += Random.Range(-2, 2f);
+        }
         gun.AIM_AT = targeting.transform.position + (offset_right*gun.shot_loc.transform.right)+(offset_up*gun.shot_loc.transform.up);
         //print(""+offset_right+" "+offset_up);
     }

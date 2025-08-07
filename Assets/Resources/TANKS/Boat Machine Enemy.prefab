@@ -4740,7 +4740,7 @@ MonoBehaviour:
   enemy: 1
   view: {fileID: 4506191965026162204}
   maxhp: 0
-  max_hp: 175
+  max_hp: 135
   hp_counter: {fileID: 1142132748911496106}
   max_speed: 17
   acc: 2
@@ -8196,7 +8196,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: pen
-      value: 12
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: zoom

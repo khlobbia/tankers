@@ -1222,6 +1222,9 @@ MonoBehaviour:
   rb: {fileID: 0}
   isDestroyed: 0
   refreshed_after_death: 0
+  description: vroom vroom
+  tier: 1
+  type: 0
 --- !u!114 &8907127959134808656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7043,7 +7046,7 @@ PrefabInstance:
       objectReference: {fileID: 2590400758746374029}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: max_inaccuracy
-      value: 0.8
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_horizontal

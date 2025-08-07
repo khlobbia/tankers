@@ -12941,6 +12941,9 @@ MonoBehaviour:
   rb: {fileID: 0}
   isDestroyed: 0
   refreshed_after_death: 0
+  description: Easy to use with a friend, and it looks pretty cool.
+  tier: 1
+  type: 2
 --- !u!114 &1561322063804682101
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15687,7 +15690,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: aim_time
-      value: 1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: shot_loc
@@ -15719,7 +15722,7 @@ PrefabInstance:
       objectReference: {fileID: 2705785503249769733}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: max_inaccuracy
-      value: 1.5
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_horizontal
@@ -15735,7 +15738,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: horizontal_traverse
-      value: 25
+      value: 35
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: turret_views.Array.data[0]
@@ -15846,7 +15849,7 @@ PrefabInstance:
       objectReference: {fileID: 8300000, guid: 20f1e608a627e09cdb438efd060b44eb, type: 3}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: pen
-      value: 1
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: zoom
@@ -15870,7 +15873,7 @@ PrefabInstance:
       objectReference: {fileID: 61372920522592318}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: inaccuracy
-      value: 0.75
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: recoil_amt
@@ -15898,7 +15901,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: max_inaccuracy
-      value: 0.75
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_horizontal

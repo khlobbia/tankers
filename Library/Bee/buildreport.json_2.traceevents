@@ -1,307 +1,805 @@
-{ "pid": 7325, "tid": 34359738368, "ph": "M", "name": "thread_name", "args": { "name": "ReadEntireBinlogFromIpcAsync" } },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155937240, "dur": 11737, "ph": "X", "name": "WaitForConnectionAsync", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155948977, "dur": 61937, "ph": "X", "name": "UpdateFromStreamAsync", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155948986, "dur": 32, "ph": "X", "name": "ReadAsync 0", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155949021, "dur": 6, "ph": "X", "name": "ProcessMessages 63", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155949027, "dur": 1243, "ph": "X", "name": "ReadAsync 63", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950281, "dur": 3, "ph": "X", "name": "ProcessMessages 5083", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950285, "dur": 286, "ph": "X", "name": "ReadAsync 5083", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950576, "dur": 3, "ph": "X", "name": "ProcessMessages 6622", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950580, "dur": 51, "ph": "X", "name": "ReadAsync 6622", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950631, "dur": 1, "ph": "X", "name": "ProcessMessages 2137", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950633, "dur": 47, "ph": "X", "name": "ReadAsync 2137", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950684, "dur": 1, "ph": "X", "name": "ProcessMessages 1681", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950686, "dur": 51, "ph": "X", "name": "ReadAsync 1681", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950743, "dur": 1, "ph": "X", "name": "ProcessMessages 1654", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950745, "dur": 51, "ph": "X", "name": "ReadAsync 1654", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950798, "dur": 1, "ph": "X", "name": "ProcessMessages 2126", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950799, "dur": 40, "ph": "X", "name": "ReadAsync 2126", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950840, "dur": 1, "ph": "X", "name": "ProcessMessages 1482", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950841, "dur": 33, "ph": "X", "name": "ReadAsync 1482", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950877, "dur": 40, "ph": "X", "name": "ReadAsync 1080", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950922, "dur": 1, "ph": "X", "name": "ProcessMessages 1310", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950924, "dur": 55, "ph": "X", "name": "ReadAsync 1310", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950980, "dur": 1, "ph": "X", "name": "ProcessMessages 2339", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155950982, "dur": 34, "ph": "X", "name": "ReadAsync 2339", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951017, "dur": 1, "ph": "X", "name": "ProcessMessages 1155", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951019, "dur": 76, "ph": "X", "name": "ReadAsync 1155", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951099, "dur": 1, "ph": "X", "name": "ProcessMessages 2624", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951101, "dur": 45, "ph": "X", "name": "ReadAsync 2624", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951147, "dur": 1, "ph": "X", "name": "ProcessMessages 1809", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951152, "dur": 32, "ph": "X", "name": "ReadAsync 1809", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951186, "dur": 40, "ph": "X", "name": "ReadAsync 1167", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951229, "dur": 1, "ph": "X", "name": "ProcessMessages 1103", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951231, "dur": 37, "ph": "X", "name": "ReadAsync 1103", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951270, "dur": 1, "ph": "X", "name": "ProcessMessages 1300", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951271, "dur": 31, "ph": "X", "name": "ReadAsync 1300", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951304, "dur": 1, "ph": "X", "name": "ProcessMessages 1037", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951306, "dur": 20, "ph": "X", "name": "ReadAsync 1037", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951328, "dur": 31, "ph": "X", "name": "ReadAsync 584", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951361, "dur": 48, "ph": "X", "name": "ReadAsync 977", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951411, "dur": 1, "ph": "X", "name": "ProcessMessages 1665", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951413, "dur": 25, "ph": "X", "name": "ReadAsync 1665", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951443, "dur": 22, "ph": "X", "name": "ReadAsync 779", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951467, "dur": 113, "ph": "X", "name": "ReadAsync 672", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951588, "dur": 2, "ph": "X", "name": "ProcessMessages 3271", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951591, "dur": 82, "ph": "X", "name": "ReadAsync 3271", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951675, "dur": 1, "ph": "X", "name": "ProcessMessages 3624", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951677, "dur": 38, "ph": "X", "name": "ReadAsync 3624", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951716, "dur": 1, "ph": "X", "name": "ProcessMessages 1399", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951718, "dur": 34, "ph": "X", "name": "ReadAsync 1399", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951753, "dur": 1, "ph": "X", "name": "ProcessMessages 1183", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951754, "dur": 37, "ph": "X", "name": "ReadAsync 1183", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951792, "dur": 1, "ph": "X", "name": "ProcessMessages 1214", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951794, "dur": 51, "ph": "X", "name": "ReadAsync 1214", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951848, "dur": 1, "ph": "X", "name": "ProcessMessages 1715", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951850, "dur": 49, "ph": "X", "name": "ReadAsync 1715", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951900, "dur": 1, "ph": "X", "name": "ProcessMessages 2211", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951901, "dur": 35, "ph": "X", "name": "ReadAsync 2211", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155951941, "dur": 170, "ph": "X", "name": "ReadAsync 1185", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952114, "dur": 3, "ph": "X", "name": "ProcessMessages 5517", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952118, "dur": 95, "ph": "X", "name": "ReadAsync 5517", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952217, "dur": 2, "ph": "X", "name": "ProcessMessages 3804", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952220, "dur": 62, "ph": "X", "name": "ReadAsync 3804", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952283, "dur": 1, "ph": "X", "name": "ProcessMessages 2415", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952285, "dur": 33, "ph": "X", "name": "ReadAsync 2415", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952322, "dur": 38, "ph": "X", "name": "ReadAsync 1044", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952363, "dur": 111, "ph": "X", "name": "ReadAsync 1305", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952476, "dur": 2, "ph": "X", "name": "ProcessMessages 3368", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952479, "dur": 80, "ph": "X", "name": "ReadAsync 3368", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952560, "dur": 1, "ph": "X", "name": "ProcessMessages 3188", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155952562, "dur": 499, "ph": "X", "name": "ReadAsync 3188", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953063, "dur": 1, "ph": "X", "name": "ProcessMessages 1683", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953064, "dur": 83, "ph": "X", "name": "ReadAsync 1683", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953149, "dur": 2, "ph": "X", "name": "ProcessMessages 3665", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953152, "dur": 208, "ph": "X", "name": "ReadAsync 3665", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953363, "dur": 22, "ph": "X", "name": "ReadAsync 192", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953388, "dur": 44, "ph": "X", "name": "ReadAsync 108", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953435, "dur": 9, "ph": "X", "name": "ProcessMessages 120", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953446, "dur": 43, "ph": "X", "name": "ReadAsync 120", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953491, "dur": 1, "ph": "X", "name": "ProcessMessages 144", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953493, "dur": 38, "ph": "X", "name": "ReadAsync 144", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953532, "dur": 1, "ph": "X", "name": "ProcessMessages 176", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953534, "dur": 49, "ph": "X", "name": "ReadAsync 176", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953586, "dur": 1, "ph": "X", "name": "ProcessMessages 224", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953593, "dur": 39, "ph": "X", "name": "ReadAsync 224", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953634, "dur": 314, "ph": "X", "name": "ProcessMessages 302", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155953950, "dur": 165, "ph": "X", "name": "ReadAsync 302", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155954118, "dur": 15, "ph": "X", "name": "ProcessMessages 2550", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108155954134, "dur": 54939, "ph": "X", "name": "ReadAsync 2550", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108156009078, "dur": 9, "ph": "X", "name": "ProcessMessages 486", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108156009088, "dur": 134, "ph": "X", "name": "ReadAsync 486", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108156009226, "dur": 15, "ph": "X", "name": "ProcessMessages 82", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108156009242, "dur": 169, "ph": "X", "name": "ReadAsync 82", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108156009414, "dur": 1, "ph": "X", "name": "ProcessMessages 25", "args": {} },
-{ "pid": 7325, "tid": 34359738368, "ts": 1754108156009416, "dur": 1496, "ph": "X", "name": "ReadAsync 25", "args": {} },
-{ "pid": 7325, "tid": 441, "ts": 1754108156011405, "dur": 142, "ph": "X", "name": "ReadEntireBinlogFromIpcAsync", "args": {} },
-{ "pid": 7325, "tid": 30064771072, "ph": "M", "name": "thread_name", "args": { "name": "BuildAsync" } },
-{ "pid": 7325, "tid": 30064771072, "ts": 1754108155927088, "dur": 83959, "ph": "X", "name": "RunBackend", "args": {} },
-{ "pid": 7325, "tid": 30064771072, "ts": 1754108155927180, "dur": 9886, "ph": "X", "name": "BackendProgram.Start", "args": {} },
-{ "pid": 7325, "tid": 30064771072, "ts": 1754108156011050, "dur": 140, "ph": "X", "name": "await WaitForAndApplyScriptUpdaters", "args": {} },
-{ "pid": 7325, "tid": 441, "ts": 1754108156011549, "dur": 5, "ph": "X", "name": "BuildAsync", "args": {} },
-{ "pid": 7325, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
-{ "pid": 7325, "tid": 1, "ts": 1754108155909027, "dur": 1098, "ph": "X", "name": "<Add>b__0", "args": {} },
-{ "pid": 7325, "tid": 1, "ts": 1754108155910132, "dur": 16388, "ph": "X", "name": "<SetupBuildRequest>b__0", "args": {} },
-{ "pid": 7325, "tid": 1, "ts": 1754108155926521, "dur": 552, "ph": "X", "name": "WriteJson", "args": {} },
-{ "pid": 7325, "tid": 441, "ts": 1754108156011555, "dur": 4, "ph": "X", "name": "", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ph": "M", "name": "thread_name", "args": { "name": "ReadEntireBinlogFromIpcAsync" } },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533400496, "dur": 13144, "ph": "X", "name": "WaitForConnectionAsync", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533413641, "dur": 69241, "ph": "X", "name": "UpdateFromStreamAsync", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533413651, "dur": 38, "ph": "X", "name": "ReadAsync 0", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533413698, "dur": 1, "ph": "X", "name": "ProcessMessages 4", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533413700, "dur": 1880, "ph": "X", "name": "ReadAsync 4", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533415584, "dur": 10, "ph": "X", "name": "ProcessMessages 59", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533415595, "dur": 1350, "ph": "X", "name": "ReadAsync 59", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533416952, "dur": 3, "ph": "X", "name": "ProcessMessages 5193", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533416956, "dur": 411, "ph": "X", "name": "ReadAsync 5193", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417376, "dur": 7, "ph": "X", "name": "ProcessMessages 11002", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417384, "dur": 132, "ph": "X", "name": "ReadAsync 11002", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417522, "dur": 3, "ph": "X", "name": "ProcessMessages 4148", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417526, "dur": 143, "ph": "X", "name": "ReadAsync 4148", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417673, "dur": 2, "ph": "X", "name": "ProcessMessages 4485", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417675, "dur": 62, "ph": "X", "name": "ReadAsync 4485", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417739, "dur": 1, "ph": "X", "name": "ProcessMessages 2763", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417742, "dur": 158, "ph": "X", "name": "ReadAsync 2763", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417908, "dur": 3, "ph": "X", "name": "ProcessMessages 4122", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533417912, "dur": 322, "ph": "X", "name": "ReadAsync 4122", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533418236, "dur": 4, "ph": "X", "name": "ProcessMessages 10512", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533418241, "dur": 255, "ph": "X", "name": "ReadAsync 10512", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533418499, "dur": 4, "ph": "X", "name": "ProcessMessages 7528", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533418504, "dur": 47, "ph": "X", "name": "ReadAsync 7528", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533418555, "dur": 606, "ph": "X", "name": "ReadAsync 860", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533419163, "dur": 5, "ph": "X", "name": "ProcessMessages 56", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533419169, "dur": 80, "ph": "X", "name": "ReadAsync 56", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533419254, "dur": 1, "ph": "X", "name": "ProcessMessages 60", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533419256, "dur": 1140, "ph": "X", "name": "ReadAsync 60", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533420402, "dur": 992, "ph": "X", "name": "ProcessMessages 2476", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533421402, "dur": 343, "ph": "X", "name": "ReadAsync 2476", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533421753, "dur": 128, "ph": "X", "name": "ProcessMessages 1110", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533421884, "dur": 203, "ph": "X", "name": "ReadAsync 1110", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533422097, "dur": 18, "ph": "X", "name": "ProcessMessages 66", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533422118, "dur": 4840, "ph": "X", "name": "ReadAsync 66", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533426976, "dur": 163, "ph": "X", "name": "ProcessMessages 2462", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427143, "dur": 219, "ph": "X", "name": "ReadAsync 2462", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427376, "dur": 76, "ph": "X", "name": "ProcessMessages 706", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427454, "dur": 121, "ph": "X", "name": "ReadAsync 706", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427581, "dur": 39, "ph": "X", "name": "ProcessMessages 548", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427622, "dur": 88, "ph": "X", "name": "ReadAsync 548", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427714, "dur": 29, "ph": "X", "name": "ProcessMessages 336", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427745, "dur": 95, "ph": "X", "name": "ReadAsync 336", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427843, "dur": 9, "ph": "X", "name": "ProcessMessages 212", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533427853, "dur": 225, "ph": "X", "name": "ReadAsync 212", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428082, "dur": 33, "ph": "X", "name": "ProcessMessages 330", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428124, "dur": 58, "ph": "X", "name": "ReadAsync 330", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428186, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428190, "dur": 71, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428263, "dur": 16, "ph": "X", "name": "ProcessMessages 244", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428281, "dur": 35, "ph": "X", "name": "ReadAsync 244", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428320, "dur": 4, "ph": "X", "name": "ProcessMessages 86", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428325, "dur": 133, "ph": "X", "name": "ReadAsync 86", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428460, "dur": 28, "ph": "X", "name": "ProcessMessages 310", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428489, "dur": 55, "ph": "X", "name": "ReadAsync 310", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428548, "dur": 5, "ph": "X", "name": "ProcessMessages 66", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428555, "dur": 61, "ph": "X", "name": "ReadAsync 66", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428618, "dur": 15, "ph": "X", "name": "ProcessMessages 92", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428635, "dur": 78, "ph": "X", "name": "ReadAsync 92", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428715, "dur": 5, "ph": "X", "name": "ProcessMessages 92", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428721, "dur": 53, "ph": "X", "name": "ReadAsync 92", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428787, "dur": 8, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428796, "dur": 52, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428854, "dur": 6, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533428862, "dur": 155, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533429020, "dur": 5, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533429027, "dur": 542, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533429574, "dur": 6, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533429583, "dur": 79, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533429665, "dur": 8, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533429675, "dur": 278, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533429957, "dur": 12, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533429972, "dur": 711, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533430687, "dur": 6, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533430694, "dur": 666, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533431362, "dur": 2, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533431365, "dur": 542, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533431909, "dur": 2, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533431913, "dur": 1364, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533433280, "dur": 4, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533433285, "dur": 10040, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533443330, "dur": 6, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533443337, "dur": 807, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533444146, "dur": 6, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533444153, "dur": 9589, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533453746, "dur": 13, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533453760, "dur": 27191, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533480956, "dur": 5, "ph": "X", "name": "ProcessMessages 488", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533480963, "dur": 181, "ph": "X", "name": "ReadAsync 488", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533481146, "dur": 4, "ph": "X", "name": "ProcessMessages 66", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533481151, "dur": 37, "ph": "X", "name": "ReadAsync 66", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533481194, "dur": 178, "ph": "X", "name": "ReadAsync 16", "args": {} },
+{ "pid": 39118, "tid": 38654705664, "ts": 1754369533481376, "dur": 1504, "ph": "X", "name": "ReadAsync 25", "args": {} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483285, "dur": 131, "ph": "X", "name": "ReadEntireBinlogFromIpcAsync", "args": {} },
+{ "pid": 39118, "tid": 34359738368, "ph": "M", "name": "thread_name", "args": { "name": "ReadEntireBinlogFromIpcAsync" } },
+{ "pid": 39118, "tid": 34359738368, "ts": 1754369533205788, "dur": 11627, "ph": "X", "name": "WaitForConnectionAsync", "args": {} },
+{ "pid": 39118, "tid": 34359738368, "ts": 1754369533217415, "dur": 174, "ph": "X", "name": "UpdateFromStreamAsync", "args": {} },
+{ "pid": 39118, "tid": 34359738368, "ts": 1754369533217424, "dur": 77, "ph": "X", "name": "ReadAsync 0", "args": {} },
+{ "pid": 39118, "tid": 34359738368, "ts": 1754369533217506, "dur": 1, "ph": "X", "name": "ProcessMessages 29", "args": {} },
+{ "pid": 39118, "tid": 34359738368, "ts": 1754369533217508, "dur": 79, "ph": "X", "name": "ReadAsync 29", "args": {} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483418, "dur": 10, "ph": "X", "name": "ReadEntireBinlogFromIpcAsync", "args": {} },
+{ "pid": 39118, "tid": 30064771072, "ph": "M", "name": "thread_name", "args": { "name": "BuildAsync" } },
+{ "pid": 39118, "tid": 30064771072, "ts": 1754369533195680, "dur": 22300, "ph": "X", "name": "RunBackend", "args": {} },
+{ "pid": 39118, "tid": 30064771072, "ts": 1754369533195763, "dur": 9797, "ph": "X", "name": "BackendProgram.Start", "args": {} },
+{ "pid": 39118, "tid": 30064771072, "ts": 1754369533218011, "dur": 172075, "ph": "X", "name": "await ExecuteBuildProgram", "args": {} },
+{ "pid": 39118, "tid": 30064771072, "ts": 1754369533390615, "dur": 92358, "ph": "X", "name": "RunBackend", "args": {} },
+{ "pid": 39118, "tid": 30064771072, "ts": 1754369533390690, "dur": 9614, "ph": "X", "name": "BackendProgram.Start", "args": {} },
+{ "pid": 39118, "tid": 30064771072, "ts": 1754369533482975, "dur": 111, "ph": "X", "name": "await WaitForAndApplyScriptUpdaters", "args": {} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483430, "dur": 15, "ph": "X", "name": "BuildAsync", "args": {} },
+{ "pid": 39118, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 39118, "tid": 1, "ts": 1754369533179029, "dur": 1174, "ph": "X", "name": "<Add>b__0", "args": {} },
+{ "pid": 39118, "tid": 1, "ts": 1754369533180209, "dur": 14714, "ph": "X", "name": "<SetupBuildRequest>b__0", "args": {} },
+{ "pid": 39118, "tid": 1, "ts": 1754369533194924, "dur": 733, "ph": "X", "name": "WriteJson", "args": {} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483446, "dur": 3, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "netcorerun.dll" } },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-1" } },
+{ "pid": 35942, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 35942, "tid": 1, "ts": 1754369533287826, "dur": 91663, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533288617, "dur": 43325, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533336136, "dur": 26444, "ph": "X", "name": "RunBuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533336370, "dur": 21408, "ph": "X", "name": "PlayerBuildProgramBase.SetupPlayerBuild", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533336800, "dur": 15754, "ph": "X", "name": "SetupDataFiles", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533352848, "dur": 473, "ph": "X", "name": "SetupCopyPlugins", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533354397, "dur": 2340, "ph": "X", "name": "SetupUnityLinker", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533368022, "dur": 757, "ph": "X", "name": "OutputData.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533368780, "dur": 10705, "ph": "X", "name": "Backend.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533369365, "dur": 9863, "ph": "X", "name": "JsonToString", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533383691, "dur": 949, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1754369533383372, "dur": 1423, "ph": "X", "name": "Write chrome-trace events", "args": {} },
 { "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
-,{ "pid":12345, "tid":0, "ts":1754108155949693, "dur":912, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1754108155950680, "dur":237, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1754108155951305, "dur":96, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.CoreModule.dll" }}
-,{ "pid":12345, "tid":0, "ts":1754108155950926, "dur":2648, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1754108155953576, "dur":56570, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1754108156010229, "dur":554, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
-,{ "pid":12345, "tid":1, "ts":1754108155950724, "dur":2857, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":1, "ts":1754108155953583, "dur":572, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":1, "ts":1754108155954335, "dur":169, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Core.dll" }}
-,{ "pid":12345, "tid":1, "ts":1754108155954505, "dur":65, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.dll" }}
-,{ "pid":12345, "tid":1, "ts":1754108155954571, "dur":101, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Flow.dll" }}
-,{ "pid":12345, "tid":1, "ts":1754108155954221, "dur":562, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/LinuxPlayerBuildProgram/boot.config" }}
-,{ "pid":12345, "tid":1, "ts":1754108155954937, "dur":54856, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/LinuxPlayerBuildProgram/boot.config" }}
-,{ "pid":12345, "tid":1, "ts":1754108156009981, "dur":93, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/boot.config" }}
-,{ "pid":12345, "tid":2, "ts":1754108155950740, "dur":2847, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1754108155953590, "dur":245, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1754108155953835, "dur":363, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1754108155954208, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1754108155954339, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1754108155954689, "dur":119, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":2, "ts":1754108155954808, "dur":50, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.GridModule.pdb" }}
-,{ "pid":12345, "tid":2, "ts":1754108155954933, "dur":55165, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1754108155950751, "dur":2843, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1754108155953596, "dur":297, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1754108155953894, "dur":308, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1754108155954213, "dur":90, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1754108155954314, "dur":72, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":3, "ts":1754108155954436, "dur":107, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/sharedassets0.assets" }}
-,{ "pid":12345, "tid":3, "ts":1754108155954545, "dur":64, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.CoreModule.dll" }}
-,{ "pid":12345, "tid":3, "ts":1754108155954619, "dur":74, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/UnityPlayer_s.debug" }}
-,{ "pid":12345, "tid":3, "ts":1754108155954838, "dur":84, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.InputModule.pdb" }}
-,{ "pid":12345, "tid":3, "ts":1754108155954923, "dur":55215, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1754108155950762, "dur":2838, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1754108155953603, "dur":239, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1754108155953843, "dur":314, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1754108155954260, "dur":84, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1754108155954345, "dur":110, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.State.dll" }}
-,{ "pid":12345, "tid":4, "ts":1754108155954345, "dur":111, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Unity.VisualScripting.State.dll" }}
-,{ "pid":12345, "tid":4, "ts":1754108155954469, "dur":164, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/globalgamemanagers" }}
-,{ "pid":12345, "tid":4, "ts":1754108155954637, "dur":78, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.UnityTestProtocolModule.pdb" }}
-,{ "pid":12345, "tid":4, "ts":1754108155954720, "dur":83, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":4, "ts":1754108155954832, "dur":105, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.SubsystemsModule.pdb" }}
-,{ "pid":12345, "tid":4, "ts":1754108155954937, "dur":55199, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1754108155950772, "dur":2833, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1754108155953607, "dur":191, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1754108155953799, "dur":389, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":5, "ts":1754108155954223, "dur":108, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
-,{ "pid":12345, "tid":5, "ts":1754108155954351, "dur":199, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.dll" }}
-,{ "pid":12345, "tid":5, "ts":1754108155954351, "dur":200, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Unity.TextMeshPro.dll" }}
-,{ "pid":12345, "tid":5, "ts":1754108155954580, "dur":66, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.pdb" }}
-,{ "pid":12345, "tid":5, "ts":1754108155954580, "dur":66, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.UI.pdb" }}
-,{ "pid":12345, "tid":5, "ts":1754108155954805, "dur":97, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.UmbraModule.pdb" }}
-,{ "pid":12345, "tid":5, "ts":1754108155954902, "dur":55198, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1754108155950782, "dur":2827, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1754108155953610, "dur":230, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1754108155953840, "dur":369, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1754108155954214, "dur":152, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":6, "ts":1754108155954412, "dur":96, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.AIModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1754108155954518, "dur":100, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.IMGUIModule.dll" }}
-,{ "pid":12345, "tid":6, "ts":1754108155954689, "dur":136, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/linux64_player_development_mono/Data/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
-,{ "pid":12345, "tid":6, "ts":1754108155954689, "dur":136, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
-,{ "pid":12345, "tid":6, "ts":1754108155954859, "dur":51, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.LocalizationModule.pdb" }}
-,{ "pid":12345, "tid":6, "ts":1754108155954911, "dur":55219, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1754108155950792, "dur":2821, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1754108155953614, "dur":181, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1754108155953795, "dur":365, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1754108155954187, "dur":204, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":7, "ts":1754108155954398, "dur":55, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
-,{ "pid":12345, "tid":7, "ts":1754108155954462, "dur":163, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/globalgamemanagers.assets.resS" }}
-,{ "pid":12345, "tid":7, "ts":1754108155954681, "dur":57, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play.x86_64" }}
-,{ "pid":12345, "tid":7, "ts":1754108155954738, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/mono/Managed/UnityEngine.UIModule.pdb" }}
-,{ "pid":12345, "tid":7, "ts":1754108155954738, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.UIModule.pdb" }}
-,{ "pid":12345, "tid":7, "ts":1754108155954842, "dur":54, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.ProfilerModule.pdb" }}
-,{ "pid":12345, "tid":7, "ts":1754108155954896, "dur":55255, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1754108155950804, "dur":2812, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1754108155953616, "dur":211, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1754108155953827, "dur":367, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1754108155954273, "dur":78, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":8, "ts":1754108155954357, "dur":90, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.Utilities.dll" }}
-,{ "pid":12345, "tid":8, "ts":1754108155954357, "dur":91, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonUnityNetworking.Utilities.dll" }}
-,{ "pid":12345, "tid":8, "ts":1754108155954451, "dur":119, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonUnityNetworking.Utilities.dll" }}
-,{ "pid":12345, "tid":8, "ts":1754108155954601, "dur":131, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonRealtime.pdb" }}
-,{ "pid":12345, "tid":8, "ts":1754108155954926, "dur":55213, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1754108155950813, "dur":2805, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1754108155953619, "dur":193, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1754108155953812, "dur":403, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1754108155954256, "dur":77, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1754108155954335, "dur":171, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Core.dll" }}
-,{ "pid":12345, "tid":9, "ts":1754108155954335, "dur":171, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Unity.VisualScripting.Core.dll" }}
-,{ "pid":12345, "tid":9, "ts":1754108155954513, "dur":52, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
-,{ "pid":12345, "tid":9, "ts":1754108155954615, "dur":67, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Resources/UnityPlayer.png" }}
-,{ "pid":12345, "tid":9, "ts":1754108155954719, "dur":78, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":9, "ts":1754108155954867, "dur":80, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.ParticleSystemModule.pdb" }}
-,{ "pid":12345, "tid":9, "ts":1754108155954947, "dur":55210, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1754108155950824, "dur":2797, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1754108155953621, "dur":56, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1754108155953677, "dur":495, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954186, "dur":51, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954241, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954334, "dur":64, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954518, "dur":59, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954578, "dur":119, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Flow.pdb" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954578, "dur":119, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Unity.VisualScripting.Flow.pdb" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954727, "dur":75, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/mono/Managed/UnityEngine.ClothModule.pdb" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954727, "dur":76, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.ClothModule.pdb" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954840, "dur":53, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.ScreenCaptureModule.pdb" }}
-,{ "pid":12345, "tid":10, "ts":1754108155954893, "dur":55215, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":11, "ts":1754108155950833, "dur":2790, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":11, "ts":1754108155953623, "dur":561, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":11, "ts":1754108155954236, "dur":62, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/linux64_player_development_mono/Data/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
-,{ "pid":12345, "tid":11, "ts":1754108155954236, "dur":62, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
-,{ "pid":12345, "tid":11, "ts":1754108155954299, "dur":84, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":11, "ts":1754108155954383, "dur":56, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
-,{ "pid":12345, "tid":11, "ts":1754108155954453, "dur":67, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
-,{ "pid":12345, "tid":11, "ts":1754108155954537, "dur":67, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.DirectorModule.dll" }}
-,{ "pid":12345, "tid":11, "ts":1754108155954742, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":11, "ts":1754108155954940, "dur":55213, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":12, "ts":1754108155950844, "dur":2782, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":12, "ts":1754108155953626, "dur":532, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":12, "ts":1754108155954300, "dur":188, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Assembly-CSharp.dll" }}
-,{ "pid":12345, "tid":12, "ts":1754108155954536, "dur":57, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
-,{ "pid":12345, "tid":12, "ts":1754108155954699, "dur":72, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/mono/Managed/UnityEngine.VirtualTexturingModule.pdb" }}
-,{ "pid":12345, "tid":12, "ts":1754108155954699, "dur":72, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.VirtualTexturingModule.pdb" }}
-,{ "pid":12345, "tid":12, "ts":1754108155954860, "dur":53, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.SpriteShapeModule.pdb" }}
-,{ "pid":12345, "tid":12, "ts":1754108155954913, "dur":55215, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1754108155950854, "dur":2774, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1754108155953628, "dur":539, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1754108155954214, "dur":132, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":13, "ts":1754108155954366, "dur":98, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.dll" }}
-,{ "pid":12345, "tid":13, "ts":1754108155954366, "dur":98, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonUnityNetworking.dll" }}
-,{ "pid":12345, "tid":13, "ts":1754108155954471, "dur":91, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/RuntimeInitializeOnLoads.json" }}
-,{ "pid":12345, "tid":13, "ts":1754108155954592, "dur":51, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonUnityNetworking.pdb" }}
-,{ "pid":12345, "tid":13, "ts":1754108155954729, "dur":58, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/mono/Managed/UnityEngine.AudioModule.pdb" }}
-,{ "pid":12345, "tid":13, "ts":1754108155954729, "dur":58, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.AudioModule.pdb" }}
-,{ "pid":12345, "tid":13, "ts":1754108155954919, "dur":55215, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":14, "ts":1754108155950863, "dur":2767, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":14, "ts":1754108155953630, "dur":594, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":14, "ts":1754108155954289, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":14, "ts":1754108155954526, "dur":62, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.GridModule.dll" }}
-,{ "pid":12345, "tid":14, "ts":1754108155954588, "dur":66, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.pdb" }}
-,{ "pid":12345, "tid":14, "ts":1754108155954588, "dur":67, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Assembly-CSharp.pdb" }}
-,{ "pid":12345, "tid":14, "ts":1754108155954668, "dur":124, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Assembly-CSharp.pdb" }}
-,{ "pid":12345, "tid":14, "ts":1754108155954828, "dur":79, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.StreamingModule.pdb" }}
-,{ "pid":12345, "tid":14, "ts":1754108155954907, "dur":55211, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":15, "ts":1754108155950874, "dur":2759, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":15, "ts":1754108155953633, "dur":544, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":15, "ts":1754108155954251, "dur":143, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":15, "ts":1754108155954445, "dur":194, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/resources.assets" }}
-,{ "pid":12345, "tid":15, "ts":1754108155954664, "dur":61, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
-,{ "pid":12345, "tid":15, "ts":1754108155954804, "dur":85, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.TerrainModule.pdb" }}
-,{ "pid":12345, "tid":15, "ts":1754108155954889, "dur":55253, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":16, "ts":1754108155950883, "dur":2752, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":16, "ts":1754108155953635, "dur":534, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":16, "ts":1754108155954265, "dur":157, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":16, "ts":1754108155954425, "dur":67, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/sharedassets0.resource" }}
-,{ "pid":12345, "tid":16, "ts":1754108155954494, "dur":97, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
-,{ "pid":12345, "tid":16, "ts":1754108155954594, "dur":102, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.pdb" }}
-,{ "pid":12345, "tid":16, "ts":1754108155954594, "dur":102, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Unity.TextMeshPro.pdb" }}
-,{ "pid":12345, "tid":16, "ts":1754108155954886, "dur":55218, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":17, "ts":1754108155950892, "dur":2752, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":17, "ts":1754108155953644, "dur":535, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":17, "ts":1754108155954275, "dur":88, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":17, "ts":1754108155954514, "dur":59, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.LocalizationModule.dll" }}
-,{ "pid":12345, "tid":17, "ts":1754108155954574, "dur":52, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/PhotonChat.pdb" }}
-,{ "pid":12345, "tid":17, "ts":1754108155954573, "dur":53, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonChat.pdb" }}
-,{ "pid":12345, "tid":17, "ts":1754108155954747, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":17, "ts":1754108155954804, "dur":68, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonRealtime.dll" }}
-,{ "pid":12345, "tid":17, "ts":1754108155954944, "dur":55197, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":18, "ts":1754108155950902, "dur":2744, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":18, "ts":1754108155953647, "dur":518, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954246, "dur":63, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/linux64_player_development_mono/Data/MonoBleedingEdge/etc/mono/2.0/web.config" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954245, "dur":65, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/2.0/web.config" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954360, "dur":121, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.Demos.dll" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954360, "dur":121, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonUnityNetworking.Demos.dll" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954487, "dur":97, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.SubstanceModule.dll" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954584, "dur":105, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Core.pdb" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954584, "dur":106, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/Unity.VisualScripting.Core.pdb" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954741, "dur":50, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954797, "dur":85, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/UnityEngine.ClusterInputModule.pdb" }}
-,{ "pid":12345, "tid":18, "ts":1754108155954905, "dur":55209, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":19, "ts":1754108155950911, "dur":2738, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":19, "ts":1754108155953649, "dur":525, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":19, "ts":1754108155954200, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":19, "ts":1754108155954267, "dur":158, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":19, "ts":1754108155954425, "dur":115, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/System.EnterpriseServices.dll" }}
-,{ "pid":12345, "tid":19, "ts":1754108155954559, "dur":75, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.Demos.pdb" }}
-,{ "pid":12345, "tid":19, "ts":1754108155954559, "dur":76, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/Managed/PhotonUnityNetworking.Demos.pdb" }}
-,{ "pid":12345, "tid":19, "ts":1754108155954929, "dur":55195, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":20, "ts":1754108155950922, "dur":2729, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":20, "ts":1754108155953651, "dur":583, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":20, "ts":1754108155954236, "dur":145, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
-,{ "pid":12345, "tid":20, "ts":1754108155954429, "dur":202, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
-,{ "pid":12345, "tid":20, "ts":1754108155954638, "dur":103, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankers play/tankers play_Data/MonoBleedingEdge/etc/mono/4.5/web.config" }}
-,{ "pid":12345, "tid":20, "ts":1754108155954754, "dur":78, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":20, "ts":1754108155954845, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":20, "ts":1754108155954903, "dur":55208, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
-,{ "pid":12345, "tid":0, "ts":1754108156011483, "dur":122, "ph":"X", "name": "ProfilerWriteOutput" }
-,{ "pid": 7325, "tid": 441, "ts": 1754108156011626, "dur": 10, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "backend1.traceevents"} },
-{ "pid": 7325, "tid": 441, "ts": 1754108156011647, "dur": 173, "ph": "X", "name": "backend1.traceevents", "args": {} },
-{ "pid": 7325, "tid": 441, "ts": 1754108156011401, "dur": 430, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+,{ "pid":12345, "tid":0, "ts":1754369532110492, "dur":858, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369532111355, "dur":53, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369532111430, "dur":263, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369532111840, "dur":69, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CrashReportingModule.dll_C5F4B7B67C5EC797.mvfrm" }}
+,{ "pid":12345, "tid":0, "ts":1754369532111703, "dur":2068, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369532113774, "dur":376074, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369532489873, "dur":55, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369532490002, "dur":643, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1754369532111508, "dur":2272, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532113787, "dur":53, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754369532113782, "dur":103, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll_AF13BDCE345F0116.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1754369532113886, "dur":101, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532114048, "dur":54, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GridModule.dll_4E54F73E34337096.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1754369532114131, "dur":115, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532114247, "dur":60, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/UnityEngine.UI.rsp" }}
+,{ "pid":12345, "tid":1, "ts":1754369532114307, "dur":422, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532114729, "dur":396, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532115125, "dur":521, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532115646, "dur":662, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532116308, "dur":229, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532116627, "dur":113, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532116766, "dur":276, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonRealtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754369532117043, "dur":184, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532117227, "dur":179, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532117406, "dur":80, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369532117486, "dur":372366, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532111515, "dur":2270, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532113792, "dur":79, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754369532113788, "dur":85, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ScreenCaptureModule.dll_968EDAA0612DA17E.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1754369532113907, "dur":97, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754369532113907, "dur":98, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAssetBundleModule.dll_0801F07AAA2138B2.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1754369532114072, "dur":62, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ParticleSystemModule.dll_19070102EA705325.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1754369532114189, "dur":185, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532114378, "dur":820, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532115199, "dur":708, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532115907, "dur":502, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532116409, "dur":162, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532116571, "dur":174, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532116745, "dur":96, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532116841, "dur":75, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532116916, "dur":71, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532116987, "dur":55, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532117042, "dur":170, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532117212, "dur":205, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532117418, "dur":60, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532117479, "dur":24472, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369532141952, "dur":347965, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532111522, "dur":2275, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532113844, "dur":67, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/Tools/ScriptUpdater/ApiUpdater.MovedFromExtractor.exe" }}
+,{ "pid":12345, "tid":3, "ts":1754369532113798, "dur":114, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteMaskModule.dll_C20960B79584C771.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1754369532114010, "dur":110, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AssetBundleModule.dll_CC410523AABA1CE6.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1754369532114144, "dur":97, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/UnityEngine.UI.dll.mvfrm.rsp" }}
+,{ "pid":12345, "tid":3, "ts":1754369532114281, "dur":296, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532114578, "dur":541, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532115119, "dur":698, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532115817, "dur":340, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532116158, "dur":135, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532116293, "dur":249, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532116576, "dur":173, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532116749, "dur":95, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532116845, "dur":77, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532116922, "dur":73, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532117075, "dur":147, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.Utilities.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754369532117222, "dur":166, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369532117401, "dur":182, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Flow.pdb" }}
+,{ "pid":12345, "tid":3, "ts":1754369532117583, "dur":372309, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532111521, "dur":2272, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532113799, "dur":52, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754369532113851, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/Tools/ScriptUpdater/ApiUpdater.MovedFromExtractor.exe" }}
+,{ "pid":12345, "tid":4, "ts":1754369532113795, "dur":107, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SharedInternalsModule.dll_750967FB0CB56555.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1754369532113922, "dur":77, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754369532113922, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestTextureModule.dll_EF8E11D1F796898B.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1754369532114056, "dur":57, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ImageConversionModule.dll_F0F8292595876A05.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1754369532114118, "dur":58, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/UnityEngine.UI.UnityAdditionalFile.txt" }}
+,{ "pid":12345, "tid":4, "ts":1754369532114177, "dur":77, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532114272, "dur":290, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532114562, "dur":619, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532115181, "dur":426, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532115607, "dur":554, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532116217, "dur":322, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532116569, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractorCombine Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.Demos.dll.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1754369532116634, "dur":107, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532116757, "dur":319, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonRealtime.pdb" }}
+,{ "pid":12345, "tid":4, "ts":1754369532117077, "dur":143, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532117220, "dur":177, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532117397, "dur":91, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369532117488, "dur":372423, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532111535, "dur":2266, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532113805, "dur":70, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754369532113803, "dur":83, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteShapeModule.dll_E5A2327E605C54F0.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1754369532113886, "dur":96, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532114014, "dur":51, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AudioModule.dll_B44D51A4C24771AA.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1754369532114130, "dur":78, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/Unity.VisualScripting.Antlr3.Runtime.dll_FBC62C826EB2B4B0.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1754369532114251, "dur":64, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/UnityEngine.TestRunner.rsp2" }}
+,{ "pid":12345, "tid":5, "ts":1754369532114315, "dur":291, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532114606, "dur":248, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532114854, "dur":630, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532115484, "dur":348, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532115832, "dur":565, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532116397, "dur":149, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532116577, "dur":175, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532116752, "dur":100, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532116852, "dur":68, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532116921, "dur":62, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532116997, "dur":259, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754369532117257, "dur":132, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532117389, "dur":92, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369532117481, "dur":372366, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754369532111546, "dur":2260, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754369532113851, "dur":175, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/Tools/ScriptUpdater/ApiUpdater.MovedFromExtractor.exe" }}
+,{ "pid":12345, "tid":6, "ts":1754369532113808, "dur":219, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.StreamingModule.dll_3D5249F1F8C835F6.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114112, "dur":140, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GIModule.dll_CA5550B1F9C0BF62.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114320, "dur":81, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114406, "dur":66, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114504, "dur":54, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114566, "dur":91, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ServiceModel.Web.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114660, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114711, "dur":91, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Windows.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114847, "dur":120, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/Microsoft.Win32.Primitives.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114967, "dur":67, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.AppContext.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532115157, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TextWriterTraceListener.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532115216, "dur":126, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532115403, "dur":61, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532115470, "dur":175, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Pipes.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532115721, "dur":84, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NameResolution.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532115812, "dur":142, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Primitives.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532116066, "dur":175, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Primitives.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532116249, "dur":50, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Writer.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532114320, "dur":2201, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/UnityEngine.UI.dll (+2 others)" }}
+,{ "pid":12345, "tid":6, "ts":1754369532116610, "dur":515, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/Unity.VisualScripting.Core.dll (+2 others)" }}
+,{ "pid":12345, "tid":6, "ts":1754369532117221, "dur":147, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/Unity.VisualScripting.Flow.dll (+2 others)" }}
+,{ "pid":12345, "tid":6, "ts":1754369532117648, "dur":127924, "ph":"X", "name": "Csc",  "args": { "detail":"Library/Bee/artifacts/1900b0aP.dag/Assembly-CSharp.dll (+2 others)" }}
+,{ "pid":12345, "tid":6, "ts":1754369532245894, "dur":157, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532246198, "dur":75, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532246306, "dur":131, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532246437, "dur":88, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532246569, "dur":55, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369532246059, "dur":567, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)" }}
+,{ "pid":12345, "tid":6, "ts":1754369532246657, "dur":243107, "ph":"X", "name": "BuildPlayerDataGenerator",  "args": { "detail":"Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)" }}
+,{ "pid":12345, "tid":7, "ts":1754369532111556, "dur":2254, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532113814, "dur":114, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369532113811, "dur":160, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubstanceModule.dll_19FD5E3B441B3404.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1754369532113997, "dur":94, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AnimationModule.dll_88BD5CA1A9407EB8.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1754369532114147, "dur":133, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532114283, "dur":830, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532115113, "dur":381, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532115494, "dur":858, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532116352, "dur":190, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532116574, "dur":170, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532116744, "dur":95, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532116859, "dur":194, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.pdb" }}
+,{ "pid":12345, "tid":7, "ts":1754369532117054, "dur":152, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532117236, "dur":183, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532117419, "dur":70, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369532117489, "dur":372375, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532111569, "dur":2245, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532113816, "dur":51, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubsystemsModule.dll_2CB6C71963CCAF84.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1754369532113893, "dur":100, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532113993, "dur":94, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityConnectModule.dll_9557CE92A609D8D5.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1754369532114120, "dur":58, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/UnityEngine.UI.rsp2" }}
+,{ "pid":12345, "tid":8, "ts":1754369532114180, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532114275, "dur":671, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532114947, "dur":479, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532115426, "dur":438, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532115864, "dur":525, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532116389, "dur":147, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532116902, "dur":209, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/UnityEngine.TestRunner.pdb" }}
+,{ "pid":12345, "tid":8, "ts":1754369532117112, "dur":95, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532117207, "dur":186, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532117393, "dur":92, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369532117485, "dur":372410, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532111580, "dur":2239, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532113821, "dur":51, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TLSModule.dll_22E7E50D42043FCF.mvfrm" }}
+,{ "pid":12345, "tid":9, "ts":1754369532113873, "dur":50, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532113979, "dur":182, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AndroidJNIModule.dll_AE8FA40CADD44106.mvfrm" }}
+,{ "pid":12345, "tid":9, "ts":1754369532114167, "dur":52, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.rsp" }}
+,{ "pid":12345, "tid":9, "ts":1754369532114228, "dur":71, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.Utilities.rsp" }}
+,{ "pid":12345, "tid":9, "ts":1754369532114299, "dur":442, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532114742, "dur":452, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532115194, "dur":214, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532115409, "dur":319, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532115728, "dur":222, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532115950, "dur":488, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532116438, "dur":98, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532116691, "dur":209, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.pdb" }}
+,{ "pid":12345, "tid":9, "ts":1754369532116915, "dur":81, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532116997, "dur":213, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532117254, "dur":124, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.Demos.pdb" }}
+,{ "pid":12345, "tid":9, "ts":1754369532117411, "dur":98, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369532117509, "dur":372348, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532111590, "dur":2236, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532113979, "dur":118, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ARModule.dll_EB8BCCA7BB2F3611.mvfrm" }}
+,{ "pid":12345, "tid":10, "ts":1754369532114222, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532114289, "dur":951, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532115241, "dur":464, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532115705, "dur":325, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532116068, "dur":63, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532116131, "dur":329, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532116461, "dur":77, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532116574, "dur":179, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532116753, "dur":84, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532116859, "dur":219, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754369532117079, "dur":126, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369532117218, "dur":411, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754369532117630, "dur":372246, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532111602, "dur":2230, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532113921, "dur":61, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369532113920, "dur":68, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestModule.dll_029730CFA07C0484.mvfrm" }}
+,{ "pid":12345, "tid":11, "ts":1754369532114009, "dur":129, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestModule.dll_029730CFA07C0484.mvfrm" }}
+,{ "pid":12345, "tid":11, "ts":1754369532114149, "dur":63, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532114234, "dur":57, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.Demos.rsp2" }}
+,{ "pid":12345, "tid":11, "ts":1754369532114292, "dur":453, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532114745, "dur":420, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532115166, "dur":388, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532115554, "dur":811, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532116365, "dur":178, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532116563, "dur":96, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractorCombine Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.dll.mvfrm" }}
+,{ "pid":12345, "tid":11, "ts":1754369532116674, "dur":72, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532116746, "dur":101, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532116847, "dur":66, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532116924, "dur":195, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369532117120, "dur":86, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532117207, "dur":185, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532117392, "dur":86, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532117478, "dur":24357, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532141839, "dur":107, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369532141946, "dur":347968, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532111617, "dur":2220, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532113904, "dur":58, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsCommonModule.dll_1159618AB1136CBC.mvfrm" }}
+,{ "pid":12345, "tid":12, "ts":1754369532114017, "dur":113, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AccessibilityModule.dll_1C8FA3DF4D861492.mvfrm" }}
+,{ "pid":12345, "tid":12, "ts":1754369532114216, "dur":180, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532114397, "dur":259, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532114656, "dur":612, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532115268, "dur":607, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532115875, "dur":504, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532116379, "dur":185, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532116625, "dur":261, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/Unity.Timeline.dll (+2 others)" }}
+,{ "pid":12345, "tid":12, "ts":1754369532116915, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532116994, "dur":218, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532117213, "dur":188, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532117401, "dur":75, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369532117492, "dur":150, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369532117643, "dur":372228, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532111626, "dur":2216, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532113846, "dur":59, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1754369532113844, "dur":62, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreTextEngineModule.dll_B5C90F17B431C65B.mvfrm" }}
+,{ "pid":12345, "tid":13, "ts":1754369532113906, "dur":69, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532113976, "dur":57, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreTextEngineModule.dll_B5C90F17B431C65B.mvfrm" }}
+,{ "pid":12345, "tid":13, "ts":1754369532114044, "dur":50, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GameCenterModule.dll_D8DCEE27741531F7.mvfrm" }}
+,{ "pid":12345, "tid":13, "ts":1754369532114167, "dur":77, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/Unity.VisualScripting.Core.rsp" }}
+,{ "pid":12345, "tid":13, "ts":1754369532114246, "dur":56, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/Assembly-CSharp.rsp2" }}
+,{ "pid":12345, "tid":13, "ts":1754369532114302, "dur":786, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532115089, "dur":443, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532115532, "dur":199, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532115731, "dur":566, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532116297, "dur":243, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532116601, "dur":156, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/PhotonChat.dll (+2 others)" }}
+,{ "pid":12345, "tid":13, "ts":1754369532116795, "dur":293, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonChat.dll" }}
+,{ "pid":12345, "tid":13, "ts":1754369532117088, "dur":117, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369532117233, "dur":221, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Core.pdb" }}
+,{ "pid":12345, "tid":13, "ts":1754369532117492, "dur":372391, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532111634, "dur":2212, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532113848, "dur":66, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1754369532113847, "dur":69, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextRenderingModule.dll_BFCE4CAB18652173.mvfrm" }}
+,{ "pid":12345, "tid":14, "ts":1754369532113916, "dur":67, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532113983, "dur":90, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextRenderingModule.dll_BFCE4CAB18652173.mvfrm" }}
+,{ "pid":12345, "tid":14, "ts":1754369532114074, "dur":55, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ProfilerModule.dll_2DEFAE2C5706DF89.mvfrm" }}
+,{ "pid":12345, "tid":14, "ts":1754369532114174, "dur":68, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532114269, "dur":723, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532114993, "dur":472, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532115465, "dur":358, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532115824, "dur":658, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532116482, "dur":82, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532116565, "dur":103, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractorCombine Library/Bee/artifacts/1900b0aP.dag/Unity.TextMeshPro.dll.mvfrm" }}
+,{ "pid":12345, "tid":14, "ts":1754369532116677, "dur":210, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/Unity.TextMeshPro.dll (+2 others)" }}
+,{ "pid":12345, "tid":14, "ts":1754369532116887, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532117066, "dur":153, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.Utilities.pdb" }}
+,{ "pid":12345, "tid":14, "ts":1754369532117224, "dur":163, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369532117405, "dur":314, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":14, "ts":1754369532117719, "dur":372160, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532111645, "dur":2206, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532113856, "dur":149, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1754369532113854, "dur":152, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_321907A45E11D748.mvfrm" }}
+,{ "pid":12345, "tid":15, "ts":1754369532114059, "dur":67, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputModule.dll_1AC31955387F964E.mvfrm" }}
+,{ "pid":12345, "tid":15, "ts":1754369532114184, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532114322, "dur":410, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532114733, "dur":579, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532115312, "dur":428, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532115740, "dur":642, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532116383, "dur":161, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532116576, "dur":176, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532116752, "dur":90, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532116842, "dur":76, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532116918, "dur":66, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532117028, "dur":166, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.pdb" }}
+,{ "pid":12345, "tid":15, "ts":1754369532117222, "dur":172, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532117395, "dur":85, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532117480, "dur":128373, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369532245897, "dur":152, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.pdb" }}
+,{ "pid":12345, "tid":15, "ts":1754369532246050, "dur":243872, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532111657, "dur":2199, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532113873, "dur":105, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532114016, "dur":53, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterRendererModule.dll_85062B751362B211.mvfrm" }}
+,{ "pid":12345, "tid":16, "ts":1754369532114117, "dur":57, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PhysicsModule.dll_47FC461B7DC255BB.mvfrm" }}
+,{ "pid":12345, "tid":16, "ts":1754369532114174, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532114264, "dur":751, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532115015, "dur":425, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532115440, "dur":505, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532115945, "dur":488, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532116433, "dur":102, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532116664, "dur":314, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":16, "ts":1754369532116987, "dur":54, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532117041, "dur":184, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532117226, "dur":178, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532117404, "dur":85, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369532117489, "dur":372411, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532111667, "dur":2193, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532113887, "dur":52, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1754369532113886, "dur":85, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityCurlModule.dll_BBD9FDD3195470A5.mvfrm" }}
+,{ "pid":12345, "tid":17, "ts":1754369532113973, "dur":109, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityCurlModule.dll_BBD9FDD3195470A5.mvfrm" }}
+,{ "pid":12345, "tid":17, "ts":1754369532114089, "dur":73, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532114168, "dur":116, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532114288, "dur":748, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532115036, "dur":364, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532115401, "dur":274, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532115675, "dur":308, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532115983, "dur":399, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532116382, "dur":158, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532116572, "dur":178, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532116750, "dur":105, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532116855, "dur":59, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532116966, "dur":152, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.Timeline.pdb" }}
+,{ "pid":12345, "tid":17, "ts":1754369532117119, "dur":100, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532117219, "dur":181, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532117400, "dur":83, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369532117483, "dur":372441, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532111681, "dur":2183, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532113905, "dur":76, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/mono/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":18, "ts":1754369532113905, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityTestProtocolModule.dll_98471AC02093D793.mvfrm" }}
+,{ "pid":12345, "tid":18, "ts":1754369532114156, "dur":73, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.rsp2" }}
+,{ "pid":12345, "tid":18, "ts":1754369532114285, "dur":297, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532114582, "dur":594, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532115176, "dur":413, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532115589, "dur":308, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532115897, "dur":530, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532116428, "dur":117, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532116599, "dur":116, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/PhotonRealtime.dll (+2 others)" }}
+,{ "pid":12345, "tid":18, "ts":1754369532116739, "dur":80, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.dll (+2 others)" }}
+,{ "pid":12345, "tid":18, "ts":1754369532116837, "dur":170, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.Utilities.dll (+2 others)" }}
+,{ "pid":12345, "tid":18, "ts":1754369532117038, "dur":106, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.Demos.dll (+2 others)" }}
+,{ "pid":12345, "tid":18, "ts":1754369532117228, "dur":165, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonUnityNetworking.Demos.dll" }}
+,{ "pid":12345, "tid":18, "ts":1754369532117414, "dur":63, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369532117486, "dur":79, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.State.pdb" }}
+,{ "pid":12345, "tid":18, "ts":1754369532117566, "dur":372322, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369532111688, "dur":2229, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369532113937, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114051, "dur":92, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.IMGUIModule.dll_ECACF10B8879058B.mvfrm" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114169, "dur":63, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114296, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractorCombine Library/Bee/artifacts/1900b0aP.dag/UnityEngine.TestRunner.dll.mvfrm" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114366, "dur":117, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114545, "dur":61, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Numerics.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114607, "dur":53, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ServiceModel.Web.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114661, "dur":162, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114841, "dur":160, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/mscorlib.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532115004, "dur":173, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.AppContext.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532115230, "dur":155, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532115420, "dur":91, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532115595, "dur":105, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532115742, "dur":80, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NameResolution.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532115827, "dur":74, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Requests.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532115937, "dur":71, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Sockets.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532116013, "dur":136, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.ILGeneration.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532116150, "dur":60, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Primitives.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532116210, "dur":116, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532114360, "dur":2161, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/1900b0aP.dag/UnityEngine.TestRunner.dll (+2 others)" }}
+,{ "pid":12345, "tid":19, "ts":1754369532116781, "dur":279, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/UnityEngine.TestRunner.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369532117061, "dur":155, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369532117216, "dur":187, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369532117403, "dur":85, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369532117488, "dur":372417, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532111698, "dur":2227, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532113937, "dur":70, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532114068, "dur":125, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.LocalizationModule.dll_65E189EBF4859DE9.mvfrm" }}
+,{ "pid":12345, "tid":20, "ts":1754369532114195, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532114249, "dur":62, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/1900b0aP.dag/PhotonUnityNetworking.Utilities.dll.mvfrm.rsp" }}
+,{ "pid":12345, "tid":20, "ts":1754369532114311, "dur":327, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532114638, "dur":467, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532115105, "dur":1000, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532116105, "dur":160, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532116265, "dur":274, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532116570, "dur":172, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532116797, "dur":252, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Library/Bee/PlayerScriptAssemblies/PhotonChat.pdb" }}
+,{ "pid":12345, "tid":20, "ts":1754369532117050, "dur":166, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532117216, "dur":181, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532117397, "dur":84, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532117481, "dur":128585, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369532246066, "dur":243846, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369532491308, "dur":135, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1754369533413557, "dur":2817, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369533416419, "dur":263, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369533416832, "dur":88, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":0, "ts":1754369533416691, "dur":1844, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369533418537, "dur":62705, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369533481340, "dur":635, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1754369533416487, "dur":2055, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369533418545, "dur":511, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754369533419245, "dur":70, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":1, "ts":1754369533419377, "dur":155, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754369533419725, "dur":101, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754369533419316, "dur":582, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1754369533420025, "dur":60888, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1754369533481087, "dur":72, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1754369533416533, "dur":2033, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369533418568, "dur":199, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369533418767, "dur":299, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754369533419324, "dur":107, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754369533419438, "dur":63, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754369533419525, "dur":54, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754369533419598, "dur":211, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754369533419895, "dur":81, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754369533419991, "dur":24086, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":2, "ts":1754369533444080, "dur":37130, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369533416511, "dur":2042, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369533418555, "dur":249, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369533418804, "dur":287, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369533420809, "dur":615, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754369533425972, "dur":1265, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754369533421449, "dur":5797, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1754369533427321, "dur":149, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1754369533427572, "dur":125, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754369533427719, "dur":1808, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754369533429531, "dur":51687, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369533416503, "dur":2046, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369533418551, "dur":231, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369533418783, "dur":299, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369533419543, "dur":173, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754369533419887, "dur":53, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754369533419737, "dur":208, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754369533419984, "dur":9648, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1754369533429636, "dur":51614, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369533416515, "dur":2042, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369533418558, "dur":169, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369533418727, "dur":390, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754369533419254, "dur":91, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1754369533419354, "dur":62, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754369533419428, "dur":55, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754369533419504, "dur":112, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754369533419649, "dur":75, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754369533419732, "dur":191, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754369533419933, "dur":126, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754369533420068, "dur":23169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":5, "ts":1754369533443240, "dur":37981, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754369533416527, "dur":2034, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754369533418563, "dur":211, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754369533418774, "dur":323, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754369533420083, "dur":307, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754369533419960, "dur":445, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533420421, "dur":2014, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533422556, "dur":211, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":6, "ts":1754369533422790, "dur":166, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533422979, "dur":371, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533423386, "dur":202, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533423623, "dur":573, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533424235, "dur":488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":6, "ts":1754369533424751, "dur":327, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533425145, "dur":244, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533425461, "dur":1397, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754369533425398, "dur":1503, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533426964, "dur":2957, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754369533429923, "dur":51261, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369533416539, "dur":2032, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369533418574, "dur":214, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369533418788, "dur":334, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369533421283, "dur":220, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":7, "ts":1754369533421519, "dur":116, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754369533421641, "dur":476, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/level0" }}
+,{ "pid":12345, "tid":7, "ts":1754369533422145, "dur":5057, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369533427261, "dur":108, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":7, "ts":1754369533427435, "dur":88, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369533427533, "dur":95, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369533427639, "dur":93, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369533427739, "dur":228, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369533427986, "dur":256, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369533428276, "dur":143, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/PhotonUnityNetworking.Utilities.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369533428429, "dur":143, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754369533428573, "dur":52614, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369533416552, "dur":2025, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369533418580, "dur":242, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369533418823, "dur":252, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369533419851, "dur":176, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754369533425799, "dur":1156, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754369533420047, "dur":6918, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":8, "ts":1754369533427000, "dur":123, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":8, "ts":1754369533427140, "dur":169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":8, "ts":1754369533427336, "dur":113, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1754369533427467, "dur":554, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754369533428038, "dur":400, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754369533428453, "dur":284, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754369533428741, "dur":52512, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369533416562, "dur":2055, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369533418619, "dur":265, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369533418884, "dur":175, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369533419343, "dur":166, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533419534, "dur":153, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533419749, "dur":154, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533420081, "dur":297, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369533419966, "dur":417, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533420388, "dur":62, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369533420452, "dur":2655, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/level1.resS" }}
+,{ "pid":12345, "tid":9, "ts":1754369533423158, "dur":356, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533423537, "dur":673, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/level0.resS" }}
+,{ "pid":12345, "tid":9, "ts":1754369533424260, "dur":154, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":9, "ts":1754369533424500, "dur":200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":9, "ts":1754369533424724, "dur":201, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533424954, "dur":180, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":9, "ts":1754369533425518, "dur":1390, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369533425156, "dur":1760, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533426989, "dur":374, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Photon3Unity3D.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533427460, "dur":303, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754369533427768, "dur":197, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533427980, "dur":314, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533428306, "dur":378, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/websocket-sharp.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754369533428693, "dur":52564, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369533416571, "dur":2051, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369533418639, "dur":102, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369533418741, "dur":372, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369533421929, "dur":297, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":10, "ts":1754369533422233, "dur":502, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp/StagingArea/WindowsPlayer.exe" }}
+,{ "pid":12345, "tid":10, "ts":1754369533422233, "dur":504, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankerswind/tankers.exe" }}
+,{ "pid":12345, "tid":10, "ts":1754369533422747, "dur":67, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754369533422819, "dur":4640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers.exe" }}
+,{ "pid":12345, "tid":10, "ts":1754369533427507, "dur":165, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754369533427701, "dur":117, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754369533427832, "dur":169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754369533428012, "dur":241, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/PhotonRealtime.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754369533428269, "dur":431, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754369533428702, "dur":52491, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533416582, "dur":2119, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533418702, "dur":384, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533420309, "dur":125, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533420439, "dur":232, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369533420779, "dur":586, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369533421383, "dur":235, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533421626, "dur":498, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":11, "ts":1754369533422164, "dur":2403, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":11, "ts":1754369533424995, "dur":84, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533424599, "dur":494, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369533425111, "dur":94, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533425619, "dur":1313, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533425209, "dur":1729, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369533427460, "dur":111, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":11, "ts":1754369533427586, "dur":385, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369533427994, "dur":227, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369533428233, "dur":238, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754369533428476, "dur":326, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/PhotonUnityNetworking.Demos.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754369533428804, "dur":52434, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369533416594, "dur":2112, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369533418706, "dur":400, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369533419110, "dur":178, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369533419108, "dur":181, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369533419305, "dur":286, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369533419605, "dur":238, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369533419920, "dur":3563, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369533423531, "dur":346, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369533425477, "dur":1401, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754369533423931, "dur":3000, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369533428263, "dur":207, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1754369533428474, "dur":52772, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369533416605, "dur":2107, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369533418712, "dur":357, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369533420214, "dur":240, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1754369533420458, "dur":411, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1754369533420894, "dur":164, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":13, "ts":1754369533421079, "dur":138, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":13, "ts":1754369533421236, "dur":1093, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":13, "ts":1754369533422522, "dur":8105, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":13, "ts":1754369533430635, "dur":50579, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369533416619, "dur":2136, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369533418756, "dur":331, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369533420220, "dur":208, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369533420090, "dur":343, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1754369533420444, "dur":269, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1754369533420821, "dur":731, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":14, "ts":1754369533421574, "dur":762, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1754369533422342, "dur":804, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/resources.resource" }}
+,{ "pid":12345, "tid":14, "ts":1754369533423190, "dur":457, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1754369533423672, "dur":377, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":14, "ts":1754369533424090, "dur":345, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":14, "ts":1754369533424481, "dur":4043, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":14, "ts":1754369533428529, "dur":52661, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369533416629, "dur":2131, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369533418760, "dur":312, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369533419411, "dur":108, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1754369533419535, "dur":946, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1754369533420665, "dur":923, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369533420492, "dur":1107, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1754369533421627, "dur":510, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369533422144, "dur":312, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1754369533422749, "dur":144, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369533422525, "dur":382, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1754369533426177, "dur":1078, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1754369533422934, "dur":4332, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/level1" }}
+,{ "pid":12345, "tid":15, "ts":1754369533427427, "dur":978, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":15, "ts":1754369533428424, "dur":161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/PhotonChat.dll" }}
+,{ "pid":12345, "tid":15, "ts":1754369533428590, "dur":52602, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369533416641, "dur":2180, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369533418822, "dur":263, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1754369533419605, "dur":289, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1754369533419951, "dur":87, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1754369533420051, "dur":13151, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":16, "ts":1754369533433204, "dur":48028, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369533416655, "dur":2171, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369533418826, "dur":236, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369533420376, "dur":65, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369533420640, "dur":6642, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1754369533420449, "dur":6841, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1754369533427356, "dur":177, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":17, "ts":1754369533427551, "dur":168, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1754369533427734, "dur":88, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1754369533427833, "dur":246, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":17, "ts":1754369533428102, "dur":156, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/PhotonUnityNetworking.dll" }}
+,{ "pid":12345, "tid":17, "ts":1754369533428269, "dur":131, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":17, "ts":1754369533428409, "dur":565, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":17, "ts":1754369533428978, "dur":52281, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369533416692, "dur":2150, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369533418843, "dur":251, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369533420130, "dur":284, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369533420424, "dur":165, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":18, "ts":1754369533420624, "dur":175, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":18, "ts":1754369533422091, "dur":153, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369533420825, "dur":1443, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":18, "ts":1754369533422526, "dur":1507, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":18, "ts":1754369533424088, "dur":405, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":18, "ts":1754369533424522, "dur":124, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1754369533424653, "dur":28987, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":18, "ts":1754369533453642, "dur":27593, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369533416674, "dur":2156, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369533418831, "dur":225, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369533419116, "dur":112, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankers/Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533419103, "dur":126, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles /home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533419295, "dur":305, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533419646, "dur":136, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533419838, "dur":97, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/app.info" }}
+,{ "pid":12345, "tid":19, "ts":1754369533420071, "dur":299, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369533419948, "dur":429, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533420405, "dur":174, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533420634, "dur":4029, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369533424672, "dur":367, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533425107, "dur":377, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533425490, "dur":1402, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1754369533426900, "dur":119, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1754369533427033, "dur":141, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":19, "ts":1754369533427233, "dur":124, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":19, "ts":1754369533427415, "dur":3881, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/resources.assets" }}
+,{ "pid":12345, "tid":19, "ts":1754369533431301, "dur":49927, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369533416687, "dur":2147, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369533418834, "dur":223, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369533419189, "dur":121, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1754369533419330, "dur":71, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":20, "ts":1754369533419420, "dur":114, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1754369533419547, "dur":126, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1754369533419704, "dur":184, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1754369533419920, "dur":157, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1754369533420088, "dur":311, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1754369533420402, "dur":11260, "ph":"X", "name": "CopyFiles",  "args": { "detail":"/home/reimu/Desktop/APPS/unity games made/tankerswind/tankers_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":20, "ts":1754369533431664, "dur":49518, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754369533482626, "dur":108, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid": 39118, "tid": 39, "ts": 1754369533483522, "dur": 21, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "buildprogram0.traceevents"} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483668, "dur": 99, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "backend1.traceevents"} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483951, "dur": 99434, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "backend2.traceevents"} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483556, "dur": 111, "ph": "X", "name": "buildprogram0.traceevents", "args": {} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483780, "dur": 170, "ph": "X", "name": "backend1.traceevents", "args": {} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533583405, "dur": 164, "ph": "X", "name": "backend2.traceevents", "args": {} },
+{ "pid": 39118, "tid": 39, "ts": 1754369533483281, "dur": 100307, "ph": "X", "name": "Write chrome-trace events", "args": {} },

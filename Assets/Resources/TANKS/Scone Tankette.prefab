@@ -7783,6 +7783,9 @@ MonoBehaviour:
   rb: {fileID: 0}
   isDestroyed: 0
   refreshed_after_death: 0
+  description: Puny and weak but a fast cannon, good against infantry.
+  tier: 1
+  type: 4
 --- !u!114 &1561322063804682101
 MonoBehaviour:
   m_ObjectHideFlags: 0

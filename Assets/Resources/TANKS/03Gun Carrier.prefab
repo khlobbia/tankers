@@ -252,7 +252,7 @@ MonoBehaviour:
   hp_counter: {fileID: 3331687680500193704}
   max_speed: 8
   acc: 2
-  traverse_speed: 35
+  traverse_speed: 25
   max_crew: 1
   custom_cam_distance: 9
   custom_cam_height: 1.5
@@ -265,6 +265,9 @@ MonoBehaviour:
   rb: {fileID: 0}
   isDestroyed: 0
   refreshed_after_death: 0
+  description: Has a triple-barrel cannon, slow but high damage.
+  tier: 2
+  type: 1
 --- !u!114 &3331687680500193704
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10622,7 +10625,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: aim_time
-      value: 2.5
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: shot_loc
@@ -10650,7 +10653,7 @@ PrefabInstance:
       objectReference: {fileID: 8357761044127202994}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: max_inaccuracy
-      value: 1
+      value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_horizontal
@@ -10678,7 +10681,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: horizontal_traverse
-      value: 20
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: turret_views.Array.data[0]

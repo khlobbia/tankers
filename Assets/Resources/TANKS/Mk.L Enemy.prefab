@@ -8548,6 +8548,7 @@ MonoBehaviour:
   max_range: 0
   offset_right: 0
   offset_up: 0
+  long_range: 0
 --- !u!114 &1485921758220611105
 MonoBehaviour:
   m_ObjectHideFlags: 0

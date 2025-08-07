@@ -6,7 +6,7 @@ using Photon.Realtime;
 
 public class enemy_spawner : MonoBehaviour
 {
-    // Start is called before the first frame update
+    public timer le_timer;
     void Start()
     {
         if (PhotonNetwork.IsConnected && PhotonNetwork.CurrentRoom.Name == "sandbox")
@@ -14,6 +14,7 @@ public class enemy_spawner : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+        if (!le_timer) le_timer = FindAnyObjectByType<timer>();
         InvokeRepeating("spawn_new_tanks", 3, 10);
         InvokeRepeating("spawn_new_people", 1, 60);
         starting_tanks();
@@ -67,8 +68,8 @@ public class enemy_spawner : MonoBehaviour
                 //choosing what type of light tank to spawn
                 int spawn_type = Random.Range(-2, 4);
                 string spawn_name = "Mk.L Enemy";
-                if (spawn_type == 2) spawn_name = "Sidewinder Enemy";
-                if (spawn_type == 3) spawn_name = "Boat Machine Enemy";
+                if (spawn_type == 2 && le_timer.time < le_timer.max_time/1.2f) spawn_name = "Sidewinder Enemy";
+                if (spawn_type == 3 && le_timer.time< le_timer.max_time/1.5f) spawn_name = "Boat Machine Enemy";
 
 
                 Vector3 spawnpos = new Vector3(Random.Range(-200, 200), 10, Random.Range(400, 700));
@@ -96,7 +97,7 @@ public class enemy_spawner : MonoBehaviour
             }
         }
 
-        if (enable_controls.RED_TANKS.Count <= 5 + (playercount-1)*1.5f)
+        if (enable_controls.RED_TANKS.Count <= 5 + (playercount-1)*1.5f && le_timer.time<le_timer.max_time/2.5f)
         {
             int spawn_amt = Random.Range(-3, 2);
             for (int i = 0; i < spawn_amt; i++)

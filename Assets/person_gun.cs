@@ -46,7 +46,7 @@ public class person_gun : MonoBehaviour
         /*new_bullet.transform.position = shot_loc.transform.position;
         new_bullet.transform.forward = shot_loc.transform.forward;*/
         new_bullet.transform.Rotate(new Vector3(Random.Range(-1f, 1f), Random.Range(-1f, 1f),Random.Range(-1f, 1f)));
-        new_bullet.GetComponent<bullet_script>().trail_size = 0.05f;
+        new_bullet.GetComponent<bullet_script>().trail_size = 0.03f;
         new_bullet.GetComponent<bullet_script>().damage = 3;
         new_bullet.GetComponent<bullet_script>().pen = 3;
         new_bullet.GetComponent<bullet_script>().isFake = false;

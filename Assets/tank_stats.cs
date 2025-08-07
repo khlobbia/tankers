@@ -34,6 +34,10 @@ public class tank_stats : MonoBehaviourPunCallbacks
 
     [HideInInspector]public bool refreshed_after_death;
 
+    public string description;
+    public int tier;//-1 for special
+    public int type;//0 for light tank,     1 for medium tank,     2 for 2-man tank,     3 for TD,     4 for anti-infantry
+
 
     void Awake()
     {

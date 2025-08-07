@@ -1222,6 +1222,9 @@ MonoBehaviour:
   rb: {fileID: 0}
   isDestroyed: 0
   refreshed_after_death: 0
+  description: What's the rush?
+  tier: -1
+  type: 4
 --- !u!114 &8907127959134808656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6254,7 +6257,7 @@ PrefabInstance:
       objectReference: {fileID: 739446024597891037}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: inaccuracy
-      value: 0.45
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: recoil_amt
@@ -6278,7 +6281,7 @@ PrefabInstance:
       objectReference: {fileID: 2590400758746374029}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: max_inaccuracy
-      value: 0.8
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_horizontal
@@ -6401,6 +6404,7 @@ MonoBehaviour:
   offset_right: 0
   offset_left: 0
   press_r_image: {fileID: 8954457883961476269}
+  cart: {fileID: 0}
 --- !u!20 &8884881377768781360 stripped
 Camera:
   m_CorrespondingSourceObject: {fileID: 8804851559149660596, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}

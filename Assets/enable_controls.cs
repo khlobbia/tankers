@@ -161,6 +161,7 @@ public class enable_controls : MonoBehaviourPunCallbacks
 
     void Update()
     {
+        join_text.GetComponent<Text>().text = PhotonNetwork.CloudRegion + " - room: "+PhotonNetwork.CurrentRoom.Name;
         if (AAA.GAMEOVER)
         {
             spectator.SetActive(true);

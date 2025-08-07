@@ -4739,7 +4739,7 @@ MonoBehaviour:
   enemy: 0
   view: {fileID: 4506191965026162204}
   maxhp: 0
-  max_hp: 175
+  max_hp: 135
   hp_counter: {fileID: 1142132748911496106}
   max_speed: 17
   acc: 2
@@ -4756,6 +4756,9 @@ MonoBehaviour:
   rb: {fileID: 0}
   isDestroyed: 0
   refreshed_after_death: 0
+  description: Lots of HP and a fast machine gun to take out infantry.
+  tier: 2
+  type: 4
 --- !u!114 &4506191965026162204
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8181,7 +8184,7 @@ PrefabInstance:
       objectReference: {fileID: 8300000, guid: 563b082fc3f3e185784d2129e1c3a938, type: 3}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: pen
-      value: 12
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: zoom
@@ -8217,7 +8220,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: reload_time
-      value: 2.5
+      value: 3.5
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_vertical
@@ -8225,7 +8228,7 @@ PrefabInstance:
       objectReference: {fileID: 8871357916230266083}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: max_inaccuracy
-      value: 1
+      value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_horizontal

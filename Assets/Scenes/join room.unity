@@ -3159,7 +3159,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1561322063804682101, guid: cb94c4ce2cc237ebbb86f9a3a01c8ed7, type: 3}
       propertyPath: sceneViewId
-      value: 107
+      value: 110
       objectReference: {fileID: 0}
     - target: {fileID: 1561322063804682101, guid: cb94c4ce2cc237ebbb86f9a3a01c8ed7, type: 3}
       propertyPath: ObservedComponents.Array.size
