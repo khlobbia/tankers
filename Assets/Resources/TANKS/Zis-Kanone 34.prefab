@@ -7031,12 +7031,13 @@ MonoBehaviour:
   DRIVER_USERNAME: 
   bot: 0
   enemy: 0
+  nest: 0
   view: {fileID: 1711620664973949258}
   maxhp: 0
   max_hp: 50
   hp_counter: {fileID: 189363308215695139}
   max_speed: 20
-  acc: 4
+  acc: 3
   traverse_speed: 30
   max_crew: 1
   custom_cam_distance: 0
@@ -7049,10 +7050,16 @@ MonoBehaviour:
   explosion: {fileID: 5893744613375625185, guid: 3ce1df299034d70ea8e5d5c66d409589, type: 3}
   rb: {fileID: 0}
   isDestroyed: 0
+  killcams: 0
   refreshed_after_death: 0
   description: Extremely accurate, but make sure to snipe from far away,
   tier: 2
   type: 3
+  display_firepower: 50
+  display_armor: 20
+  display_mobility: 6
+  ram_queue: []
+  ram_queue_dmg: 
 --- !u!114 &1711620664973949258
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7133,6 +7140,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hp: 0
   view: {fileID: 1711620664973949258}
+  last_dmg_from: 0
+  tank_last_dmg_from: {fileID: 0}
 --- !u!82 &7871974185394630962
 AudioSource:
   m_ObjectHideFlags: 0

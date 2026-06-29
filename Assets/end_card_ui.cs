@@ -30,6 +30,7 @@ public class end_card_ui : MonoBehaviourPunCallbacks
     }
     private new void OnEnable()
     {
+        AAA.write_data();
         Cursor.lockState = CursorLockMode.None;
 
         string new_line = AAA.username + " - " + (int)AAA.SCORE + "\n";
@@ -43,7 +44,7 @@ public class end_card_ui : MonoBehaviourPunCallbacks
 
     public void return_to_main_menu()
     {
-        SceneManager.LoadScene("join room");
+        SceneManager.LoadScene("results");
     }
 
     [PunRPC]

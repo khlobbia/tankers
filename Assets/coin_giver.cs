@@ -14,9 +14,10 @@ public class coin_giver : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (AAA.playing && !AAA.GAMEOVER)
+        if (AAA.playing && !AAA.GAMEOVER && AAA.SCORE > 0)
         {
             AAA.time_til_coin -= Time.deltaTime;
+            AAA.total_time += Time.deltaTime;
         }
         if (AAA.time_til_coin <= 0)
         {

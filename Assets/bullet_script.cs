@@ -19,6 +19,8 @@ public class bullet_script : MonoBehaviour
     [HideInInspector]public float linealpha;
     [HideInInspector]public float grayness;
     public bool play_hitsound;
+    [HideInInspector]public int shooter;
+    [HideInInspector]public GameObject tank_shooter; //if playing offline then just send the entire enemy game object to keep track of who shot
 
     void Start()
     {
@@ -49,18 +51,32 @@ public class bullet_script : MonoBehaviour
             float penangle = Vector3.Angle(hit.normal, -transform.forward);
             float relative_thickness = hit.collider.GetComponent<armor>().thickness / Mathf.Cos(Mathf.Deg2Rad * penangle);
             if(relative_thickness<= 0 || pen / relative_thickness >= Random.Range(0, 1f)){
-                print("penned" + relative_thickness +"mm");
+                //print("penned" + relative_thickness +"mm");
                 if(!isFake){
                     if(hit.collider.GetComponent<armor>().isTrack && damage<100) damage = (int)(damage/2);
-                    hit.transform.GetComponentInParent<hp_script>().view.RPC("take_damage", RpcTarget.OthersBuffered, (int)damage);
+                    if(!PhotonNetwork.IsConnected) hit.transform.GetComponentInParent<hp_script>().offline_dmg_from(tank_shooter);
+                    hit.transform.GetComponentInParent<hp_script>().view.RPC("take_damage", RpcTarget.OthersBuffered, (int)damage, shooter);
                     //hit.transform.GetComponentInParent<hp_script>().hp -= (int)damage;
-                    hit.transform.GetComponentInParent<hp_script>().take_damage((int)damage);
+                    hit.transform.GetComponentInParent<hp_script>().take_damage((int)damage, shooter);
 
                     //GameObject.FindObjectOfType<enable_controls>().view.RPC("PLAY_SOUND", RpcTarget.All, "hit", end_pos.x, end_pos.y, end_pos.z, 15, false);
                     //if(!PhotonNetwork.IsConnected)GameObject.FindObjectOfType<enable_controls>().PLAY_SOUND("hit", end_pos.x, end_pos.y, end_pos.z, 15, false);
-                    if(play_hitsound)HIT_MARKER.PLAY();
-                    if (play_hitsound) AAA.SCORE += damage / 10f;
-                    if (play_hitsound) AAA.DAMAGE += (int)damage;
+                    if(play_hitsound)
+                    {//IF THIS IS THE PLAYER HITTING SOMETHING
+                        HIT_MARKER.PLAY();
+                        AAA.SCORE += damage / 10f;
+                        AAA.DAMAGE += (int)damage;
+                        AAA.total_damage += (int)damage;
+                        if (relative_thickness>0 && hit.transform.GetComponentInParent<hp_script>().hp <= 0)
+                        {//IF hit something that's not infantry, and IF the shot killed it, then kills++ (for achievement/objectives)
+                            AAA.ach_tanks++;
+                        } 
+                        else if(relative_thickness==0 && hit.transform.GetComponentInParent<hp_script>().hp <= 0)
+                        {//0 MM means hit infantry. And if it killed, then infantrykills++ (for achievements/objectives)
+                            AAA.ach_infantry++;
+                        }
+
+                    }
 
                     GameObject new_bullet_hole = Instantiate(Resources.Load<GameObject>("bullet hole"), hit.point, Quaternion.LookRotation(hit.normal, Vector3.up));
                     new_bullet_hole.transform.forward = hit.normal;
@@ -72,7 +88,7 @@ public class bullet_script : MonoBehaviour
             } else{
                 //reduce armor depending on bullet damage, if it didnt pen
                 hit.collider.GetComponent<armor>().thickness -= damage * 0.05f;
-                print(hit.collider.name+" now at "+hit.collider.GetComponent<armor>().thickness);
+                //print(hit.collider.name+" now at "+hit.collider.GetComponent<armor>().thickness);
 
                 if (!isFake)
                 {

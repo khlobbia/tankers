@@ -12,7 +12,7 @@ public class tank_engine_sound : MonoBehaviour
     void Start()
     {
         sound = GetComponent<AudioSource>();
-        sound.volume = 0.5f;
+        sound.volume = 0.5f * AAA.sfx_vol;
         sound.pitch = 1;
         sound.minDistance = 5;
 

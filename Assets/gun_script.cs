@@ -9,6 +9,7 @@ using Unity.VisualScripting.Antlr3.Runtime.Misc;
 
 public class gun_script : MonoBehaviour
 {
+    [HideInInspector]public int viewid; //view id for entire tank/person
     private enable_controls enbl_ctrls;
     public bool bot;
 
@@ -75,6 +76,11 @@ public class gun_script : MonoBehaviour
 
 
 private void Awake() {
+    viewid = -1;
+    viewid = GetComponentInParent<tank_stats>().view.ViewID;
+    if(!GetComponentInParent<tank_stats>()) viewid = GetComponentInParent<person_script>().view.ViewID;
+
+
     AIM_AT = transform.position + transform.forward;
     enbl_ctrls = GameObject.FindObjectOfType<enable_controls>();
     if(bot)return;
@@ -141,7 +147,7 @@ private void OnEnable() {
         if(Input.GetKeyDown(KeyCode.Escape)){
             Cursor.lockState = CursorLockMode.None;
         }
-        if((Input.GetKeyDown(KeyCode.Mouse0)||Input.GetKeyDown(KeyCode.Mouse1)) && !settings_script.settings_active){
+        if((Input.GetKeyDown(KeyCode.Mouse0)||Input.GetKeyDown(KeyCode.Mouse1)) && !settings_script.settings_active && !objectives_menu.objectives_menu_active){
             Cursor.lockState = CursorLockMode.Locked;
         }
     }
@@ -186,10 +192,15 @@ private void OnEnable() {
         /*new_bullet.transform.position = shot_loc.transform.position;
         new_bullet.transform.forward = shot_loc.transform.forward;*/
         new_bullet.transform.Rotate(new Vector3(Random.Range(-current_inaccuracy*.5f, current_inaccuracy*.5f), Random.Range(-current_inaccuracy*.5f, current_inaccuracy*.5f)));
-        new_bullet.GetComponent<bullet_script>().trail_size = bullet_size;
-        new_bullet.GetComponent<bullet_script>().damage = damage;
-        new_bullet.GetComponent<bullet_script>().pen = pen;
-        new_bullet.GetComponent<bullet_script>().isFake = false;
+
+        bullet_script new_bullet_script = new_bullet.GetComponent<bullet_script>();
+        new_bullet_script.trail_size = bullet_size;
+        new_bullet_script.damage = damage;
+        new_bullet_script.pen = pen;
+        new_bullet_script.shooter = viewid;
+        new_bullet_script.isFake = false;
+        if(!PhotonNetwork.IsConnected) new_bullet_script.tank_shooter = GetComponentInParent<tank_stats>().gameObject;
+        
         if(!bot) new_bullet.GetComponent<bullet_script>().play_hitsound = true;
         if(crosshair)crosshair.bloom();//purely aesthetic
         current_recoil += recoil_amt;
@@ -225,6 +236,14 @@ private void OnEnable() {
             if(guncam.fieldOfView > 60) guncam.fieldOfView += Input.mouseScrollDelta.y* guncam.fieldOfView;
         }
         
+    }
+    public void unscope()
+    {
+        if(bot)return;
+
+        guncam.fieldOfView = ogfov;
+        scope_sens = 1;
+        scope_vignette.SetActive(false);
     }
 
 
@@ -269,7 +288,9 @@ private void OnEnable() {
 
             obj_vertical.transform.rotation = Quaternion.RotateTowards(obj_vertical.transform.rotation, transform.rotation, vertical_traverse * Time.deltaTime);
             Vector3 vertrot = obj_vertical.transform.localEulerAngles;
+            vertrot.x = Mathf.Clamp(180 - Mathf.Abs(vertrot.x-180), -vertical_bounds, vertical_bounds) * -Mathf.Sign(vertrot.x - 180);
             vertrot.z = 0;
+            vertrot.y = (Mathf.Clamp(Mathf.Abs(vertrot.y-180)-180, -side_bounds, side_bounds) * -Mathf.Sign(180-vertrot.y) + 360) % 360; //Rotating rightwards is 0-180 degrees, Rotating leftwards is 360-0 degrees. So "reset" the observed angle to be 0 +/- 180 depending on right or left. Then, once clamped according to sideways bounds, convert back to normal euler angles.
             obj_vertical.transform.localEulerAngles = vertrot;
 
             if(Mathf.Abs(old_vertical_rot - obj_vertical.transform.localEulerAngles.x) > 0.05f||
@@ -284,11 +305,14 @@ private void OnEnable() {
             obj_vertical.transform.rotation = Quaternion.RotateTowards(obj_vertical.transform.rotation, transform.rotation, vertical_traverse * Time.deltaTime);
             Vector3 vertrot = obj_vertical.transform.localEulerAngles;
             vertrot.y = 0; vertrot.z = 0;
+            vertrot.x = Mathf.Clamp(180 - Mathf.Abs(vertrot.x-180), -vertical_bounds, vertical_bounds) * -Mathf.Sign(vertrot.x - 180);
             obj_vertical.transform.localEulerAngles = vertrot;
+            //if(!bot) print(vertrot.x);
 
             obj_horizontal.transform.rotation = Quaternion.RotateTowards(obj_horizontal.transform.rotation, transform.rotation, horizontal_traverse * Time.deltaTime);
             Vector3 horrot = obj_horizontal.transform.localEulerAngles;
             horrot.x = 0; horrot.z = 0;
+            horrot.y = (Mathf.Clamp(Mathf.Abs(horrot.y-180)-180, -side_bounds, side_bounds) * -Mathf.Sign(180-horrot.y) + 360) % 360;
             obj_horizontal.transform.localEulerAngles = horrot;
 
 

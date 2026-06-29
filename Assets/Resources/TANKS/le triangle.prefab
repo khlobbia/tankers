@@ -12944,6 +12944,9 @@ MonoBehaviour:
   description: Easy to use with a friend, and it looks pretty cool.
   tier: 1
   type: 2
+  display_firepower: 45
+  display_armor: 40
+  display_mobility: 6
 --- !u!114 &1561322063804682101
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15714,7 +15717,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: reload_time
-      value: 6
+      value: 4.5
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_vertical

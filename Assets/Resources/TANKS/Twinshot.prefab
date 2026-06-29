@@ -5981,6 +5981,7 @@ MonoBehaviour:
   DRIVER_USERNAME: 
   bot: 0
   enemy: 0
+  nest: 0
   view: {fileID: 1561322063804682101}
   maxhp: 0
   max_hp: 55
@@ -5999,10 +6000,16 @@ MonoBehaviour:
   explosion: {fileID: 5893744613375625185, guid: 3ce1df299034d70ea8e5d5c66d409589, type: 3}
   rb: {fileID: 0}
   isDestroyed: 0
+  killcams: 0
   refreshed_after_death: 0
   description: Like a double-barrel shotgun, it is good.
   tier: 2
   type: 0
+  display_firepower: 25
+  display_armor: 20
+  display_mobility: 9
+  ram_queue: []
+  ram_queue_dmg: 
 --- !u!114 &1561322063804682101
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6083,6 +6090,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hp: 0
   view: {fileID: 1561322063804682101}
+  last_dmg_from: 0
+  tank_last_dmg_from: {fileID: 0}
 --- !u!82 &-2913971261804922393
 AudioSource:
   m_ObjectHideFlags: 0

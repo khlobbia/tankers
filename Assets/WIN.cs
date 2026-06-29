@@ -30,8 +30,10 @@ public class WIN : MonoBehaviour
         AAA.GAMEOVER = true;
         AAA.LOST = false;
 
-        PhotonNetwork.CurrentRoom.IsOpen = false;
-        PhotonNetwork.CurrentRoom.IsVisible = false;
-        PhotonNetwork.LeaveRoom();
+        Invoke("leave_room", 1);
+    }
+    public void leave_room()
+    {
+        AAA.LEAVE();
     }
 }

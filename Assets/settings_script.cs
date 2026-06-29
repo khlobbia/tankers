@@ -56,6 +56,7 @@ public class settings_script : MonoBehaviour
             {
                 AAA.write_data();
                 Cursor.lockState = mouselock_before_settings;
+                if(AAA.GAMEOVER) Cursor.lockState = CursorLockMode.None;
                 if (GameObject.FindObjectOfType<enable_controls>() && !GameObject.FindObjectOfType<enable_controls>().inTank) Cursor.lockState = CursorLockMode.None;
             }
     }
@@ -68,6 +69,7 @@ public class settings_script : MonoBehaviour
             //PhotonNetwork.CurrentRoom.IsOpen = false;
             //PhotonNetwork.CurrentRoom.IsVisible = false;
             PhotonNetwork.LeaveRoom();
+            PhotonNetwork.Disconnect();
         }
         SceneManager.LoadScene("join room");
     }

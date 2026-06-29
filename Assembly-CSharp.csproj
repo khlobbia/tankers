@@ -59,7 +59,7 @@
     <UnityVersion>2022.3.54f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="/home/reimu/.vscode/extensions/visualstudiotoolsforunity.vstuc-1.1.2/Analyzers/Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="/home/reimu/.vscode/extensions/visualstudiotoolsforunity.vstuc-1.2.2/Analyzers/Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll" />
     <Analyzer Include="/home/reimu/Desktop/APPS/2022.3.54f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
@@ -67,17 +67,24 @@
     <Compile Include="Assets/MESSAGES.cs" />
     <Compile Include="Assets/tank_stats.cs" />
     <Compile Include="Assets/Photon/PhotonRealtime/Demos/DemoLoadBalancing/ConnectAndJoinRandomLb.cs" />
+    <Compile Include="Assets/techtree_selection_script.cs" />
+    <Compile Include="Assets/press_tab_fadeout.cs" />
     <Compile Include="Assets/person_gun.cs" />
+    <Compile Include="Assets/coin_canvas_Script.cs" />
+    <Compile Include="Assets/lifetime_stats.cs" />
     <Compile Include="Assets/bot_gunner.cs" />
     <Compile Include="Assets/person_script.cs" />
+    <Compile Include="Assets/tank_markers.cs" />
     <Compile Include="Assets/bot_driver.cs" />
     <Compile Include="Assets/enemy_spawner.cs" />
     <Compile Include="Assets/tank_select_button.cs" />
+    <Compile Include="Assets/back2home.cs" />
     <Compile Include="Assets/bullet_script.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/DemoChat/AppSettingsExtensions.cs" />
     <Compile Include="Assets/reload_bars_script.cs" />
     <Compile Include="Assets/reload_text_script.cs" />
     <Compile Include="Assets/smoke_script.cs" />
+    <Compile Include="Assets/planes_available.cs" />
     <Compile Include="Assets/sound_obj_script.cs" />
     <Compile Include="Assets/bang_script.cs" />
     <Compile Include="Assets/cart_script.cs" />
@@ -87,37 +94,56 @@
     <Compile Include="Assets/teleporter.cs" />
     <Compile Include="Assets/hp_script.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/Common/OnStartDelete.cs" />
+    <Compile Include="Assets/achievements_sliders_animation.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/DemoChat/ChatGui.cs" />
     <Compile Include="Assets/destructible_script.cs" />
+    <Compile Include="Assets/objective_complete.cs" />
     <Compile Include="Assets/driver_mg_script.cs" />
     <Compile Include="Assets/enable_controls.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/DemoChat/ChannelSelector.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/DemoChat/ChatAppIdCheckerUI.cs" />
+    <Compile Include="Assets/potions_script.cs" />
     <Compile Include="Assets/single_message.cs" />
+    <Compile Include="Assets/techtree_button_script.cs" />
+    <Compile Include="Assets/music_script_gameplay.cs" />
+    <Compile Include="Assets/rain.cs" />
     <Compile Include="Assets/AAA.cs" />
     <Compile Include="Assets/minimap_script.cs" />
     <Compile Include="Assets/spectator_cam_script.cs" />
     <Compile Include="Assets/waypoint_contact.cs" />
     <Compile Include="Assets/music_script.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/Common/TextToggleIsOnTransition.cs" />
+    <Compile Include="Assets/buy_tank_animation.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/DemoChat/FriendItem.cs" />
     <Compile Include="Assets/coin_giver.cs" />
+    <Compile Include="Assets/christmas_tree.cs" />
     <Compile Include="Assets/tank_orientation_ui.cs" />
+    <Compile Include="Assets/date_tracker.cs" />
     <Compile Include="Assets/sync_rotation.cs" />
+    <Compile Include="Assets/techtree_buy_script.cs" />
+    <Compile Include="Assets/environment.cs" />
+    <Compile Include="Assets/timeR.cs" />
     <Compile Include="Assets/world_listener_script.cs" />
+    <Compile Include="Assets/tree.cs" />
     <Compile Include="Assets/TAKING_DAMAGE.cs" />
     <Compile Include="Assets/tank_label_ui.cs" />
     <Compile Include="Assets/tank_engine_sound.cs" />
+    <Compile Include="Assets/potion_timer_script.cs" />
+    <Compile Include="Assets/techtree_spawn_tanks.cs" />
     <Compile Include="Assets/chat_script.cs" />
+    <Compile Include="Assets/objectives_menu.cs" />
+    <Compile Include="Assets/fogcam.cs" />
     <Compile Include="Assets/settings_script.cs" />
     <Compile Include="Assets/marker_script.cs" />
     <Compile Include="Assets/mainmen_turret.cs" />
     <Compile Include="Assets/tank_info_ui.cs" />
     <Compile Include="Assets/HIT_MARKER.cs" />
+    <Compile Include="Assets/techtree_stats_script.cs" />
     <Compile Include="Assets/bullet_hole_script.cs" />
-    <Compile Include="Assets/timer.cs" />
+    <Compile Include="Assets/ACHIEVEMENTS.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/DemoChat/IgnoreUiRaycastWhenInactive.cs" />
     <Compile Include="Assets/Photon/PhotonChat/Demos/Common/EventSystemSpawner.cs" />
+    <Compile Include="Assets/achievement_slider.cs" />
     <Compile Include="Assets/ui_thickness_text.cs" />
     <Compile Include="Assets/shader_for_ui.cs" />
     <Compile Include="Assets/end_card_ui.cs" />
@@ -129,6 +155,7 @@
     <Compile Include="Assets/Photon/PhotonChat/Demos/Common/TextButtonTransition.cs" />
     <Compile Include="Assets/WIN.cs" />
     <Compile Include="Assets/game_starter.cs" />
+    <Compile Include="Assets/plane_script.cs" />
     <Compile Include="Assets/crosshair_ui.cs" />
   </ItemGroup>
   <ItemGroup>

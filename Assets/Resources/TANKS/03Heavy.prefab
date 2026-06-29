@@ -447,6 +447,9 @@ MonoBehaviour:
   description: Incredible armor and a strong cannon, but also very slow.
   tier: 3
   type: 2
+  display_firepower: 56
+  display_armor: 100
+  display_mobility: 4
 --- !u!54 &6840426596424066592
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -503,7 +506,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 0
-  view: {fileID: 0}
+  view: {fileID: 1501666651796844116}
 --- !u!82 &5698373687118736560
 AudioSource:
   m_ObjectHideFlags: 0
@@ -5078,7 +5081,7 @@ GameObject:
   - component: {fileID: 4187177353737487974}
   - component: {fileID: 811216961875175900}
   m_Layer: 0
-  m_Name: rear mid armor
+  m_Name: rear mid panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5093,8 +5096,8 @@ Transform:
   m_GameObject: {fileID: 3219145376281124676}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.41700006, z: -3.667}
-  m_LocalScale: {x: 3.3, y: 0.17, z: 0.05}
+  m_LocalPosition: {x: 0, y: -0.41499996, z: -3.645}
+  m_LocalScale: {x: 1.3, y: 1.1, z: 0.1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8737501859556139300}
@@ -14434,7 +14437,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: reload_time
-      value: 10
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_vertical

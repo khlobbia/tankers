@@ -6,6 +6,7 @@ using Photon.Pun;
 public class person_script : MonoBehaviour
 {
     public bool friendly;
+    public int type = 0; //0 for normal rndom movement, 1 for going towards cart
     public PhotonView view;
     public Rigidbody rb;
     public hp_script hp;
@@ -15,6 +16,8 @@ public class person_script : MonoBehaviour
 
     void Start()
     {
+        if(friendly && Random.Range(0, 4) > 0) type = 1;
+
         if (!view) view = GetComponent<PhotonView>();
         if (!rb) rb = GetComponent<Rigidbody>();
         if (!hp) hp = GetComponent<hp_script>();
@@ -41,7 +44,6 @@ public class person_script : MonoBehaviour
                 PhotonNetwork.Destroy(gameObject);
             }
         }
-        find_closest();
     }
 
 
@@ -58,6 +60,11 @@ public class person_script : MonoBehaviour
             {
                 following_closest = true;
             }
+            if (type == 1 && Random.Range(0, 10) > 0)
+            {
+                following_closest = false;
+                random_dir = (cart_script.CARTPOS - transform.position + new Vector3(Random.Range(-10, 10f), 0, Random.Range(-10f, 10))).normalized;
+            }
         }
         Invoke("switch_modes", Random.Range(1, 20));
     }
@@ -65,6 +72,8 @@ public class person_script : MonoBehaviour
     private void OnCollisionEnter(Collision other)
     {
         if (other.gameObject.isStatic) return;
+        if (PhotonNetwork.IsConnected && !view.IsMine) return;
+        if(other.transform.GetComponentInParent<cart_script>()) return;
 
         Rigidbody otherRB = other.transform.GetComponentInParent<Rigidbody>();
         if (otherRB && otherRB.mass > rb.mass * 2 && Vector3.Magnitude(otherRB.velocity - rb.velocity) > 0)
@@ -72,6 +81,7 @@ public class person_script : MonoBehaviour
             float damage = 0.5f * otherRB.mass * Mathf.Pow(Vector3.Magnitude(otherRB.velocity - rb.velocity), 2);
             damage /= 10000;
             hp.take_damage((int)damage);
+            if(hp.hp<=0) AAA.ach_infantry++;//if you ran over and killed the infantry, achievement_infantry++ for coin
         }
     }
 
@@ -120,8 +130,21 @@ public class person_script : MonoBehaviour
                     closest_dist = Vector3.Distance(transform.position, targets[i].transform.position);
                 }
             }
+
+
+            //now look for infantry targets
+            person_script[] targets2 = enable_controls.ALL_PEOPLE;
+
+            for(int i = 0; i < targets2.Length; i++)
+            {
+                if (targets2[i] && friendly != targets2[i].friendly && Vector3.Distance(transform.position, targets2[i].transform.position) < closest_dist)
+                {
+                    target = targets2[i].gameObject;
+                    closest_dist = Vector3.Distance(transform.position, targets2[i].transform.position);
+                }
+            }
         }
 
-        Invoke("find_closest", Random.Range(1, 10));
+        Invoke("find_closest", Random.Range(1, 6));
     }
 }

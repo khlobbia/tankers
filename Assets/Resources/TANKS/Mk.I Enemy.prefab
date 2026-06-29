@@ -87,6 +87,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea0deae544dc3b3c79e2d71142869cfc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  viewid: 0
   bot: 1
   turret_views:
   - {fileID: 7628723904691705970}
@@ -268,11 +269,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemy: 1
+  target_infantry: 0
+  prioritize_infantry: 0
   gun: {fileID: 0}
   targeting: {fileID: 0}
+  re_search_time_max: 10
   max_range: 0
   offset_right: 0
   offset_up: 0
+  long_range: 0
 --- !u!1001 &5649857075558651866
 PrefabInstance:
   m_ObjectHideFlags: 0

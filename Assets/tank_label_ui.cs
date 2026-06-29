@@ -41,7 +41,7 @@ public class tank_label_ui : MonoBehaviour
         frame  = 0;
         current_smallest_cam_angle = this;
         if(stats.bot)enemy_current_smallest_cam_angle=this;
-        if(stats.enemy) text_tankname.color = Color.red;
+        if(stats.enemy) text_tankname.color = new Color(0.75f, 0, 0);
         canvas = GetComponent<Canvas>();
     }
 
@@ -71,14 +71,15 @@ public class tank_label_ui : MonoBehaviour
         if(dist < Vector3.SqrMagnitude(stats.transform.position - cam.transform.position - cam.transform.forward*0.1f)
             ||stats.hp_counter.hp>=9000
             ||stats.DRIVER_CTRLS&&stats.DRIVER_CTRLS.activeSelf
-            ||stats.GUNNER_CTRLS&&stats.GUNNER_CTRLS.activeSelf)
+            ||stats.GUNNER_CTRLS&&stats.GUNNER_CTRLS.activeSelf
+            ||AAA.markers_disabled)
             {
             allobjs.SetActive(false);
             return;
         }else{
             allobjs.SetActive(true);
         }
-        Vector2 newpos = cam.WorldToScreenPoint(stats.transform.position + Vector3.up * 2 + Vector3.up * Vector3.Distance(cam.transform.position, stats.transform.position)*0.1f * cam.fieldOfView/60);
+        Vector2 newpos = cam.WorldToScreenPoint(stats.transform.position + Vector3.up * 1 + Vector3.up * Vector3.Distance(cam.transform.position, stats.transform.position)*0.05f * cam.fieldOfView/60);
         //allobjs.transform.position = newpos;
         allobjs.transform.position = Vector3.Lerp(allobjs.transform.position, newpos, Time.deltaTime*25);
         
@@ -90,7 +91,7 @@ public class tank_label_ui : MonoBehaviour
         text_hp.text = ""+stats.hp_counter.hp;
         //slider_hp.value = stats.hp_counter.hp;
         slider_hp.value = Mathf.Lerp(slider_hp.value, stats.hp_counter.hp, Time.deltaTime*3);
-        Color newcol = new Color(1-(stats.hp_counter.hp/stats.max_hp), stats.hp_counter.hp/stats.max_hp, 0, 1);
+        Color newcol = new Color((1-(stats.hp_counter.hp/stats.max_hp))*0.75f, (stats.hp_counter.hp/stats.max_hp)*0.75f, 0, 1);
         fill_hp.color = newcol;
 
         set_all_opacities();

@@ -595,6 +595,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   friendly: 0
+  type: 0
   view: {fileID: 2270186061236794948}
   rb: {fileID: 5897221881176744207}
   hp: {fileID: 6027142918209917832}
@@ -652,6 +653,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hp: 5
   view: {fileID: 2270186061236794948}
+  last_dmg_from: 0
+  tank_last_dmg_from: {fileID: 0}
 --- !u!114 &2286842119275696583
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -664,6 +667,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bc840974502fdec2b485185f0505da4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  max_range: 0
   shot_loc: {fileID: 6910443959149795485}
   bullet: {fileID: 3944200888202058849, guid: 6e145b6ee761d56f3844c91c9159acce, type: 3}
   person: {fileID: 7021425820963411575}

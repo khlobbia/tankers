@@ -6,8 +6,11 @@ using UnityEngine;
 public class bot_gunner : MonoBehaviour
 {
     public bool enemy;
+    public bool target_infantry;
+    public bool prioritize_infantry;//normally, the distance bias when comparing nearby infantry vs tank is 3x, so infantry have to be much nearer to be targeted (this is to prevent tanks/atguns from targeting the infantry that happens to be right next to a tank). However, if this is enabled, the bot will always target the closest enemy no matter what, meaning that if an infantryman is even slightly nearer than a tank, the infantryman will be targeted. 
     [HideInInspector]public gun_script gun;
     public GameObject targeting;
+    public int re_search_time_max = 10; //max interval between searching for a new target. Default 10. Friendly AI turrets should be faster.
     [HideInInspector]public int max_range = 0;
 
     public float offset_right;
@@ -16,7 +19,7 @@ public class bot_gunner : MonoBehaviour
 
     void Start()
     {
-        max_range = 500;
+        max_range = 300; //150 in fog?
         max_range = max_range * max_range;
         gun = GetComponent<gun_script>();
         //enemy = gun.bot;
@@ -31,6 +34,14 @@ public class bot_gunner : MonoBehaviour
         aimat_taget();
         //shoot_target();
         //Debug.DrawRay(gun.shot_loc.transform.position, gun.shot_loc.transform.forward*1000);
+        if (AAA.weather==1 || AAA.weather ==2)
+        {
+            max_range = 125*125;
+        }
+        else
+        {
+            max_range = 300*300;
+        }
     }
     public void find_new_target(){
 
@@ -51,6 +62,21 @@ public class bot_gunner : MonoBehaviour
                         closest_target = enable_controls.FRIENDLY_TANKS[i].gameObject;
                     }
                 }
+                if(target_infantry){
+                    for (int i = 0; i < enable_controls.ALL_PEOPLE.Length; i++)
+                    {
+                        if (enable_controls.ALL_PEOPLE[i] && enable_controls.ALL_PEOPLE[i].friendly)
+                        {
+                            float looking_dist = Vector3.SqrMagnitude(transform.position - enable_controls.ALL_PEOPLE[i].transform.position);
+                            if(!prioritize_infantry) looking_dist *= 3f;
+                            if (looking_dist < closest_dist)
+                            {
+                                closest_dist = looking_dist;
+                                closest_target = enable_controls.ALL_PEOPLE[i].gameObject;
+                            }
+                        }
+                    }
+                }
             }
             else
             {
@@ -63,15 +89,18 @@ public class bot_gunner : MonoBehaviour
                         closest_target = enable_controls.RED_TANKS[i].gameObject;
                     }
                 }
-                for (int i = 0; i < enable_controls.ALL_PEOPLE.Length; i++)
-                {
-                    if (enable_controls.ALL_PEOPLE[i])
+                if(target_infantry){
+                    for (int i = 0; i < enable_controls.ALL_PEOPLE.Length; i++)
                     {
-                        float looking_dist = Vector3.SqrMagnitude(transform.position - enable_controls.ALL_PEOPLE[i].transform.position);
-                        if (looking_dist < closest_dist)
+                        if (enable_controls.ALL_PEOPLE[i] && !enable_controls.ALL_PEOPLE[i].friendly)
                         {
-                            closest_dist = looking_dist;
-                            closest_target = enable_controls.ALL_PEOPLE[i].gameObject;
+                            float looking_dist = Vector3.SqrMagnitude(transform.position - enable_controls.ALL_PEOPLE[i].transform.position);
+                            if(!prioritize_infantry) looking_dist *= 3f;
+                            if (looking_dist < closest_dist)
+                            {
+                                closest_dist = looking_dist;
+                                closest_target = enable_controls.ALL_PEOPLE[i].gameObject;
+                            }
                         }
                     }
                 }
@@ -80,10 +109,10 @@ public class bot_gunner : MonoBehaviour
             if (closest_target) targeting = closest_target.gameObject;
             if (targeting) check_partial_cover();
             long_range = false;
-            if (targeting && closest_dist * closest_dist / max_range * max_range > 0.25f) long_range = true;//"long range" if target distance is at least half of the bot's max range
+            if (targeting && closest_dist / max_range > 0.25f) long_range = true;//"long range" if target distance is at least half of the bot's max range
         }
 
-        Invoke("find_new_target", Random.Range(5, 10));
+        Invoke("find_new_target", Random.Range(re_search_time_max/2, re_search_time_max));
     }
 
     public void aimat_taget(){
@@ -94,8 +123,8 @@ public class bot_gunner : MonoBehaviour
         //Vector3 vertical_diff = Vector3.up * (targeting.transform.position.y - gun.transform.position.y)/20; //vertical diff because when the target is higher than the shooter, the shooter ends up shooting terrain (because the shot is a straight line to the target's center), so a slight offset when shooting up/down
         if (long_range)
         {
-            offset_right += Random.Range(-3, 3f);
-            offset_up += Random.Range(-2, 2f);
+            //offset_right += Random.Range(-3, 3f);
+            //offset_up += Random.Range(-2, 2f);
         }
         gun.AIM_AT = targeting.transform.position + (offset_right*gun.shot_loc.transform.right)+(offset_up*gun.shot_loc.transform.up);
         //print(""+offset_right+" "+offset_up);

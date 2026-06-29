@@ -10,6 +10,10 @@ public class hp_script : MonoBehaviour
 
     private tank_label_ui label_ui;
     private tank_info_ui info_ui;
+
+    [HideInInspector]public int last_dmg_from;
+    [HideInInspector]public GameObject tank_last_dmg_from;//if not connected to multiplayer just keep track of the gameobject of who shot directly.
+
     private void Awake() {
         if(!view)view = GetComponent<PhotonView>();
         label_ui = GetComponentInChildren<tank_label_ui>();
@@ -18,7 +22,8 @@ public class hp_script : MonoBehaviour
 
 
 
-    [PunRPC]public void take_damage(int dmg){
+    [PunRPC]public void take_damage(int dmg, int viewid){
+        if(hp>0 && hp < 9000)last_dmg_from = viewid;
         hp -= dmg;
         if(label_ui) label_ui.hath_taken_damage(dmg);
         if(GetComponent<tank_stats>()){
@@ -31,6 +36,10 @@ public class hp_script : MonoBehaviour
                     if(info_ui) info_ui.hath_taken_damage(dmg);
                 }
         }
+    }
+    [PunRPC]public void take_damage(int dmg)
+    {
+        take_damage(dmg, -1);
     }
 
     [PunRPC]public void spawn_bullet_hole(string collider_name, Vector3 local_pos, Vector3 forward, float size){
@@ -64,5 +73,12 @@ public class hp_script : MonoBehaviour
         }
 
         return null;
+    }
+
+
+    //gotta keep track of who this tank got shot by, so that the killcam can swoop to the killer. In offline mode, instead of using photonview's id to pass an int and find who it was, it directly sends the gameobject.
+    public void offline_dmg_from(GameObject from)
+    {
+        if(hp>0 && hp < 9000)tank_last_dmg_from = from;
     }
 }

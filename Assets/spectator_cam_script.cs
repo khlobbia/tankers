@@ -8,9 +8,11 @@ public class spectator_cam_script : MonoBehaviour
     [HideInInspector]public float angleInDegrees;
     [HideInInspector]public float updown;
     [HideInInspector]public GameObject spectating_tank;
+    public enable_controls enblctrls;
 
     private void OnEnable() {
         spectating_tank = null;
+        if(!enblctrls) enblctrls = GameObject.Find("enable contorls").GetComponent<enable_controls>();
     }
 
     // Update is called once per frame
@@ -39,7 +41,24 @@ public class spectator_cam_script : MonoBehaviour
             angleInDegrees = 0;
             updown = 0;
             transform.rotation = Quaternion.Euler(0, 0, 0);
-            transform.position = new Vector3(0, 11.77f, -26.8f);
+
+            Vector3 topos = Vector3.zero;
+            switch (enblctrls.spawn)
+            {
+                case 0:
+                    topos = new Vector3(0, 11.77f, -26.8f);
+                    break;
+                case 1:
+                    topos = new Vector3(-175, 25f, 220f);
+                    break;
+                case 2:
+                    topos = new Vector3(325, 65f, 300f);
+                    break;
+                case 3:
+                    topos = new Vector3(25, 35f, -150);
+                    break;
+            }
+            transform.position = Vector3.Lerp(transform.position, topos, Time.deltaTime * 5);
         }else{
 
 

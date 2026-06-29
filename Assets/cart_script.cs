@@ -13,6 +13,9 @@ public class cart_script : MonoBehaviour, IPunObservable
     public GameObject WIN;
 
     [HideInInspector] public bool destroyed;
+
+    public static Vector3 CARTPOS = Vector3.zero;
+
     void Start()
     {
         if (PhotonNetwork.IsConnected && PhotonNetwork.CurrentRoom.Name == "sandbox")
@@ -43,12 +46,13 @@ public class cart_script : MonoBehaviour, IPunObservable
     // Update is called once per frame
     void Update()
     {
+        CARTPOS = transform.position;
 
         if (touching && (PhotonNetwork.IsMasterClient || !PhotonNetwork.IsConnected) && progress < rail.positionCount)
         {
             transform.LookAt(rail.GetPosition(progress));
             transform.forward = new Vector3(transform.forward.x, 0, transform.forward.z);
-            transform.position += transform.forward * Time.deltaTime * 3 * 1;
+            transform.position += transform.forward * Time.deltaTime * 2.35f * 1; //at *3 speed, it takes about 4-5 mins to solo the cart
 
             Vector3 railpos = rail.GetPosition(progress); railpos.y = 0;
             Vector3 cartpos = transform.position; cartpos.y = 0;
@@ -56,7 +60,7 @@ public class cart_script : MonoBehaviour, IPunObservable
 
         }
 
-        if (progress >= rail.positionCount && (view.IsMine || !PhotonNetwork.IsConnected) && !destroyed) { win(); }
+        if (progress >= rail.positionCount && !destroyed) { win(); }
         //if (progress >= 2 && (view.IsMine || !PhotonNetwork.IsConnected) && !destroyed) { win(); }
     }
     private void OnTriggerStay(Collider other)
@@ -102,9 +106,18 @@ public class cart_script : MonoBehaviour, IPunObservable
 
     public void win()
     {
+        if(destroyed)return;
+        
         WIN.SetActive(true);
 
         destroyed = true;
-        PhotonNetwork.Destroy(view);
+        Invoke("delet",1); //not deleting immediately in case other clients are lagging and don't update the position of cart to win
+    }
+    public void delet()
+    {
+        if (view.IsMine)
+        {
+            PhotonNetwork.Destroy(view);
+        }
     }
 }

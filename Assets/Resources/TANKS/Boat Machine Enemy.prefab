@@ -4738,6 +4738,7 @@ MonoBehaviour:
   DRIVER_USERNAME: 
   bot: 1
   enemy: 1
+  nest: 0
   view: {fileID: 4506191965026162204}
   maxhp: 0
   max_hp: 135
@@ -4756,7 +4757,16 @@ MonoBehaviour:
   explosion: {fileID: 5893744613375625185, guid: 3ce1df299034d70ea8e5d5c66d409589, type: 3}
   rb: {fileID: 0}
   isDestroyed: 0
+  killcams: 0
   refreshed_after_death: 0
+  description: 
+  tier: 0
+  type: 0
+  display_firepower: 0
+  display_armor: 0
+  display_mobility: 0
+  ram_queue: []
+  ram_queue_dmg: 
 --- !u!114 &4506191965026162204
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4837,6 +4847,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hp: 0
   view: {fileID: 0}
+  last_dmg_from: 0
+  tank_last_dmg_from: {fileID: 0}
 --- !u!82 &532849291442071691
 AudioSource:
   m_ObjectHideFlags: 0
@@ -8416,11 +8428,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemy: 1
+  target_infantry: 1
+  prioritize_infantry: 1
   gun: {fileID: 0}
   targeting: {fileID: 0}
+  re_search_time_max: 10
   max_range: 0
   offset_right: 0
   offset_up: 0
+  long_range: 0
 --- !u!114 &8382833174967898930 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}

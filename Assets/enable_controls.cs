@@ -11,6 +11,7 @@ public class enable_controls : MonoBehaviourPunCallbacks
     public static tank_stats[] ALL_TANKS;
     public static List<tank_stats> RED_TANKS;
     public static List<tank_stats> FRIENDLY_TANKS;
+    public static List<tank_stats> RED_NESTS;
     public static person_script[] ALL_PEOPLE;
 
     public GameObject main_tank;//tank to control
@@ -28,14 +29,19 @@ public class enable_controls : MonoBehaviourPunCallbacks
 
 
     [HideInInspector]public GameObject[] all_buttons;
+    [HideInInspector] public List<GameObject> all_spawners;
+    public bool showing_spawners;
     public GameObject list_button_template;
+    public GameObject spawner_template;
     public GameObject SELECTION_BUTTONS;
     public GameObject join_text;
+    public float next_refresh_in;
 
     public GameObject SOUND_OBJ;
     [HideInInspector] public PhotonView view;
 
     public Button[] control_buttons;
+    public GameObject key1;
     public float timer;
     ColorBlock default_block;
 
@@ -45,6 +51,9 @@ public class enable_controls : MonoBehaviourPunCallbacks
     [HideInInspector]public float hide_killfeed_timer;
 
     public string[] tank_names;
+
+    public int spawn=0;
+    public chat_script chatter;
 
 
 
@@ -71,11 +80,20 @@ public class enable_controls : MonoBehaviourPunCallbacks
 
         RED_TANKS = new List<tank_stats>();
         FRIENDLY_TANKS = new List<tank_stats>();
+        RED_NESTS = new List<tank_stats>();
         for (int i = 0; i < ALL_TANKS.Length; i++)
         {
             if (ALL_TANKS[i].enemy)
             {
-                RED_TANKS.Add(ALL_TANKS[i]);
+                if (ALL_TANKS[i].nest)
+                {
+                    RED_NESTS.Add(ALL_TANKS[i]);
+                }
+                else
+                {
+                    RED_TANKS.Add(ALL_TANKS[i]);
+                }
+
             }
             else
             {
@@ -99,6 +117,7 @@ public class enable_controls : MonoBehaviourPunCallbacks
         static_view = view;
         default_block = control_buttons[0].colors;
         default_block.normalColor = Color.white;
+        showing_spawners = false;
         update_tank_list();
 
         /*DRIVER_CTRLS = stats.DRIVER_CTRLS;
@@ -143,6 +162,7 @@ public class enable_controls : MonoBehaviourPunCallbacks
         spectator.SetActive(true);
         inTank = false;
         SELECTION_BUTTONS.SetActive(true);
+        key1.SetActive(true);
         update_tank_list();
 
         if(DRIVER_CTRLS){
@@ -161,7 +181,15 @@ public class enable_controls : MonoBehaviourPunCallbacks
 
     void Update()
     {
-        join_text.GetComponent<Text>().text = PhotonNetwork.CloudRegion + " - room: "+PhotonNetwork.CurrentRoom.Name;
+        next_refresh_in -= Time.deltaTime;
+        if (next_refresh_in <= 0)
+        {
+            next_refresh_in = 10;
+            update_tank_list();
+        }
+
+
+        //if (PhotonNetwork.IsConnected) join_text.GetComponent<Text>().text = PhotonNetwork.CloudRegion + " - room: " + PhotonNetwork.CurrentRoom.Name;
         if (AAA.GAMEOVER)
         {
             spectator.SetActive(true);
@@ -169,50 +197,122 @@ public class enable_controls : MonoBehaviourPunCallbacks
 
         if (Camera.main) Camera.main.useOcclusionCulling = false;
         hide_killfeed_timer -= Time.deltaTime;
-        if(hide_killfeed_timer<=0) killfeed_local.text = "";
+        if (hide_killfeed_timer <= 0) killfeed_local.text = "";
 
-        if(inTank && !main_tank) exit_controls();
+        if (inTank && !main_tank) exit_controls();
 
-        if(Input.GetKeyDown(KeyCode.Alpha0) && !settings_script.settings_active)
+        try_join_seat();
+
+        anim_control_buttons();
+
+        if (stats && stats.hp_counter.hp < 9000)
+        {
+            control_buttons[0].gameObject.SetActive(true);
+            control_buttons[1].gameObject.SetActive(true);
+
+            if (stats.crew_actor_nr[0] == -1) { control_buttons[1].interactable = true; } else { control_buttons[1].interactable = false; }
+
+            if (stats.max_crew >= 2)
+            {
+                control_buttons[2].gameObject.SetActive(true);
+                if (stats.crew_actor_nr[1] == -1) { control_buttons[2].interactable = true; } else { control_buttons[2].interactable = false; }
+            }
+            else
+            {
+                control_buttons[2].gameObject.SetActive(false);
+            }
+        }
+        else
+        {
+            foreach (Button control_button in control_buttons) control_button.gameObject.SetActive(false);
+        }
+
+        
+    }
+    public void try_join_seat()
+    {
+        if(settings_script.settings_active || chatter.chatting) return;
+
+        if (Input.GetKeyDown(KeyCode.Alpha0))
+        {
+            try_join_seat(0);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha1))
+        {
+            try_join_seat(1);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha2) && stats.max_crew >= 2)
+        {
+            try_join_seat(2);
+        }
+        if (Input.GetKeyDown(KeyCode.P))
+        {
+            try_join_seat(3);
+        }
+    }
+    public void try_join_seat(int which)//when pressing button
+    {
+        if(settings_script.settings_active) return;
+
+        if (which==0)
         {
             exit_controls();
             update_tank_list();
         }
-        if(Input.GetKeyDown(KeyCode.Alpha1) && !settings_script.settings_active)
+        if (which==1)
         {
+            if (stats.crew_actor_nr[0] != -1)
+            {
+                GetComponent<chat_script>().write_to_chat("[System] This seat is taken!");
+            }
 
-            if(stats.crew_actor_nr[0]!=-1 || stats.hp_counter.hp>9000) return;
+            if (stats.crew_actor_nr[0] != -1 || stats.hp_counter.hp > 9000) return;
 
             take_control(stats, DRIVER_CTRLS, 0);
             stats.view.RPC("update_driver_username", RpcTarget.AllBuffered, AAA.username);
         }
-        if(Input.GetKeyDown(KeyCode.Alpha2) && stats.max_crew>=2 && !settings_script.settings_active)
+        if (which==2 && stats.max_crew >= 2)
         {
+            if (stats.crew_actor_nr[1] != -1)
+            {
+                GetComponent<chat_script>().write_to_chat("[System] This seat is taken!");
+            }
 
-            if(stats.crew_actor_nr[1]!=-1|| stats.hp_counter.hp>9000) return;
+            if (stats.crew_actor_nr[1] != -1 || stats.hp_counter.hp > 9000) return;
 
             take_control(stats, GUNNER_CTRLS, 1);
         }
-
-        anim_control_buttons();
-
-        if(stats && stats.hp_counter.hp<9000){
-            control_buttons[0].gameObject.SetActive(true);
-            control_buttons[1].gameObject.SetActive(true);
-
-            if(stats.crew_actor_nr[0]==-1) {control_buttons[1].interactable=true;} else{ control_buttons[1].interactable=false;}
-
-            if(stats.max_crew>=2){
-                control_buttons[2].gameObject.SetActive(true);
-                if(stats.crew_actor_nr[1]==-1) {control_buttons[2].interactable=true;} else{ control_buttons[2].interactable=false;}
-            } else{
-                control_buttons[2].gameObject.SetActive(false);
-            }
-        }else
+        if(which == 3 && AAA.planes > 0)
         {
-            foreach(Button control_button in control_buttons) control_button.gameObject.SetActive(false);
+            AAA.planes--;
+            AAA.write_data();
+            int planetype = Random.Range(0, 3);
+            string planename = "plane";
+            switch (planetype)
+            {
+                case 1:
+                    planename = "bomber";
+                    break;
+                case 2:
+                    planename = "attacker";
+                    break;
+            }
+
+            GameObject newplane;
+            if (PhotonNetwork.IsConnected)
+            {
+                newplane = PhotonNetwork.Instantiate("PLANES/"+planename, new Vector3(0, Random.Range(100,150), -300), Quaternion.Euler(0, 0, 0));
+            }
+            else
+            {
+                newplane = Instantiate(Resources.Load<GameObject>("PLANES/"+planename), new Vector3(0, 125, -300), Quaternion.Euler(0, 0, 0));
+            }
+            tank_stats planestats = newplane.GetComponent<tank_stats>();
+            set_new_tank(planestats);
+            take_control(stats, DRIVER_CTRLS, 0);
         }
     }
+
     public void take_control(tank_stats current_stats, GameObject controls_to_enable, int seatnr){
         if (AAA.GAMEOVER) return;
         exit_controls();
@@ -223,7 +323,9 @@ public class enable_controls : MonoBehaviourPunCallbacks
         spectator.SetActive(false);
         inTank = true;
         SELECTION_BUTTONS.SetActive(false);
+        key1.SetActive(false);
         delete_all_buttons();
+        delete_all_spawners();
         play_anim();
     }
 
@@ -283,6 +385,7 @@ public class enable_controls : MonoBehaviourPunCallbacks
         REFRESH_TANKLIST();
         if(!inTank)
         {
+            next_refresh_in = 0;
             delete_all_buttons();
             join_text.SetActive(false);
 
@@ -296,9 +399,10 @@ public class enable_controls : MonoBehaviourPunCallbacks
                 } else{
                     join_text.SetActive(true);
                     GameObject new_button = Instantiate(list_button_template, GetComponentInChildren<Canvas>().transform);
-                    new_button.GetComponent<RectTransform>().anchoredPosition = new Vector3(360, ypos_button);
+                    new_button.GetComponent<RectTransform>().anchoredPosition = new Vector3(-50, ypos_button);
                     new_button.GetComponent<tank_select_button>().assigned_tank = ALL_TANKS[i];
                     new_button.GetComponent<tank_select_button>().controls = this;
+                    new_button.GetComponent<tank_select_button>().isSpawner = false;
                     new_button.GetComponentInChildren<Text>().text = ALL_TANKS[i].TANK_NAME;
 
                     /*new_button.GetComponentInChildren<Text>().text += " (";
@@ -319,11 +423,11 @@ public class enable_controls : MonoBehaviourPunCallbacks
 
         if (inTank)
         {
-            Invoke("update_tank_list", 10);
+            next_refresh_in = 10;
         }
         else
         {
-            Invoke("update_tank_list", 1);
+            next_refresh_in = 1;
         }
         
     }
@@ -334,17 +438,89 @@ public class enable_controls : MonoBehaviourPunCallbacks
 
 
 
-    public void spawn_new_tank(){
-        Vector3 spawpos = new Vector3(Random.Range(-100, 100), 10, 0);
+    public void show_spawners()
+    {
+        showing_spawners = !showing_spawners;
+        delete_all_spawners();
+        if (showing_spawners)
+        {
+            int ypos_button=-150;
+            for (int i = AAA.owned_tanks.Count-1; i >=0; i--)
+            {
+                GameObject new_button = Instantiate(spawner_template, GetComponentInChildren<Canvas>().transform);
+                new_button.GetComponent<RectTransform>().anchoredPosition = new Vector3(360, ypos_button);
+                new_button.GetComponent<tank_select_button>().assigned_tank_name = AAA.owned_tanks[i];
+                new_button.GetComponent<tank_select_button>().controls = this;
+                new_button.GetComponent<tank_select_button>().isSpawner = true;
+                new_button.GetComponentInChildren<Text>().text = AAA.owned_tanks[i];
 
-        if(PhotonNetwork.IsConnected){
-            GameObject newtank = PhotonNetwork.Instantiate("TANKS/Mk.Light", spawpos, Quaternion.Euler(0, 0, 0));
-            set_new_tank(newtank.GetComponent<tank_stats>());
-        } else{
-            GameObject newtank = Instantiate(Resources.Load<GameObject>("TANKS/Mk.Light"), spawpos, Quaternion.Euler(0, 0, 0));
-            set_new_tank(newtank.GetComponent<tank_stats>());
+                all_spawners.Add(new_button);
+
+                ypos_button -= 50;
+            }
+        }
+    }
+    public void delete_all_spawners()
+    {
+        if (all_spawners == null) return;
+        for (int i = 0; i < all_spawners.Count; i++) Destroy(all_spawners[i]);
+        all_spawners = new List<GameObject>();
+    }
+    public void spawn_new_tank(string tank_name)
+    {
+        show_spawners();
+        //int point = pick_point();
+        Vector3 spawpos = Vector3.zero;
+
+        switch (spawn)
+        {
+            case 0://default
+                spawpos = new Vector3(Random.Range(15, 45), 10, -12);
+                break;
+            case 1: //hill houses
+                spawpos = new Vector3(-200, 25, 280);
+                spawpos += new Vector3(Random.Range(-35f, 35f), 0, Random.Range(-35f, 35f));
+                break;
+            case 2: //mountain
+                spawpos = new Vector3(330, 60, 390);
+                spawpos += new Vector3(Random.Range(-35f, 35f), 0, Random.Range(-35f, 35f));
+                break;
+            case 3://sniper fort
+                spawpos = new Vector3(20, 5, -100);
+                spawpos += new Vector3(Random.Range(0, 10f), 0, Random.Range(-0, 0));
+                break;
         }
         
+
+        if (PhotonNetwork.IsConnected)
+        {
+            GameObject newtank = PhotonNetwork.Instantiate("TANKS/" + tank_name, spawpos, Quaternion.Euler(0, 0, 0));
+            set_new_tank(newtank.GetComponent<tank_stats>());
+        }
+        else
+        {
+            GameObject newtank = Instantiate(Resources.Load<GameObject>("TANKS/" + tank_name), spawpos, Quaternion.Euler(0, 0, 0));
+            set_new_tank(newtank.GetComponent<tank_stats>());
+        }
+
+    }
+    public int pick_point()
+    {
+        //pick random spawn. Can only spawn at default base for first 3 minutes of game (if not playing sandbox). 
+        int point = Random.Range(0, 4);
+        if(timeR.STATIC_TIME > 600-180)
+        {
+            point = 0;
+        }
+        if(PhotonNetwork.IsConnected && PhotonNetwork.CurrentRoom.Name == "sandbox")
+        {
+            point = Random.Range(0, 4);
+        }
+        return point;
+    }
+    public void pick_new_spawnpoint(int newpt)
+    {
+        spawn = newpt;
     }
     public void spawn_random()
     {
@@ -353,12 +529,12 @@ public class enable_controls : MonoBehaviourPunCallbacks
 
         if (PhotonNetwork.IsConnected)
         {
-            GameObject newtank = PhotonNetwork.Instantiate("TANKS/"+to_name, spawpos, Quaternion.Euler(0, 0, 0));
+            GameObject newtank = PhotonNetwork.Instantiate("TANKS/" + to_name, spawpos, Quaternion.Euler(0, 0, 0));
             set_new_tank(newtank.GetComponent<tank_stats>());
         }
         else
         {
-            GameObject newtank = Instantiate(Resources.Load<GameObject>("TANKS/"+to_name), spawpos, Quaternion.Euler(0, 0, 0));
+            GameObject newtank = Instantiate(Resources.Load<GameObject>("TANKS/" + to_name), spawpos, Quaternion.Euler(0, 0, 0));
             set_new_tank(newtank.GetComponent<tank_stats>());
         }
     }
@@ -392,13 +568,13 @@ public class enable_controls : MonoBehaviourPunCallbacks
                 block.normalColor = new Color(col_mult, col_mult, col_mult, 1);
                 looking.colors = block;
 
-                float size = Mathf.Sin(timer * 5) * 0.1f + 0.75f;
+                float size = Mathf.Sin(timer * 5) * 0.05f + 0.375f;
                 looking.transform.localScale = Vector3.one * size;
             }
             else
             {
                 looking.colors = default_block;
-                looking.transform.localScale = Vector3.one * 0.75f;
+                looking.transform.localScale = Vector3.one * 0.375f;
             }
         }
     }

@@ -50,6 +50,8 @@ MonoBehaviour:
   - add_dmg
   - add_score
   - write_to_chat
+  - hi
+  - to_weather
   DisableAutoOpenWizard: 1
   ShowSettings: 0
   DevRegionSetOnce: 1

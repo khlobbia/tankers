@@ -6823,6 +6823,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea0deae544dc3b3c79e2d71142869cfc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  viewid: 0
   bot: 1
   turret_views:
   - {fileID: 2377814281480099061}
@@ -6832,8 +6833,8 @@ MonoBehaviour:
   pen: 15
   shots_per_burst: 20
   pellet_cooldown: 0.1
-  reload_time: 2.5
-  inaccuracy: 0.3
+  reload_time: 3
+  inaccuracy: 0.5
   max_inaccuracy: 1.5
   aim_time: 1
   bullet_size: 0.05
@@ -6982,8 +6983,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemy: 0
+  target_infantry: 1
+  prioritize_infantry: 1
   gun: {fileID: 0}
   targeting: {fileID: 0}
+  re_search_time_max: 3
   max_range: 0
   offset_right: 0
   offset_up: 0
@@ -7861,12 +7865,13 @@ MonoBehaviour:
   DRIVER_USERNAME: 
   bot: 0
   enemy: 0
+  nest: 0
   view: {fileID: 1711620664973949258}
   maxhp: 0
   max_hp: 85
   hp_counter: {fileID: 189363308215695139}
   max_speed: 7
-  acc: 2
+  acc: 1.5
   traverse_speed: 15
   max_crew: 1
   custom_cam_distance: 12
@@ -7879,10 +7884,16 @@ MonoBehaviour:
   explosion: {fileID: 5893744613375625185, guid: 3ce1df299034d70ea8e5d5c66d409589, type: 3}
   rb: {fileID: 0}
   isDestroyed: 0
+  killcams: 0
   refreshed_after_death: 0
   description: Just let it happen...
   tier: -1
   type: 3
+  display_firepower: 60
+  display_armor: 60
+  display_mobility: 3
+  ram_queue: []
+  ram_queue_dmg: 
 --- !u!114 &1711620664973949258
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7963,6 +7974,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hp: 0
   view: {fileID: 1711620664973949258}
+  last_dmg_from: 0
+  tank_last_dmg_from: {fileID: 0}
 --- !u!82 &7871974185394630962
 AudioSource:
   m_ObjectHideFlags: 0

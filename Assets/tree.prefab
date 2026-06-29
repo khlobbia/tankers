@@ -364,6 +364,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7441753897379614975}
   - component: {fileID: 8040139559901015469}
+  - component: {fileID: 517786843299388343}
   m_Layer: 0
   m_Name: tree
   m_TagString: Untagged
@@ -423,6 +424,18 @@ LODGroup:
     renderers:
     - renderer: {fileID: 4731195195887893621}
   m_Enabled: 1
+--- !u!114 &517786843299388343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5696763097812627579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d6fd533e4a1282ba8499aa53e93c459, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &8559647967065746144
 GameObject:
   m_ObjectHideFlags: 0

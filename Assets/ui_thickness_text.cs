@@ -10,11 +10,13 @@ public class ui_thickness_text : MonoBehaviour
     public GameObject aim_obj;
     public gun_script gun;
     [HideInInspector] public float pen;
+    public Image gradient_img;
 
 
     private void OnEnable() {
         text.text = "";
         text.color = Color.red;
+        gradient_img.enabled = false;
     }
     private void Awake() {
         InvokeRepeating("check_thickness", 0.1f, 0.1f);
@@ -26,6 +28,7 @@ public class ui_thickness_text : MonoBehaviour
 
         if(!ACTIVE_OBJ.activeSelf) return;
 
+        if(gradient_img)gradient_img.enabled = true;
         RaycastHit hit;
         bool didHit = Physics.Raycast(aim_obj.transform.position, aim_obj.transform.forward, out hit, 10000);
 
@@ -53,11 +56,13 @@ public class ui_thickness_text : MonoBehaviour
                 //text.text = "--";
                 text.text = "";
                 text.color = Color.gray;
+                gradient_img.enabled = false;
             }
             
         } else{
             //hit nothing
             text.text = "";
+            gradient_img.enabled = false;
         }
     }
 }

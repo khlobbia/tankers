@@ -4737,6 +4737,7 @@ MonoBehaviour:
   DRIVER_USERNAME: 
   bot: 0
   enemy: 0
+  nest: 0
   view: {fileID: 4506191965026162204}
   maxhp: 0
   max_hp: 135
@@ -4755,10 +4756,16 @@ MonoBehaviour:
   explosion: {fileID: 5893744613375625185, guid: 3ce1df299034d70ea8e5d5c66d409589, type: 3}
   rb: {fileID: 0}
   isDestroyed: 0
+  killcams: 0
   refreshed_after_death: 0
   description: Lots of HP and a fast machine gun to take out infantry.
   tier: 2
   type: 4
+  display_firepower: 2
+  display_armor: 33
+  display_mobility: 4
+  ram_queue: []
+  ram_queue_dmg: 
 --- !u!114 &4506191965026162204
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4838,7 +4845,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 0
-  view: {fileID: 0}
+  view: {fileID: 4506191965026162204}
+  last_dmg_from: 0
+  tank_last_dmg_from: {fileID: 0}
 --- !u!82 &532849291442071691
 AudioSource:
   m_ObjectHideFlags: 0

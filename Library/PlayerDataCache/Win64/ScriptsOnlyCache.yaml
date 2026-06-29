@@ -28,21 +28,29 @@ ScriptsOnlyBuild:
     - waypoint_contact
     Assembly-CSharp.dll:
     - AAA
+    - ACHIEVEMENTS
     - HIT_MARKER
     - MESSAGES
     - TAKING_DAMAGE
     - WIN
     - WorldSpaceOverlayUI
+    - achievement_slider
+    - achievements_sliders_animation
     - armor
+    - back2home
     - bang_script
     - bot_driver
     - bot_gunner
     - bullet_script
+    - buy_tank_animation
     - cart_script
     - chat_script
+    - christmas_tree
+    - coin_canvas_Script
     - coin_giver
     - credits_script
     - crosshair_ui
+    - date_tracker
     - enable_controls
     - end_card_ui
     - enemy_spawner
@@ -50,13 +58,18 @@ ScriptsOnlyBuild:
     - gun_script
     - hp_script
     - join_room
+    - lifetime_stats
     - mainmen_cam
     - mainmen_turret
     - marker_script
     - minimap_script
     - music_script
+    - objective_complete
+    - objectives_menu
     - person_gun
     - person_script
+    - potion_timer_script
+    - potions_script
     - reload_bars_script
     - reload_text_script
     - settings_script
@@ -68,11 +81,17 @@ ScriptsOnlyBuild:
     - tank_engine_sound
     - tank_info_ui
     - tank_label_ui
+    - tank_markers
     - tank_orientation_ui
     - tank_select_button
     - tank_stats
+    - techtree_button_script
+    - techtree_buy_script
+    - techtree_selection_script
+    - techtree_spawn_tanks
+    - techtree_stats_script
     - teleporter
-    - timer
+    - timeR
     - ui_hp_box_fill_script
     - ui_thickness_text
     - waypoint_contact
@@ -105,10 +124,8 @@ ScriptsOnlyBuild:
     UnityEditor.Graphs.dll:
     - UnityEditor.Graphs.AnimationBlendTree.Graph
     - UnityEditor.Graphs.AnimationBlendTree.GraphGUI
-    - UnityEditor.Graphs.AnimationStateMachine.AnyStateNode
     - UnityEditor.Graphs.AnimationStateMachine.Graph
     - UnityEditor.Graphs.AnimationStateMachine.GraphGUI
-    - UnityEditor.Graphs.AnimationStateMachine.StateNode
     - UnityEditor.Graphs.AnimatorControllerTool
     UnityEditor.TestRunner.dll:
     - UnityEditor.TestTools.TestRunner.Api.CallbacksHolder
@@ -177,7 +194,7 @@ ScriptsOnlyBuild:
     methodName: esc_pressed
   - assembly: Assembly-CSharp
     fullTypeName: game_starter
-    methodName: go_my_tanks
+    methodName: go_potions
   - assembly: Assembly-CSharp
     fullTypeName: game_starter
     methodName: offline
@@ -187,6 +204,9 @@ ScriptsOnlyBuild:
   - assembly: Assembly-CSharp
     fullTypeName: game_starter
     methodName: go_shop
+  - assembly: UnityEngine.CoreModule
+    fullTypeName: UnityEngine.GameObject
+    methodName: SetActive
   - assembly: Assembly-CSharp
     fullTypeName: game_starter
     methodName: sandbox
@@ -199,6 +219,9 @@ ScriptsOnlyBuild:
   - assembly: Assembly-CSharp
     fullTypeName: game_starter
     methodName: quit
+  - assembly: Assembly-CSharp
+    fullTypeName: credits_script
+    methodName: back
   - assembly: Assembly-CSharp
     fullTypeName: credits_script
     methodName: back
@@ -224,17 +247,56 @@ ScriptsOnlyBuild:
     fullTypeName: tank_select_button
     methodName: clicked
   - assembly: Assembly-CSharp
+    fullTypeName: tank_select_button
+    methodName: clicked
+  - assembly: Assembly-CSharp
     fullTypeName: enable_controls
-    methodName: spawn_new_tank
+    methodName: show_spawners
+  - assembly: Assembly-CSharp
+    fullTypeName: enable_controls
+    methodName: try_join_seat
+  - assembly: Assembly-CSharp
+    fullTypeName: objectives_menu
+    methodName: openclose_menu
   - assembly: Assembly-CSharp
     fullTypeName: end_card_ui
     methodName: return_to_main_menu
   - assembly: Assembly-CSharp
     fullTypeName: end_card_ui
     methodName: return_to_main_menu
+  - assembly: Assembly-CSharp
+    fullTypeName: enable_controls
+    methodName: try_join_seat
   - assembly: Assembly-CSharp
     fullTypeName: enable_controls
     methodName: spawn_random
+  - assembly: Assembly-CSharp
+    fullTypeName: enable_controls
+    methodName: try_join_seat
+  - assembly: Assembly-CSharp
+    fullTypeName: techtree_buy_script
+    methodName: try_buy_tank
+  - assembly: Assembly-CSharp
+    fullTypeName: techtree_selection_script
+    methodName: back
+  - assembly: Assembly-CSharp
+    fullTypeName: potions_script
+    methodName: try_buy_potion
+  - assembly: Assembly-CSharp
+    fullTypeName: potions_script
+    methodName: try_buy_potion
+  - assembly: Assembly-CSharp
+    fullTypeName: potions_script
+    methodName: try_buy_potion
+  - assembly: Assembly-CSharp
+    fullTypeName: potions_script
+    methodName: try_buy_potion
+  - assembly: Assembly-CSharp
+    fullTypeName: back2home
+    methodName: go_back
+  - assembly: Assembly-CSharp
+    fullTypeName: achievements_sliders_animation
+    methodName: exit
   sceneClasses:
     Assets/Scenes/SampleScene.unity:
     - Class: 1
@@ -282,119 +344,131 @@ ScriptsOnlyBuild:
     - Class: 111
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 16646}
+      Script: {instanceID: 16652}
     - Class: 114
-      Script: {instanceID: 16648}
+      Script: {instanceID: 16654}
     - Class: 114
-      Script: {instanceID: 16650}
+      Script: {instanceID: 16656}
     - Class: 114
-      Script: {instanceID: 16702}
+      Script: {instanceID: 16708}
     - Class: 114
-      Script: {instanceID: 16902}
+      Script: {instanceID: 16908}
     - Class: 114
-      Script: {instanceID: 16924}
+      Script: {instanceID: 16930}
     - Class: 114
-      Script: {instanceID: 17080}
+      Script: {instanceID: 16992}
     - Class: 114
-      Script: {instanceID: 17118}
+      Script: {instanceID: 17088}
     - Class: 114
-      Script: {instanceID: 17352}
+      Script: {instanceID: 17126}
     - Class: 114
-      Script: {instanceID: 17740}
+      Script: {instanceID: 17232}
     - Class: 114
-      Script: {instanceID: 17780}
+      Script: {instanceID: 17362}
+    - Class: 114
+      Script: {instanceID: 17752}
     - Class: 114
       Script: {instanceID: 17792}
     - Class: 114
+      Script: {instanceID: 17804}
+    - Class: 114
       Script: {instanceID: 18006}
     - Class: 114
-      Script: {instanceID: 18058}
+      Script: {instanceID: 18022}
     - Class: 114
-      Script: {instanceID: 18228}
+      Script: {instanceID: 18076}
     - Class: 114
-      Script: {instanceID: 18312}
+      Script: {instanceID: 18246}
     - Class: 114
-      Script: {instanceID: 18444}
+      Script: {instanceID: 18330}
     - Class: 114
-      Script: {instanceID: 18500}
+      Script: {instanceID: 18462}
     - Class: 114
-      Script: {instanceID: 18674}
+      Script: {instanceID: 18520}
     - Class: 114
-      Script: {instanceID: 18726}
+      Script: {instanceID: 18694}
     - Class: 114
-      Script: {instanceID: 19068}
+      Script: {instanceID: 18746}
     - Class: 114
-      Script: {instanceID: 19148}
+      Script: {instanceID: 18976}
     - Class: 114
-      Script: {instanceID: 19198}
+      Script: {instanceID: 19092}
     - Class: 114
-      Script: {instanceID: 19368}
+      Script: {instanceID: 19174}
     - Class: 114
-      Script: {instanceID: 19880}
+      Script: {instanceID: 19224}
     - Class: 114
-      Script: {instanceID: 19882}
+      Script: {instanceID: 19394}
     - Class: 114
-      Script: {instanceID: 19904}
+      Script: {instanceID: 19590}
     - Class: 114
-      Script: {instanceID: 19960}
+      Script: {instanceID: 19908}
     - Class: 114
-      Script: {instanceID: 20236}
+      Script: {instanceID: 19910}
     - Class: 114
-      Script: {instanceID: 20300}
+      Script: {instanceID: 19932}
     - Class: 114
-      Script: {instanceID: 20336}
+      Script: {instanceID: 19988}
     - Class: 114
-      Script: {instanceID: 20606}
+      Script: {instanceID: 19992}
     - Class: 114
-      Script: {instanceID: 20608}
+      Script: {instanceID: 20270}
     - Class: 114
-      Script: {instanceID: 20680}
+      Script: {instanceID: 20334}
     - Class: 114
-      Script: {instanceID: 20906}
+      Script: {instanceID: 20370}
     - Class: 114
-      Script: {instanceID: 21010}
+      Script: {instanceID: 20640}
     - Class: 114
-      Script: {instanceID: 21084}
+      Script: {instanceID: 20642}
     - Class: 114
-      Script: {instanceID: 21210}
+      Script: {instanceID: 20716}
     - Class: 114
-      Script: {instanceID: 21232}
+      Script: {instanceID: 20942}
     - Class: 114
-      Script: {instanceID: 21418}
+      Script: {instanceID: 21046}
     - Class: 114
-      Script: {instanceID: 21504}
+      Script: {instanceID: 21120}
     - Class: 114
-      Script: {instanceID: 21770}
+      Script: {instanceID: 21246}
     - Class: 114
-      Script: {instanceID: 21852}
+      Script: {instanceID: 21268}
     - Class: 114
-      Script: {instanceID: 21854}
+      Script: {instanceID: 21456}
     - Class: 114
-      Script: {instanceID: 21896}
+      Script: {instanceID: 21542}
     - Class: 114
-      Script: {instanceID: 22298}
+      Script: {instanceID: 21808}
     - Class: 114
-      Script: {instanceID: 22558}
+      Script: {instanceID: 21892}
     - Class: 114
-      Script: {instanceID: 22564}
+      Script: {instanceID: 21894}
     - Class: 114
-      Script: {instanceID: 22636}
+      Script: {instanceID: 21936}
     - Class: 114
-      Script: {instanceID: 22744}
+      Script: {instanceID: 22340}
     - Class: 114
-      Script: {instanceID: 22932}
+      Script: {instanceID: 22600}
     - Class: 114
-      Script: {instanceID: 22934}
+      Script: {instanceID: 22606}
     - Class: 114
-      Script: {instanceID: 22998}
+      Script: {instanceID: 22678}
     - Class: 114
-      Script: {instanceID: 23014}
+      Script: {instanceID: 22786}
     - Class: 114
-      Script: {instanceID: 23088}
+      Script: {instanceID: 22976}
     - Class: 114
-      Script: {instanceID: 23176}
+      Script: {instanceID: 22978}
     - Class: 114
-      Script: {instanceID: 23376}
+      Script: {instanceID: 23042}
+    - Class: 114
+      Script: {instanceID: 23058}
+    - Class: 114
+      Script: {instanceID: 23132}
+    - Class: 114
+      Script: {instanceID: 23220}
+    - Class: 114
+      Script: {instanceID: 23420}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 120
@@ -483,123 +557,133 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 16646}
+      Script: {instanceID: 16652}
     - Class: 114
-      Script: {instanceID: 16648}
+      Script: {instanceID: 16654}
     - Class: 114
-      Script: {instanceID: 16650}
+      Script: {instanceID: 16656}
     - Class: 114
-      Script: {instanceID: 16702}
+      Script: {instanceID: 16708}
     - Class: 114
-      Script: {instanceID: 16746}
+      Script: {instanceID: 16752}
     - Class: 114
-      Script: {instanceID: 16774}
+      Script: {instanceID: 16780}
     - Class: 114
-      Script: {instanceID: 16902}
+      Script: {instanceID: 16908}
     - Class: 114
-      Script: {instanceID: 16924}
+      Script: {instanceID: 16930}
     - Class: 114
-      Script: {instanceID: 17080}
+      Script: {instanceID: 17088}
     - Class: 114
-      Script: {instanceID: 17118}
+      Script: {instanceID: 17126}
     - Class: 114
-      Script: {instanceID: 17278}
+      Script: {instanceID: 17288}
     - Class: 114
-      Script: {instanceID: 17352}
+      Script: {instanceID: 17362}
     - Class: 114
-      Script: {instanceID: 17720}
+      Script: {instanceID: 17732}
     - Class: 114
-      Script: {instanceID: 17730}
+      Script: {instanceID: 17742}
     - Class: 114
-      Script: {instanceID: 17792}
+      Script: {instanceID: 17804}
     - Class: 114
-      Script: {instanceID: 18006}
+      Script: {instanceID: 18022}
     - Class: 114
-      Script: {instanceID: 18058}
+      Script: {instanceID: 18076}
     - Class: 114
-      Script: {instanceID: 18160}
+      Script: {instanceID: 18178}
     - Class: 114
-      Script: {instanceID: 18228}
+      Script: {instanceID: 18246}
     - Class: 114
-      Script: {instanceID: 18312}
+      Script: {instanceID: 18330}
     - Class: 114
-      Script: {instanceID: 18674}
+      Script: {instanceID: 18502}
     - Class: 114
-      Script: {instanceID: 18726}
+      Script: {instanceID: 18694}
     - Class: 114
-      Script: {instanceID: 19066}
+      Script: {instanceID: 18746}
     - Class: 114
-      Script: {instanceID: 19068}
+      Script: {instanceID: 19090}
     - Class: 114
-      Script: {instanceID: 19072}
+      Script: {instanceID: 19092}
     - Class: 114
-      Script: {instanceID: 19148}
+      Script: {instanceID: 19096}
     - Class: 114
-      Script: {instanceID: 19198}
+      Script: {instanceID: 19174}
     - Class: 114
-      Script: {instanceID: 19242}
+      Script: {instanceID: 19224}
     - Class: 114
-      Script: {instanceID: 19816}
+      Script: {instanceID: 19268}
     - Class: 114
-      Script: {instanceID: 19880}
+      Script: {instanceID: 19844}
     - Class: 114
-      Script: {instanceID: 19882}
+      Script: {instanceID: 19908}
     - Class: 114
-      Script: {instanceID: 20064}
+      Script: {instanceID: 19910}
     - Class: 114
-      Script: {instanceID: 20300}
+      Script: {instanceID: 19992}
     - Class: 114
-      Script: {instanceID: 20336}
+      Script: {instanceID: 20096}
     - Class: 114
-      Script: {instanceID: 20352}
+      Script: {instanceID: 20334}
     - Class: 114
-      Script: {instanceID: 20366}
+      Script: {instanceID: 20370}
     - Class: 114
-      Script: {instanceID: 20608}
+      Script: {instanceID: 20386}
     - Class: 114
-      Script: {instanceID: 20768}
+      Script: {instanceID: 20400}
     - Class: 114
-      Script: {instanceID: 20810}
+      Script: {instanceID: 20642}
     - Class: 114
-      Script: {instanceID: 20906}
+      Script: {instanceID: 20804}
     - Class: 114
-      Script: {instanceID: 21084}
+      Script: {instanceID: 20846}
     - Class: 114
-      Script: {instanceID: 21418}
+      Script: {instanceID: 20942}
     - Class: 114
-      Script: {instanceID: 21504}
+      Script: {instanceID: 21120}
     - Class: 114
-      Script: {instanceID: 21512}
+      Script: {instanceID: 21416}
     - Class: 114
-      Script: {instanceID: 21854}
+      Script: {instanceID: 21456}
     - Class: 114
-      Script: {instanceID: 21896}
+      Script: {instanceID: 21542}
     - Class: 114
-      Script: {instanceID: 21950}
+      Script: {instanceID: 21550}
     - Class: 114
-      Script: {instanceID: 22114}
+      Script: {instanceID: 21882}
     - Class: 114
-      Script: {instanceID: 22558}
+      Script: {instanceID: 21894}
     - Class: 114
-      Script: {instanceID: 22636}
+      Script: {instanceID: 21936}
     - Class: 114
-      Script: {instanceID: 22744}
+      Script: {instanceID: 21990}
     - Class: 114
-      Script: {instanceID: 22932}
+      Script: {instanceID: 22156}
     - Class: 114
-      Script: {instanceID: 22934}
+      Script: {instanceID: 22600}
     - Class: 114
-      Script: {instanceID: 22998}
+      Script: {instanceID: 22678}
     - Class: 114
-      Script: {instanceID: 23014}
+      Script: {instanceID: 22786}
     - Class: 114
-      Script: {instanceID: 23126}
+      Script: {instanceID: 22846}
     - Class: 114
-      Script: {instanceID: 23176}
+      Script: {instanceID: 22976}
     - Class: 114
-      Script: {instanceID: 23376}
+      Script: {instanceID: 22978}
     - Class: 114
-      Script: {instanceID: 23428}
+      Script: {instanceID: 23042}
+    - Class: 114
+      Script: {instanceID: 23058}
+    - Class: 114
+      Script: {instanceID: 23170}
+    - Class: 114
+      Script: {instanceID: 23220}
+    - Class: 114
+      Script: {instanceID: 23420}
+    - Class: 114
+      Script: {instanceID: 23472}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 120
@@ -646,6 +730,241 @@ ScriptsOnlyBuild:
       Script: {instanceID: 0}
     - Class: 1953259897
       Script: {instanceID: 0}
+    Assets/Scenes/potions.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 16652}
+    - Class: 114
+      Script: {instanceID: 16654}
+    - Class: 114
+      Script: {instanceID: 16656}
+    - Class: 114
+      Script: {instanceID: 16708}
+    - Class: 114
+      Script: {instanceID: 17232}
+    - Class: 114
+      Script: {instanceID: 17804}
+    - Class: 114
+      Script: {instanceID: 17890}
+    - Class: 114
+      Script: {instanceID: 18022}
+    - Class: 114
+      Script: {instanceID: 19006}
+    - Class: 114
+      Script: {instanceID: 19590}
+    - Class: 114
+      Script: {instanceID: 21542}
+    - Class: 114
+      Script: {instanceID: 21882}
+    - Class: 114
+      Script: {instanceID: 21894}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 212
+      Script: {instanceID: 0}
+    - Class: 213
+      Script: {instanceID: 0}
+    - Class: 222
+      Script: {instanceID: 0}
+    - Class: 223
+      Script: {instanceID: 0}
+    - Class: 224
+      Script: {instanceID: 0}
+    Assets/Scenes/results.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 65
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 82
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 108
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 16652}
+    - Class: 114
+      Script: {instanceID: 16654}
+    - Class: 114
+      Script: {instanceID: 16656}
+    - Class: 114
+      Script: {instanceID: 16708}
+    - Class: 114
+      Script: {instanceID: 17732}
+    - Class: 114
+      Script: {instanceID: 17804}
+    - Class: 114
+      Script: {instanceID: 18022}
+    - Class: 114
+      Script: {instanceID: 18330}
+    - Class: 114
+      Script: {instanceID: 18976}
+    - Class: 114
+      Script: {instanceID: 19992}
+    - Class: 114
+      Script: {instanceID: 20370}
+    - Class: 114
+      Script: {instanceID: 20654}
+    - Class: 114
+      Script: {instanceID: 21542}
+    - Class: 114
+      Script: {instanceID: 21894}
+    - Class: 114
+      Script: {instanceID: 22104}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 212
+      Script: {instanceID: 0}
+    - Class: 213
+      Script: {instanceID: 0}
+    - Class: 222
+      Script: {instanceID: 0}
+    - Class: 223
+      Script: {instanceID: 0}
+    - Class: 224
+      Script: {instanceID: 0}
+    Assets/Scenes/tech tree.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 54
+      Script: {instanceID: 0}
+    - Class: 64
+      Script: {instanceID: 0}
+    - Class: 65
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 82
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 108
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 16652}
+    - Class: 114
+      Script: {instanceID: 16654}
+    - Class: 114
+      Script: {instanceID: 16656}
+    - Class: 114
+      Script: {instanceID: 16708}
+    - Class: 114
+      Script: {instanceID: 17638}
+    - Class: 114
+      Script: {instanceID: 17804}
+    - Class: 114
+      Script: {instanceID: 17890}
+    - Class: 114
+      Script: {instanceID: 18022}
+    - Class: 114
+      Script: {instanceID: 18046}
+    - Class: 114
+      Script: {instanceID: 18330}
+    - Class: 114
+      Script: {instanceID: 19172}
+    - Class: 114
+      Script: {instanceID: 20038}
+    - Class: 114
+      Script: {instanceID: 20210}
+    - Class: 114
+      Script: {instanceID: 20370}
+    - Class: 114
+      Script: {instanceID: 21542}
+    - Class: 114
+      Script: {instanceID: 21882}
+    - Class: 114
+      Script: {instanceID: 21894}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 136
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 213
+      Script: {instanceID: 0}
+    - Class: 222
+      Script: {instanceID: 0}
+    - Class: 223
+      Script: {instanceID: 0}
+    - Class: 224
+      Script: {instanceID: 0}
+    - Class: 258
+      Script: {instanceID: 0}
   scriptHashData:
   - hash:
       serializedVersion: 2
@@ -655,16 +974,16 @@ ScriptsOnlyBuild:
     className: CanvasScaler
   - hash:
       serializedVersion: 2
-      Hash: b5007673bbbdb9d12597a1d8201370f5
-    assemblyName: UnityEngine.UI
-    namespaceName: UnityEngine.UI
-    className: Text
-  - hash:
-      serializedVersion: 2
       Hash: 915204dac8acad99f076d6e72ada0a0f
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
     className: Button
+  - hash:
+      serializedVersion: 2
+      Hash: b5007673bbbdb9d12597a1d8201370f5
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Text
   - hash:
       serializedVersion: 2
       Hash: 8dff8e9853297d341afa0c11f9091b59
@@ -781,6 +1100,12 @@ ScriptsOnlyBuild:
     className: UnityOnMouseExitMessageListener
   - hash:
       serializedVersion: 2
+      Hash: 9db0c492e7b41c2c22543487f52b424f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: tank_markers
+  - hash:
+      serializedVersion: 2
       Hash: e3de760309394b2a697b349f0306eff7
     assemblyName: PhotonUnityNetworking
     namespaceName: Photon.Pun
@@ -817,7 +1142,7 @@ ScriptsOnlyBuild:
     className: CloudRegionProperty
   - hash:
       serializedVersion: 2
-      Hash: 89fc95975fe518e7b80800815a8222ec
+      Hash: f15a52075fb1850fb5cce9f0bb702f3c
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: tank_stats
@@ -833,6 +1158,12 @@ ScriptsOnlyBuild:
     assemblyName: PhotonUnityNetworking.Demos
     namespaceName: Photon.Pun.Demo.Cockpit
     className: RoomListCell
+  - hash:
+      serializedVersion: 2
+      Hash: 838e9c2251e05ba54782bc41b6db5a6b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: potions_script
   - hash:
       serializedVersion: 2
       Hash: 17e3605829f8fff647708132ec2822eb
@@ -925,6 +1256,12 @@ ScriptsOnlyBuild:
     className: PlayerNumbering
   - hash:
       serializedVersion: 2
+      Hash: 8f9d9baa1a6976b989aeb033b669569f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: techtree_selection_script
+  - hash:
+      serializedVersion: 2
       Hash: 1321993db8249e1e05e1e0492b2bbdc3
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -955,7 +1292,7 @@ ScriptsOnlyBuild:
     className: mainmen_turret
   - hash:
       serializedVersion: 2
-      Hash: 63457fb0a10948133a316a12d0cd2548
+      Hash: 18f47b8803e1491e8a55572ca35c3346
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: tank_select_button
@@ -1021,6 +1358,12 @@ ScriptsOnlyBuild:
     className: UnityMessageListener
   - hash:
       serializedVersion: 2
+      Hash: fb828f6611ff63eb7dd217e59bb1a2ff
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: buy_tank_animation
+  - hash:
+      serializedVersion: 2
       Hash: 3b873ff514a54a1e675af235b1c824ab
     assemblyName: PhotonUnityNetworking
     namespaceName: Photon.Pun
@@ -1039,6 +1382,12 @@ ScriptsOnlyBuild:
     className: CoroutineRunner
   - hash:
       serializedVersion: 2
+      Hash: af6e01f44190d99016029f6c93aa22e2
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: objectives_menu
+  - hash:
+      serializedVersion: 2
       Hash: 6ddf94363c6ce4b02d9fdd51290cb0f9
     assemblyName: UnityEngine.TestRunner
     namespaceName: UnityEngine.TestRunner.Utils
@@ -1049,6 +1398,12 @@ ScriptsOnlyBuild:
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
     className: GraphicRaycaster
+  - hash:
+      serializedVersion: 2
+      Hash: 39d6363c059c19cd90c7acc0223f8e65
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: techtree_spawn_tanks
   - hash:
       serializedVersion: 2
       Hash: edfd497991d8226deea957e3eed0f241
@@ -1195,6 +1550,12 @@ ScriptsOnlyBuild:
     className: UnityOnTransformParentChangedMessageListener
   - hash:
       serializedVersion: 2
+      Hash: 9a7aa2caeb7be11e67129003d7512587
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: christmas_tree
+  - hash:
+      serializedVersion: 2
       Hash: 87ac6fb361ef1d81a212a8c5dd4b639b
     assemblyName: Assembly-CSharp
     namespaceName: 
@@ -1315,10 +1676,22 @@ ScriptsOnlyBuild:
     className: ScriptGraphAsset
   - hash:
       serializedVersion: 2
+      Hash: 0d202deb198ec883c3c47984750fd186
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: achievement_slider
+  - hash:
+      serializedVersion: 2
       Hash: 8d8ae7a41b7ee613084011b4a71e2b8b
     assemblyName: PhotonUnityNetworking.Demos
     namespaceName: Photon.Pun.Demo.Cockpit
     className: BackgroundTimeOutField
+  - hash:
+      serializedVersion: 2
+      Hash: 4282715328079ecdf923ecf406d9706b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: back2home
   - hash:
       serializedVersion: 2
       Hash: fb79e95da8891fc7ac6c36ca6967af23
@@ -1373,6 +1746,12 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: destructible_script
+  - hash:
+      serializedVersion: 2
+      Hash: 939dab9322e4b12e2a31b21458f9c7eb
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: techtree_button_script
   - hash:
       serializedVersion: 2
       Hash: e802687faeb589d97b1e5cbbc03e705c
@@ -1525,6 +1904,12 @@ ScriptsOnlyBuild:
     className: TMP_SubMeshUI
   - hash:
       serializedVersion: 2
+      Hash: 9595447187f0b6bb5717baf34147e6fb
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: potion_timer_script
+  - hash:
+      serializedVersion: 2
       Hash: ae6480b0c4dc2071d2580b8c7312a44b
     assemblyName: PhotonUnityNetworking.Demos
     namespaceName: Photon.Pun.Demo.Cockpit
@@ -1621,6 +2006,18 @@ ScriptsOnlyBuild:
     className: HIT_MARKER
   - hash:
       serializedVersion: 2
+      Hash: 5e167a3cfd01eb02acbc0b76e3b4a5c4
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ACHIEVEMENTS
+  - hash:
+      serializedVersion: 2
+      Hash: d4a87d678bbf444bd366d47b4f684e7c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: techtree_buy_script
+  - hash:
+      serializedVersion: 2
       Hash: 96fca2e97d92dfc21b971fc8eaf8eac6
     assemblyName: PhotonUnityNetworking.Demos
     namespaceName: Photon.Pun.Demo.Cockpit
@@ -1697,6 +2094,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.Timeline
     namespaceName: UnityEngine.Timeline
     className: AnimationPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 0852cfbedc4ca25d8ee70ebf56f1d411
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: techtree_stats_script
   - hash:
       serializedVersion: 2
       Hash: 8e4cf2fe2628a02ed5f7fed522d91812
@@ -1861,6 +2264,12 @@ ScriptsOnlyBuild:
     className: person_gun
   - hash:
       serializedVersion: 2
+      Hash: 1e5dd57b0ea014b0bf4115c6e6876ce8
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: objective_complete
+  - hash:
+      serializedVersion: 2
       Hash: 9dd54ce33440072d6692a67e0c384ad1
     assemblyName: Unity.Timeline
     namespaceName: UnityEngine.Timeline
@@ -2011,6 +2420,12 @@ ScriptsOnlyBuild:
     className: UnityOnMouseUpAsButtonMessageListener
   - hash:
       serializedVersion: 2
+      Hash: 8c1e3264bb23b26966ab585ef1649ce5
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: lifetime_stats
+  - hash:
+      serializedVersion: 2
       Hash: a5b55559d192b878c6f4fa76e49db2b6
     assemblyName: PhotonRealtime
     namespaceName: Photon.Realtime
@@ -2101,10 +2516,10 @@ ScriptsOnlyBuild:
     className: PingProperty
   - hash:
       serializedVersion: 2
-      Hash: 5471a59b323ed54f778572e1b8145aa3
+      Hash: cb61809953e2fc7cfae244fce464fa2c
     assemblyName: Assembly-CSharp
     namespaceName: 
-    className: timer
+    className: timeR
   - hash:
       serializedVersion: 2
       Hash: e8c59d6e8f5e169dae74af3365e221c3
@@ -2125,7 +2540,13 @@ ScriptsOnlyBuild:
     className: UnityOnDragMessageListener
   - hash:
       serializedVersion: 2
-      Hash: 315e4d848ef00febc1c84987126b7dbe
+      Hash: a019c4ce5173de2fed857e587158e40d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: coin_canvas_Script
+  - hash:
+      serializedVersion: 2
+      Hash: 8c41d015b270ec99253933872426f732
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: enable_controls
@@ -2201,6 +2622,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
     className: UnityOnTriggerEnter2DMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 090c8f6689158497c7397eed9f6abc18
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: achievements_sliders_animation
   - hash:
       serializedVersion: 2
       Hash: 06161487d001819821a6054ef2e5dc77
@@ -2311,7 +2738,7 @@ ScriptsOnlyBuild:
     className: UnityOnSubmitMessageListener
   - hash:
       serializedVersion: 2
-      Hash: 7b6c65367cc6627a870ce57833d80fbb
+      Hash: 34d5f5f3f05147eccdb14b24bbda032f
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: enemy_spawner
@@ -2455,6 +2882,12 @@ ScriptsOnlyBuild:
     className: ConnectionHandler
   - hash:
       serializedVersion: 2
+      Hash: 0c6776aec8290ba4d5ea87455f60f798
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: date_tracker
+  - hash:
+      serializedVersion: 2
       Hash: a499130be43f5459f18622b2b9a2b12b
     assemblyName: PhotonUnityNetworking.Utilities
     namespaceName: Photon.Pun.UtilityScripts
@@ -2485,7 +2918,7 @@ ScriptsOnlyBuild:
     className: driver_mg_script
   - hash:
       serializedVersion: 2
-      Hash: 1d08ab9ff64e37a047219e3a0eea1d3d
+      Hash: d373b9102bbe612953bbac70bc04d8db
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: bot_gunner
@@ -2679,4 +3112,8 @@ ScriptsOnlyBuild:
   scenePathNames:
   - Assets/Scenes/join room.unity
   - Assets/Scenes/SampleScene.unity
-  playerPath: /home/reimu/Desktop/APPS/unity games made/tankersWin/tankers.exe
+  - Assets/Scenes/tech tree.unity
+  - Assets/Scenes/potions.unity
+  - Assets/Scenes/results.unity
+  playerPath: /home/reimu/Desktop/APPS/unity games made/0BUILDS/LOT Builds/LotGOD/Land
+    of Tanks.exe

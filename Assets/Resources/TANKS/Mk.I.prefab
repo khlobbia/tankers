@@ -1006,6 +1006,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea0deae544dc3b3c79e2d71142869cfc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  viewid: 0
   bot: 0
   turret_views: []
   AIM_AT: {x: 0, y: 0, z: 0}
@@ -2222,6 +2223,7 @@ MonoBehaviour:
   DRIVER_USERNAME: 
   bot: 0
   enemy: 0
+  nest: 0
   view: {fileID: 4292390376108716992}
   maxhp: 0
   max_hp: 100
@@ -2240,10 +2242,16 @@ MonoBehaviour:
   explosion: {fileID: 5893744613375625185, guid: 3ce1df299034d70ea8e5d5c66d409589, type: 3}
   rb: {fileID: 0}
   isDestroyed: 0
+  killcams: 0
   refreshed_after_death: 0
   description: Bring your friend to help drive this overall strong tank.
   tier: 2
   type: 2
+  display_firepower: 33
+  display_armor: 50
+  display_mobility: 6
+  ram_queue: []
+  ram_queue_dmg: 
 --- !u!114 &4292390376108716992
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2324,6 +2332,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hp: 100
   view: {fileID: 4292390376108716992}
+  last_dmg_from: 0
+  tank_last_dmg_from: {fileID: 0}
 --- !u!82 &2589794885756981751
 AudioSource:
   m_ObjectHideFlags: 0

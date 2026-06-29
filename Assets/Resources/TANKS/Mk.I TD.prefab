@@ -298,11 +298,23 @@ PrefabInstance:
       value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 9151864878668602641, guid: d4f8cc2342ccf8cedba9ac9173f86355, type: 3}
+      propertyPath: TANK_NAME
+      value: Mk.I TD
+      objectReference: {fileID: 0}
+    - target: {fileID: 9151864878668602641, guid: d4f8cc2342ccf8cedba9ac9173f86355, type: 3}
       propertyPath: description
       value: Modded Mk.I with a bigger gun.
       objectReference: {fileID: 0}
+    - target: {fileID: 9151864878668602641, guid: d4f8cc2342ccf8cedba9ac9173f86355, type: 3}
+      propertyPath: display_firepower
+      value: 50
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8195875100898558069, guid: d4f8cc2342ccf8cedba9ac9173f86355, type: 3}
+    - {fileID: 1330184155458014698, guid: d4f8cc2342ccf8cedba9ac9173f86355, type: 3}
+    - {fileID: 4388750878289009928, guid: d4f8cc2342ccf8cedba9ac9173f86355, type: 3}
+    - {fileID: 6726635000800591965, guid: d4f8cc2342ccf8cedba9ac9173f86355, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 6736864721019425724, guid: d4f8cc2342ccf8cedba9ac9173f86355, type: 3}
       insertIndex: 4

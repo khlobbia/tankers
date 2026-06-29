@@ -8225,6 +8225,7 @@ MonoBehaviour:
   DRIVER_USERNAME: 
   bot: 0
   enemy: 0
+  nest: 0
   view: {fileID: 1561322063804682101}
   maxhp: 0
   max_hp: 70
@@ -8247,6 +8248,9 @@ MonoBehaviour:
   description: Slightly cumbersome, but the gun can penetrate most armor.
   tier: 3
   type: 0
+  display_firepower: 23
+  display_armor: 15
+  display_mobility: 9
 --- !u!114 &1561322063804682101
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9695,7 +9699,7 @@ PrefabInstance:
       objectReference: {fileID: 8300000, guid: 2a52c33d18d8544f98d67d087811f1a1, type: 3}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: pen
-      value: 45
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: zoom
@@ -9731,7 +9735,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: reload_time
-      value: 4
+      value: 3.5
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: obj_vertical

@@ -58,15 +58,16 @@ public class game_starter : MonoBehaviour
     {
         multiplayer_button.gameObject.SetActive(true);
         sandbox_button.gameObject.SetActive(true);
+        if (SceneManager.GetActiveScene().name == "join room") PhotonNetwork.Disconnect();
     }
 
-    public void go_my_tanks()
+    public void go_potions()
     {
-        SceneManager.LoadScene("my_tanks");
+        SceneManager.LoadScene("potions");
     }
     public void go_shop()
     {
-        SceneManager.LoadScene("shop");
+        SceneManager.LoadScene("tech tree");
     }
     public void settings()
     {

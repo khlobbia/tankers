@@ -51,6 +51,8 @@ public class tank_driving_script : MonoBehaviour
         orienting = false;
         if (rb) rb.useGravity = true;
 
+        //  if(stats.nest) stats.transform.forward = cart.transform.position - transform.position;
+
         if (bot) return;
 
         if (tank_view)
@@ -95,6 +97,7 @@ public class tank_driving_script : MonoBehaviour
         reorient();
 
         give_points_for_cart();
+        add_total_distance();
     }
 
     public void get_inputs()
@@ -126,6 +129,7 @@ public class tank_driving_script : MonoBehaviour
 
     public void movement()
     {
+        if(stats.nest) return;
         if (flipped_over || orienting) { forward_input = 0; side_input = 0; }
         //vel = rb.velocity;
         //vel.y = 0;
@@ -283,7 +287,18 @@ public class tank_driving_script : MonoBehaviour
 
         if (cart.touching && Vector3.Distance(cart.transform.position, transform.position) < 20)
         {
-            AAA.SCORE += 0.4f * Time.deltaTime;
+            AAA.SCORE += 0.55f * Time.deltaTime;
+            AAA.ach_cart += Time.deltaTime;
         }
+    }
+
+
+    public void add_total_distance()
+    {
+        if (bot) return;
+        float spd = rb.velocity.magnitude;
+        AAA.total_distance += spd;
+
+        //print(AAA.total_distance);
     }
 }

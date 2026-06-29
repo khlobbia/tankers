@@ -1203,6 +1203,7 @@ MonoBehaviour:
   DRIVER_USERNAME: 
   bot: 0
   enemy: 0
+  nest: 0
   view: {fileID: 8907127959134808656}
   maxhp: 0
   max_hp: 40
@@ -1221,10 +1222,16 @@ MonoBehaviour:
   explosion: {fileID: 5893744613375625185, guid: 3ce1df299034d70ea8e5d5c66d409589, type: 3}
   rb: {fileID: 0}
   isDestroyed: 0
+  killcams: 0
   refreshed_after_death: 0
   description: vroom vroom
   tier: 1
   type: 0
+  display_firepower: 35
+  display_armor: 10
+  display_mobility: 10
+  ram_queue: []
+  ram_queue_dmg: 
 --- !u!114 &8907127959134808656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1278,6 +1285,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hp: 0
   view: {fileID: 8907127959134808656}
+  last_dmg_from: 0
+  tank_last_dmg_from: {fileID: 0}
 --- !u!82 &6953402662410782902
 AudioSource:
   m_ObjectHideFlags: 0
