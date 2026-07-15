@@ -8559,6 +8559,7 @@ MonoBehaviour:
   offset_left: 0
   press_r_image: {fileID: 3658665652943716380}
   cart: {fileID: 0}
+  spin_out: 0
 --- !u!114 &7170729100773646158 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}

@@ -13593,7 +13593,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b45a31aa0564ca3c9a8020375acbbd0f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  max_time: 600
+  max_time: 900
   time: 0
   view: {fileID: 0}
   timer_text: {fileID: 500089800}

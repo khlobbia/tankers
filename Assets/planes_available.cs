@@ -22,7 +22,7 @@ public class planes_available : MonoBehaviour
         if(!img) img = GetComponent<Image>();
         if(!text) text = GetComponentInChildren<Text>();
         if(!sound) sound = GetComponent<AudioSource>();
-        til_free = Random.Range(180, 300);
+        til_free = Random.Range(240, 360);
         //til_free = 10;
         message.SetActive(false);
     }
@@ -65,7 +65,7 @@ public class planes_available : MonoBehaviour
         til_free -= Time.deltaTime;
         if(til_free <= 0)
         {
-            til_free = Random.Range(180, 300);
+            til_free = Random.Range(240, 360);
             GIVE();
         }
     }

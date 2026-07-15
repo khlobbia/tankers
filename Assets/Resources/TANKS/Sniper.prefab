@@ -5206,7 +5206,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: reload_time
-      value: 6
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3205842172074902651, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}
       propertyPath: side_bounds
@@ -5320,6 +5320,7 @@ MonoBehaviour:
   offset_left: 0
   press_r_image: {fileID: 1983467771342874453}
   cart: {fileID: 0}
+  spin_out: 0
 --- !u!1 &1983467771342874453 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9023187659261254441, guid: f98b808217a1fcc40acf3f9fb37932e8, type: 3}

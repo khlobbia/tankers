@@ -46,7 +46,8 @@ public class ACHIEVEMENTS : MonoBehaviour
             {
                 achievements[i].update_level();
                 AAA.coins++;
-                planeman.GIVE(); //planes_available script calls AAA.write_data()
+                if(Random.Range(0, 4)==0) planeman.GIVE(); //planes_available script calls AAA.write_data()
+                AAA.write_data();
                 print("DID ACHIEVEMENT");
             }
         }

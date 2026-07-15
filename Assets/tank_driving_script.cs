@@ -39,6 +39,8 @@ public class tank_driving_script : MonoBehaviour
 
     [HideInInspector] public cart_script cart;
 
+    [HideInInspector] public float spin_out;
+
 
 
     private void Awake()
@@ -72,6 +74,7 @@ public class tank_driving_script : MonoBehaviour
         max_speed = stats.max_speed;
         acc = stats.acc;
         traverse_speed = stats.traverse_speed;
+        spin_out = 0;
 
 
         if (!rb) rb = GetComponentInParent<Rigidbody>();
@@ -95,9 +98,12 @@ public class tank_driving_script : MonoBehaviour
         movement();
         movement_anims();
         reorient();
+        do_spinning_out();
 
         give_points_for_cart();
         add_total_distance();
+
+        if (Input.GetKeyDown(KeyCode.T)) spin_out = Random.Range(2f, 5);
     }
 
     public void get_inputs()
@@ -187,6 +193,19 @@ public class tank_driving_script : MonoBehaviour
         if (side_input != 0 && GUNNER_CTRLS) GUNNER_CTRLS.unjitter_cam();
     }
 
+    public void do_spinning_out()
+    {
+        if (stats.bot) return;
+        if (stats.nest) return;
+        if (spin_out <= 0) return;
+
+        spin_out -= Time.deltaTime;
+        Vector3 newrot = stats.transform.localEulerAngles;
+        newrot.y -= 360 * Time.deltaTime;
+        stats.transform.localEulerAngles = newrot;
+
+        //vel -= vel * 1f * Time.deltaTime;
+    }
 
 
 

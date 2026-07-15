@@ -8542,6 +8542,7 @@ MonoBehaviour:
   offset_left: 0
   press_r_image: {fileID: 0}
   cart: {fileID: 0}
+  spin_out: 0
 --- !u!114 &292324498993851381
 MonoBehaviour:
   m_ObjectHideFlags: 0

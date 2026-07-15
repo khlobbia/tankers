@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{203EC2D1-29E5-43D9-5D36-AD21D80189DE}|Assembly-CSharp.csproj|c:\\users\\khlob\\desktop real\\unity\\tankers\\assets\\timer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{203EC2D1-29E5-43D9-5D36-AD21D80189DE}|Assembly-CSharp.csproj|solutionrelative:assets\\timer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{203EC2D1-29E5-43D9-5D36-AD21D80189DE}|Assembly-CSharp.csproj|c:\\users\\khlob\\desktop real\\unity\\tankers\\assets\\aaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{203EC2D1-29E5-43D9-5D36-AD21D80189DE}|Assembly-CSharp.csproj|solutionrelative:assets\\aaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{203EC2D1-29E5-43D9-5D36-AD21D80189DE}|Assembly-CSharp.csproj|c:\\users\\khlob\\desktop real\\unity\\tankers\\assets\\planes_available.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{203EC2D1-29E5-43D9-5D36-AD21D80189DE}|Assembly-CSharp.csproj|solutionrelative:assets\\planes_available.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{203EC2D1-29E5-43D9-5D36-AD21D80189DE}|Assembly-CSharp.csproj|c:\\users\\khlob\\desktop real\\unity\\tankers\\assets\\achievements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{203EC2D1-29E5-43D9-5D36-AD21D80189DE}|Assembly-CSharp.csproj|solutionrelative:assets\\achievements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "timeR.cs",
+              "DocumentMoniker": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\Assets\\timeR.cs",
+              "RelativeDocumentMoniker": "Assets\\timeR.cs",
+              "ToolTip": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\Assets\\timeR.cs",
+              "RelativeToolTip": "Assets\\timeR.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T06:13:44.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AAA.cs",
+              "DocumentMoniker": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\Assets\\AAA.cs",
+              "RelativeDocumentMoniker": "Assets\\AAA.cs",
+              "ToolTip": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\Assets\\AAA.cs",
+              "RelativeToolTip": "Assets\\AAA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T06:13:09.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ACHIEVEMENTS.cs",
+              "DocumentMoniker": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\Assets\\ACHIEVEMENTS.cs",
+              "RelativeDocumentMoniker": "Assets\\ACHIEVEMENTS.cs",
+              "ToolTip": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\Assets\\ACHIEVEMENTS.cs",
+              "RelativeToolTip": "Assets\\ACHIEVEMENTS.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T06:12:27.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "planes_available.cs",
+              "DocumentMoniker": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\Assets\\planes_available.cs",
+              "RelativeDocumentMoniker": "Assets\\planes_available.cs",
+              "ToolTip": "C:\\Users\\khlob\\Desktop real\\unity\\tankers\\Assets\\planes_available.cs",
+              "RelativeToolTip": "Assets\\planes_available.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwEMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T06:11:20.764Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
